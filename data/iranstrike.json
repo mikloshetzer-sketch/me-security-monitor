@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:14:25Z",
+  "generated_at": "2026-11-28T21:45:59Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -54,18 +54,18 @@
   "statistics": {
     "events_endpoint_records": 1000,
     "feed_event_records": 250,
-    "normalized_events": 2136,
-    "map_visualizable_events": 291,
-    "non_mappable_events": 1845,
-    "developments": 4
+    "normalized_events": 2147,
+    "map_visualizable_events": 292,
+    "non_mappable_events": 1855,
+    "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2136,
+      "total_events": 2147,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-11-28T12:36:26Z",
-      "geocoded_events": 291,
+      "latest_event_date": "2026-11-28T18:30:48Z",
+      "geocoded_events": 292,
       "geocoded_share": 13.6,
       "top_category": "infrastructure",
       "top_location": "Unknown",
@@ -73,17 +73,17 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 49,
-        "previous": 67,
-        "delta": -18,
-        "percent_change": -26.9,
+        "current": 55,
+        "previous": 66,
+        "delta": -11,
+        "percent_change": -16.7,
         "direction": "decrease"
       },
       "latest_30_days": {
-        "current": 271,
-        "previous": 337,
-        "delta": -66,
-        "percent_change": -19.6,
+        "current": 282,
+        "previous": 340,
+        "delta": -58,
+        "percent_change": -17.1,
         "direction": "decrease"
       }
     },
@@ -746,7 +746,7 @@
       },
       {
         "date": "2026-11-13",
-        "count": 15
+        "count": 16
       },
       {
         "date": "2026-11-14",
@@ -806,17 +806,17 @@
       },
       {
         "date": "2026-11-28",
-        "count": 1
+        "count": 11
       }
     ],
     "category_counts": {
-      "infrastructure": 642,
-      "missile": 464,
-      "strike": 292,
-      "drone": 247,
-      "airstrike": 153,
+      "infrastructure": 646,
+      "missile": 465,
+      "strike": 294,
+      "drone": 248,
+      "airstrike": 155,
       "movement": 138,
-      "ground": 80,
+      "ground": 81,
       "explosion": 78,
       "alert": 23,
       "defense": 13,
@@ -824,25 +824,25 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1117,
-      "high": 643,
-      "low": 363,
+      "medium": 1125,
+      "high": 644,
+      "low": 365,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1430,
+      "unknown": 1440,
       "iran": 445,
       "israel": 221,
-      "usa": 40
+      "usa": 41
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 804
+        "count": 813
       },
       {
         "name": "Iran",
-        "count": 477
+        "count": 478
       },
       {
         "name": "Lebanon",
@@ -865,12 +865,12 @@
         "count": 56
       },
       {
-        "name": "Iraq",
+        "name": "Bandar Abbas",
         "count": 53
       },
       {
-        "name": "Bandar Abbas",
-        "count": 52
+        "name": "Iraq",
+        "count": 53
       },
       {
         "name": "Syria",
@@ -900,11 +900,11 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 804
+        "count": 813
       },
       {
         "name": "Iran",
-        "count": 617
+        "count": 619
       },
       {
         "name": "Lebanon",
@@ -945,32 +945,42 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11454,
+    "totalCount": 11465,
     "spotlight": {
       "event": {
-        "id": "1powipkpk0xs0",
-        "timestamp": "2026-11-28T12:36:26+00:00",
-        "location": "IRN",
-        "origin": "USA",
+        "id": "3rspapxc38a00",
+        "timestamp": "2026-11-28T16:41:39+00:00",
+        "location": "YEM",
+        "origin": "SAU",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "low",
-        "description": "Iran-China rail exports reportedly up tenfold after U.S. naval blockade; first container train from Qom departed for China, and 460 tons of sodium hypochlorite were shipped from Semnan",
-        "descriptionHe": "לפי הדיווחים, יצוא הרכבות איראן-סין זינק פי עשרה לאחר המצור הימי האמריקאי; רכבת המכולות הראשונה מקום יצאה לסין, ו-460 טון סודיום היפוכלוריט נשלחו מסמנאן",
+        "type": "strike",
+        "severity": "high",
+        "description": "Saudi forces conduct more than 50 air raids and 10 missile strikes on Sa'ada governorate between Friday and Saturday, targeting telecommunications towers and a fuel storage tank in Sa'ada city",
+        "descriptionHe": "כוחות סעודיים ביצעו יותר מ-50 תקיפות אוויריות ו-10 תקיפות טילים במחוז צעדה בין יום שישי לשבת, תוך מיקוד במגדלי תקשורת ובמיכל דלק במרכז העיר צעדה",
         "source": "CIG_telegram",
-        "sourceUrl": "https://t.me/CIG_telegram/87795"
+        "weapons": [
+          {
+            "type": "other",
+            "count": 50
+          },
+          {
+            "type": "other",
+            "count": 10
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/87805"
       },
-      "headline": "Iran-China Rail Exports Surge Tenfold Amid US Naval Blockade",
-      "headlineHe": "יצוא הרכבות איראן-סין גדל פי עשרה בעת חסימה ימית אמריקאית",
-      "summary": "First container train from Qom to China marks strategic shift as Tehran circumvents maritime restrictions through overland trade routes.",
-      "summaryHe": "הרכבת הראשונה מקום לסין מסמנת שינוי אסטרטגי כאשר טהראן עוקפת הגבלות ימיות דרך נתיבי סחר יבשתיים.",
-      "pickedAt": "2026-11-28T13:00:26.881Z",
-      "state": "SPOTLIGHT"
+      "headline": "Saudi forces launch 60 strikes on Yemen's Sa'ada governorate",
+      "headlineHe": "כוחות סעודיים משיקים 60 תקיפות על מחוז סעדה בתימן",
+      "summary": "The intensive barrage targeted telecommunications infrastructure and fuel storage in what appears to be a coordinated assault on Houthi supply and communications networks.",
+      "summaryHe": "ההמצע הנרחב כיוון למפעלי טלקומוניקציה ואגסי דלק במה שנראה כהתקפה מתואמת על רשתות אספקה ותקשורת של החוסים.",
+      "pickedAt": "2026-11-28T18:45:26.180Z",
+      "state": "TODAY"
     },
-    "lastUpdated": "2026-11-28T14:09:17.392Z",
+    "lastUpdated": "2026-11-28T21:39:17.533Z",
     "stale": false,
     "viewerCount": 3,
     "ceasefire": false
@@ -1515,155 +1525,22 @@
     "vitals": {
       "internet": null,
       "cellular": null,
-      "lastUpdate": "2026-11-28T14:00:38.312Z",
+      "lastUpdate": "2026-11-28T21:00:38.282Z",
       "internetHistory": [],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-11-28T14:00:38.312Z"
+    "lastUpdated": "2026-11-28T21:00:38.282Z"
   },
   "developments": [
     {
-      "id": "iranstrike-d7f2a1c3",
+      "id": "iranstrike-3a7159ep",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-11-27T18:02:18Z",
+      "date": "2026-11-28T16:41:39Z",
       "title": "IranStrike event",
-      "description": "U.S. disables Iranian bulk carrier PACIFIC ARCHER attempting blockade breach in Gulf of Oman",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Iran",
-      "country": "Iran",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "d7f2a1c3",
-        "text": "U.S. disables Iranian bulk carrier PACIFIC ARCHER attempting blockade breach in Gulf of Oman",
-        "textHe": "ארה\"ב השבתה את הספינה האיראנית פסיפיק ארצ'ר בניסיון להשמיט את החסימה במפרץ עומאן",
-        "severity": "high",
-        "timestamp": "2026-11-27T18:02:18+00:00",
-        "entityIds": [
-          "USA",
-          "IRN"
-        ],
-        "eventIds": [
-          "3cyb5ou9m2g00",
-          "3apgo38tng800"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-b4e8c2d9",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-11-28T12:36:26Z",
-      "title": "IranStrike event",
-      "description": "Iran accelerates trade via rail, threatens 14-tanker convoy through Strait of Hormuz amid U.S. blockade",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Persian Gulf",
-      "country": "Persian Gulf",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "b4e8c2d9",
-        "text": "Iran accelerates trade via rail, threatens 14-tanker convoy through Strait of Hormuz amid U.S. blockade",
-        "textHe": "איראן מאיצה סחר דרך רכבת, מאיימת על שיירת 14 טנקרים דרך מצר הורמוז תחת חסימה אמריקאית",
-        "severity": "medium",
-        "timestamp": "2026-11-28T12:36:26+00:00",
-        "entityIds": [
-          "IRN",
-          "USA"
-        ],
-        "eventIds": [
-          "1powipkpk0xs0",
-          "2i3v4bg7uwi00"
-        ],
-        "sourceCount": 2
-      }
-    },
-    {
-      "id": "iranstrike-a9c5b1e6",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-11-27T14:42:03Z",
-      "title": "IranStrike event",
-      "description": "OSINT detects unusual rapid construction at Behjatabad underground complex near Esfahan Nuclear Site",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Isfahan",
-      "country": "Iran",
-      "latitude": 32.6546,
-      "longitude": 51.668,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "esfahan",
-      "geocode_confidence": "high",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "a9c5b1e6",
-        "text": "OSINT detects unusual rapid construction at Behjatabad underground complex near Esfahan Nuclear Site",
-        "textHe": "דיווח OSINT על בנייה מהירה חריגה בתא אביב תחת הקרקע ליד אתר גרעיני ספהן",
-        "severity": "high",
-        "timestamp": "2026-11-27T14:42:03+00:00",
-        "entityIds": [
-          "IRN"
-        ],
-        "eventIds": [
-          "1btz4w57edeo0"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-c3f7e9a2",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-11-27T15:28:14Z",
-      "title": "IranStrike event",
-      "description": "Hackers breach U.S. Air Force Cloud One platform; logistics and air defense radar data exposed",
+      "description": "Saudi Arabia conducts 50+ airstrikes, 10 missiles on Sa'ada; infrastructure targeted",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -1684,22 +1561,655 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "c3f7e9a2",
-        "text": "Hackers breach U.S. Air Force Cloud One platform; logistics and air defense radar data exposed",
-        "textHe": "התוקפים פרצו לפלטפורמת Cloud One של חיל האוויר האמריקאי; נתוני לוגיסטיקה והגנה אווירית חשופים",
+        "id": "3a7159ep",
+        "text": "Saudi Arabia conducts 50+ airstrikes, 10 missiles on Sa'ada; infrastructure targeted",
+        "textHe": "סעודיה ביצעה 50+ תקיפות אוויר ו-10 טילים בסעדה; תשתיות בתכנית",
         "severity": "high",
-        "timestamp": "2026-11-27T15:28:14+00:00",
+        "timestamp": "2026-11-28T16:41:39+00:00",
         "entityIds": [
-          "USA"
+          "SAU",
+          "YEM"
         ],
         "eventIds": [
-          "36qzgg76fmw00"
+          "3rspapxc38a00"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-2aukkh52",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-11-28T18:30:48Z",
+      "title": "IranStrike event",
+      "description": "Houthis capture PLC positions in Lahej, seize UAE-supplied artillery & weapons",
+      "category": "other",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2aukkh52",
+        "text": "Houthis capture PLC positions in Lahej, seize UAE-supplied artillery & weapons",
+        "textHe": "חות'ים כבשו עמדות של הדומים בלחג', השתלטו על ציוד ישראלי וכלי נשק",
+        "severity": "high",
+        "timestamp": "2026-11-28T18:30:48+00:00",
+        "entityIds": [
+          "YEM",
+          "ARE"
+        ],
+        "eventIds": [
+          "2aukkh52z5q80",
+          "26o86mpkhkxs0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-1zznoh4is",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-11-28T16:41:39Z",
+      "title": "IranStrike event",
+      "description": "Saudi strikes on Sana'a damage 13 homes, injure 15 civilians; petrol station hit",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1zznoh4is",
+        "text": "Saudi strikes on Sana'a damage 13 homes, injure 15 civilians; petrol station hit",
+        "textHe": "תקיפות סעודיות בצנעא הנזיקו 13 בתים, 15 פצועים אזרחיים; תחנת דלק הופצצה",
+        "severity": "medium",
+        "timestamp": "2026-11-28T16:41:39+00:00",
+        "entityIds": [
+          "SAU",
+          "YEM"
+        ],
+        "eventIds": [
+          "1zznoh4is7r40"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-3a7159ep",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-11-28T16:11:59Z",
+      "title": "IranStrike event",
+      "description": "U.S. CENTCOM strikes commercial vessel attempting to leave Iran's Bandar Abbas",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "usa",
+      "attacker_label": "United States",
+      "attacker_color": "#2563eb",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "centcom strikes commercial vessel attempting to leave iran's band",
+      "location": "Bandar Abbas",
+      "country": "Iran",
+      "latitude": 27.1832,
+      "longitude": 56.2666,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "bandar abbas",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3a7159ep",
+        "text": "U.S. CENTCOM strikes commercial vessel attempting to leave Iran's Bandar Abbas",
+        "textHe": "צי הים האמריקני תקף כלי סחורה שניסה לעזוב את בנדר עבאס של איראן",
+        "severity": "medium",
+        "timestamp": "2026-11-28T16:11:59+00:00",
+        "entityIds": [
+          "USA",
+          "IRN"
+        ],
+        "eventIds": [
+          "3a7159epfs400"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-dvl8ajwm",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-11-28T16:32:48Z",
+      "title": "IranStrike event",
+      "description": "UKMTO: Unidentified individuals boarded vessel 64nm SW of Balhaf, Yemen; released",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "dvl8ajwm",
+        "text": "UKMTO: Unidentified individuals boarded vessel 64nm SW of Balhaf, Yemen; released",
+        "textHe": "אנשים לא מזוהים עלו על כלי בים 64 מייל דרומית-מערבה לבלחף, יצאו",
+        "severity": "medium",
+        "timestamp": "2026-11-28T16:32:48+00:00",
+        "entityIds": [
+          "YEM"
+        ],
+        "eventIds": [
+          "dvl8ajwmbeg0"
         ],
         "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-26o86mpkhkxs0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87819",
+      "date": "2026-11-28T18:30:48Z",
+      "title": "IranStrike event",
+      "description": "Houthi (Ansarullah) forces conducting heavy attacks over the past 24 hours south of al-Bayda' toward the coastal town of Shoqra, southern Yemen",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "26o86mpkhkxs0",
+        "timestamp": "2026-11-28T18:30:48+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthi (Ansarullah) forces conducting heavy attacks over the past 24 hours south of al-Bayda' toward the coastal town of Shoqra, southern Yemen",
+        "descriptionHe": "כוחות החות'ים (אנסאר אללה) מבצעים התקפות כבדות במשך 24 השעות האחרונות דרומית לאל-ביידא' לעבר העיירה החופית שוקרה, דרום תימן",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87819"
+      }
+    },
+    {
+      "id": "iranstrike-2aukkh52z5q80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87806",
+      "date": "2026-11-28T17:04:40Z",
+      "title": "IranStrike event",
+      "description": "Houthis (Ansar Allah) raid and capture multiple PLC positions in Lahej Governorate, seizing weapons stores including UAE-supplied 155mm howitzers and sniper rifles",
+      "category": "ground",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2aukkh52z5q80",
+        "timestamp": "2026-11-28T17:04:40+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthis (Ansar Allah) raid and capture multiple PLC positions in Lahej Governorate, seizing weapons stores including UAE-supplied 155mm howitzers and sniper rifles",
+        "descriptionHe": "החות'ים (אנסאר אללה) תקפו ושלטו על מספר עמדות של מועצת הנשיאות במחוז לחג', ותפסו מחסני נשק הכוללים הווביצרים 155 מ\"מ שסופקו על ידי איחוד האמירויות ורובי צלף",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87806"
+      }
+    },
+    {
+      "id": "iranstrike-5njs7yku9w00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87805",
+      "date": "2026-11-28T16:41:39Z",
+      "title": "IranStrike event",
+      "description": "Tomorrow's Affairs reports Saudi Arabia is close to finalising a plan to attack the Houthis on all fronts; unconfirmed assessment",
+      "category": "infrastructure",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "5njs7yku9w00",
+        "timestamp": "2026-11-28T16:41:39+00:00",
+        "location": "YEM",
+        "origin": "SAU",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Tomorrow's Affairs reports Saudi Arabia is close to finalising a plan to attack the Houthis on all fronts; unconfirmed assessment",
+        "descriptionHe": "Tomorrow's Affairs מדווח כי סעודיה קרובה לסיום תוכנית לתקוף את החות'ים בכל החזיתות; הערכה שאינה מאומתת",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87805"
+      }
+    },
+    {
+      "id": "iranstrike-3rspapxc38a00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87805",
+      "date": "2026-11-28T16:41:39Z",
+      "title": "IranStrike event",
+      "description": "Saudi forces conduct more than 50 air raids and 10 missile strikes on Sa'ada governorate between Friday and Saturday, targeting telecommunications towers and a fuel storage tank in Sa'ada city",
+      "category": "airstrike",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3rspapxc38a00",
+        "timestamp": "2026-11-28T16:41:39+00:00",
+        "location": "YEM",
+        "origin": "SAU",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "high",
+        "description": "Saudi forces conduct more than 50 air raids and 10 missile strikes on Sa'ada governorate between Friday and Saturday, targeting telecommunications towers and a fuel storage tank in Sa'ada city",
+        "descriptionHe": "כוחות סעודיים ביצעו יותר מ-50 תקיפות אוויריות ו-10 תקיפות טילים במחוז צעדה בין יום שישי לשבת, תוך מיקוד במגדלי תקשורת ובמיכל דלק במרכז העיר צעדה",
+        "source": "CIG_telegram",
+        "weapons": [
+          {
+            "type": "other",
+            "count": 50
+          },
+          {
+            "type": "other",
+            "count": 10
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/87805"
+      }
+    },
+    {
+      "id": "iranstrike-1zznoh4is7r40",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87805",
+      "date": "2026-11-28T16:41:39Z",
+      "title": "IranStrike event",
+      "description": "Saudi airstrikes on central Sana'a's Al-Tahrir district damage 13 homes and a shop, injure 15 people; separate raids set a petrol station ablaze in Bani Matar west of the capital",
+      "category": "airstrike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1zznoh4is7r40",
+        "timestamp": "2026-11-28T16:41:39+00:00",
+        "location": "YEM",
+        "origin": "SAU",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Saudi airstrikes on central Sana'a's Al-Tahrir district damage 13 homes and a shop, injure 15 people; separate raids set a petrol station ablaze in Bani Matar west of the capital",
+        "descriptionHe": "תקיפות אוויריות סעודיות בשכונת אל-תחריר במרכז צנעא פגעו ב-13 בתים ובחנות, ופצעו 15 בני אדם; תקיפות נפרדות הציתו תחנת דלק בבני מטר מערבית לבירה",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87805"
+      }
+    },
+    {
+      "id": "iranstrike-dvl8ajwmbeg0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87802",
+      "date": "2026-11-28T16:32:48Z",
+      "title": "IranStrike event",
+      "description": "UKMTO reports vessel 64nm southwest of Balhaf, Yemen was boarded by unidentified individuals who temporarily took command before leaving; vessel continued on its way",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "dvl8ajwmbeg0",
+        "timestamp": "2026-11-28T16:32:48+00:00",
+        "location": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "UKMTO reports vessel 64nm southwest of Balhaf, Yemen was boarded by unidentified individuals who temporarily took command before leaving; vessel continued on its way",
+        "descriptionHe": "מרכז UKMTO מדווח כי ספינה שנמצאה 64 מייל ימי דרום-מערבית לבלחאף שבתימן עלתה עליה גורמים לא מזוהים שנטלו לזמן קצר את השליטה בספינה, לאחר מכן עזבו והספינה המשיכה בדרכה",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87802"
+      }
+    },
+    {
+      "id": "iranstrike-1lp4gog808lc0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134381",
+      "date": "2026-11-28T16:12:22Z",
+      "title": "IranStrike event",
+      "description": "Iranian state media (Tasnim, Fars), citing foreign OSINT sources, report a additional U.S. THAAD battery deployed near Afula, reportedly at a site previously used by Israeli air defenses; unconfirmed",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1lp4gog808lc0",
+        "timestamp": "2026-11-28T16:12:22+00:00",
+        "location": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Iranian state media (Tasnim, Fars), citing foreign OSINT sources, report a additional U.S. THAAD battery deployed near Afula, reportedly at a site previously used by Israeli air defenses; unconfirmed",
+        "descriptionHe": "כלי תקשורת איראניים רשמיים מדווחים, בהסתמך על מקורות אוסינט זרים, על פריסה של סוללת THAAD אמריקאית נוספת באזור עפולה; לא אושר",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134381"
+      }
+    },
+    {
+      "id": "iranstrike-3a7159epfs400",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/65885",
+      "date": "2026-11-28T16:11:59Z",
+      "title": "IranStrike event",
+      "description": "CENTCOM strikes commercial vessel in Gulf of Oman after it attempted to break the U.S. naval blockade and leave Bandar Abbas, Iran",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "usa",
+      "attacker_label": "United States",
+      "attacker_color": "#2563eb",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "irn centcom strikes commercial vessel in gulf of oman after it attemp",
+      "location": "Bandar Abbas",
+      "country": "Iran",
+      "latitude": 27.1832,
+      "longitude": 56.2666,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "bandar abbas",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3a7159epfs400",
+        "timestamp": "2026-11-28T16:11:59+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "CENTCOM strikes commercial vessel in Gulf of Oman after it attempted to break the U.S. naval blockade and leave Bandar Abbas, Iran",
+        "descriptionHe": "פיקוד המרכז האמריקני תקף כלי שיט מסחרי במפרץ עומאן לאחר שניסה לפרוץ את המצור הימי האמריקני וליציאה מנמל בנדר עבאס שבאיראן",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/65885"
+      }
+    },
+    {
+      "id": "iranstrike-1tm0tbemsark0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/65884",
+      "date": "2026-11-28T15:20:04Z",
+      "title": "IranStrike event",
+      "description": "Reuters: hackers breached the U.S. Air Force Cloud One computing platform, potentially exposing military, personnel and logistics data; disruption forced U.S. Cyber Command to assess damage; attackers and any data theft unconfirmed",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1tm0tbemsark0",
+        "timestamp": "2026-11-28T15:20:04+00:00",
+        "location": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Reuters: hackers breached the U.S. Air Force Cloud One computing platform, potentially exposing military, personnel and logistics data; disruption forced U.S. Cyber Command to assess damage; attackers and any data theft unconfirmed",
+        "descriptionHe": "רויטרס: האקרים פרצו לפלטפורמת המחשוב Cloud One של חיל האוויר האמריקאי, מה שעלול לחשוף נתונים רגישים על צבא, כוח אדם ולוגיסטיקה; הפיקוד הסייבר האמריקאי בוחן את הנזק, זהות התוקפים והאם נגנבו נתונים עדיין לא ידועות",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/65884"
+      }
+    },
+    {
+      "id": "iranstrike-1ohzj5uclsxs0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87798",
+      "date": "2026-11-28T14:12:59Z",
+      "title": "IranStrike event",
+      "description": "Satellite imagery reportedly shows Saudi Arabia expanding its ballistic missile factory to produce larger solid-fuel missiles with longer range or heavier payloads",
+      "category": "missile",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1ohzj5uclsxs0",
+        "timestamp": "2026-11-28T14:12:59+00:00",
+        "location": "SAU",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Satellite imagery reportedly shows Saudi Arabia expanding its ballistic missile factory to produce larger solid-fuel missiles with longer range or heavier payloads",
+        "descriptionHe": "תמונות לוויין מצביעות לכאורה על הרחבת מפעל הטילים הבליסטיים של סעודיה לייצור טילים גדולים יותר מדלק מוצק בעלי טווח ארוך יותר או משא כבד יותר",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/87798"
+      }
+    },
     {
       "id": "iranstrike-1powipkpk0xs0",
       "source": "IranStrike",
@@ -8545,6 +9055,56 @@
         "descriptionHe": "צבע אדום בעוטף עזה",
         "source": "idkunim_il",
         "sourceUrl": "https://t.me/idkunim_il/65550"
+      }
+    },
+    {
+      "id": "iranstrike-3kkqwib0y8k00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/87831",
+      "date": "2026-11-13T00:00:00Z",
+      "title": "IranStrike event",
+      "description": "Drone incident at RAF Lakenheath, England: about six drones swarmed the U.S. base, counter-drone systems repelled them, and U.S. bases in the UK were placed on lockdown",
+      "category": "drone",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3kkqwib0y8k00",
+        "timestamp": "2026-11-13T00:00:00+00:00",
+        "location": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "defense",
+        "severity": "medium",
+        "description": "Drone incident at RAF Lakenheath, England: about six drones swarmed the U.S. base, counter-drone systems repelled them, and U.S. bases in the UK were placed on lockdown",
+        "descriptionHe": "אירוע רחפנים בבסיס RAF לאקנהית' באנגליה: כ-6 רחפנים חדרו לבסיס האמריקאי, מערכות נגד-רחפנים הדפו אותם, ובסיסים אמריקאיים נוספים בבריטניה הוכרזו במצב נעילה",
+        "source": "CIG_telegram",
+        "weapons": [
+          {
+            "type": "drone",
+            "count": 6
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/87831"
       }
     },
     {
@@ -98566,6 +99126,51 @@
     }
   ],
   "map_events": [
+    {
+      "id": "iranstrike-3a7159epfs400",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/65885",
+      "date": "2026-11-28T16:11:59Z",
+      "title": "IranStrike event",
+      "description": "CENTCOM strikes commercial vessel in Gulf of Oman after it attempted to break the U.S. naval blockade and leave Bandar Abbas, Iran",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "usa",
+      "attacker_label": "United States",
+      "attacker_color": "#2563eb",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "irn centcom strikes commercial vessel in gulf of oman after it attemp",
+      "location": "Bandar Abbas",
+      "country": "Iran",
+      "latitude": 27.1832,
+      "longitude": 56.2666,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "bandar abbas",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3a7159epfs400",
+        "timestamp": "2026-11-28T16:11:59+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "CENTCOM strikes commercial vessel in Gulf of Oman after it attempted to break the U.S. naval blockade and leave Bandar Abbas, Iran",
+        "descriptionHe": "פיקוד המרכז האמריקני תקף כלי שיט מסחרי במפרץ עומאן לאחר שניסה לפרוץ את המצור הימי האמריקני וליציאה מנמל בנדר עבאס שבאיראן",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/65885"
+      }
+    },
     {
       "id": "iranstrike-1powipkpk0xs0",
       "source": "IranStrike",
