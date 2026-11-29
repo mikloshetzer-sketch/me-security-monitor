@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29 01:18 UTC",
+    "updated": "2026-11-29 10:27 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,54 @@
   "summary": {
     "period_start": "2026-11-23",
     "period_end": "2026-11-29",
-    "total_events": 82,
-    "total_risk": 91.7,
-    "normalized_risk_score": 36.7,
+    "total_events": 86,
+    "total_risk": 96.8,
+    "normalized_risk_score": 38.7,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 33,
-    "security": 4,
-    "political": 7,
-    "other": 38
+    "military": 35,
+    "security": 3,
+    "political": 5,
+    "other": 43
   },
   "source_counts": {
-    "news": 82,
+    "news": 86,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Iran",
-      "risk": 21.25
+      "risk": 23.0
+    },
+    {
+      "name": "Saudi Arabia",
+      "risk": 11.7
+    },
+    {
+      "name": "Israel",
+      "risk": 10.75
     },
     {
       "name": "Yemen",
-      "risk": 11.2
+      "risk": 10.7
     },
     {
       "name": "Gaza Strip",
       "risk": 9.65
-    },
-    {
-      "name": "Saudi Arabia",
-      "risk": 9.6
-    },
-    {
-      "name": "Israel",
-      "risk": 9.4
     }
   ],
   "top_events": [
+    {
+      "score": 2.7,
+      "date": "2026-11-28",
+      "category": "military",
+      "source_type": "news",
+      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253"
+    },
     {
       "score": 2.7,
       "date": "2026-11-28",
@@ -61,9 +70,9 @@
       "date": "2026-11-28",
       "category": "military",
       "source_type": "news",
-      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253"
+      "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj"
     },
     {
       "score": 2.7,
@@ -127,15 +136,6 @@
       "title": "Yemen's Houthis claim attack on Saudi Arabia's largest refinery - Reuters",
       "location": "Yemen",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakM0aVEtei1RVzZkTUVZYlFabWlDYWpzTktyaGU2WHZqaGRkU0hJOHdsNDFUdU5GYzNOYzdZYnkwWnFYZ2daNlNvYkJ3ZWNjeDNTRm5HOUFtNW5nRjNYSVpaaGF0SF9xbjN6S1FpbVJ6MmFBYkdUeF9CMTZKRUdJT2RITmVSelAzWUJtTEIxQTN5Ry1YZEczX29iOHVuc0Q1bllidlBoN0VDNWVzYzZqU2RaNm5JRUctRDdsdGt2ZkEydWRVMV9wQUdHYw"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-11-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
-      "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB"
     }
   ]
 }
