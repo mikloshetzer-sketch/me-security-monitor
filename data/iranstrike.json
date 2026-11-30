@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:25:44Z",
+  "generated_at": "2026-11-30T10:38:21Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -54,17 +54,17 @@
   "statistics": {
     "events_endpoint_records": 1000,
     "feed_event_records": 250,
-    "normalized_events": 2153,
+    "normalized_events": 2154,
     "map_visualizable_events": 292,
-    "non_mappable_events": 1861,
-    "developments": 4
+    "non_mappable_events": 1862,
+    "developments": 3
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2153,
+      "total_events": 2154,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-11-29T18:32:01Z",
+      "latest_event_date": "2026-11-30T06:59:01Z",
       "geocoded_events": 292,
       "geocoded_share": 13.6,
       "top_category": "infrastructure",
@@ -73,25 +73,21 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 55,
-        "previous": 71,
+        "current": 56,
+        "previous": 72,
         "delta": -16,
-        "percent_change": -22.5,
+        "percent_change": -22.2,
         "direction": "decrease"
       },
       "latest_30_days": {
-        "current": 285,
-        "previous": 345,
-        "delta": -60,
-        "percent_change": -17.4,
+        "current": 284,
+        "previous": 340,
+        "delta": -56,
+        "percent_change": -16.5,
         "direction": "decrease"
       }
     },
     "daily_trend": [
-      {
-        "date": "2026-06-03",
-        "count": 0
-      },
       {
         "date": "2026-06-04",
         "count": 0
@@ -807,13 +803,17 @@
       {
         "date": "2026-11-29",
         "count": 5
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1
       }
     ],
     "category_counts": {
       "infrastructure": 648,
       "missile": 465,
       "strike": 294,
-      "drone": 251,
+      "drone": 252,
       "airstrike": 156,
       "movement": 138,
       "ground": 81,
@@ -824,7 +824,7 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1129,
+      "medium": 1130,
       "high": 646,
       "low": 365,
       "critical": 13
@@ -833,7 +833,7 @@
       "unknown": 1445,
       "iran": 446,
       "israel": 221,
-      "usa": 41
+      "usa": 42
     },
     "top_locations": [
       {
@@ -854,7 +854,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 98
+        "count": 99
       },
       {
         "name": "Red Sea",
@@ -920,7 +920,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 98
+        "count": 99
       },
       {
         "name": "Israel",
@@ -945,31 +945,32 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11471,
+    "totalCount": 11472,
     "spotlight": {
       "event": {
-        "id": "3ox40mdctdi00",
-        "timestamp": "2026-11-29T13:16:29+00:00",
+        "id": "sdvmsvcv24g0",
+        "timestamp": "2026-11-30T06:59:01+00:00",
         "location": "IRN",
+        "origin": "USA",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "high",
-        "description": "Persian Gulf oil exports reportedly roughly halved in two weeks amid US-Iran confrontation around the Strait of Hormuz; Middle East exports (excl. Iran) fallen to about 17M bpd from 23.3M pre-war average, per Kpler and Hormuz Strait Tracker estimates",
-        "descriptionHe": "יצוא הנפט מהמפרץ הפרסי ירד לכאורה בכמחצית בתוך שבועיים עם הסלמת העימות בין ארה\"ב לאיראן סביב מיצר הורמוז; יצוא הנפט מהמזרח התיכון (ללא איראן) ירד לכ-17 מיליון חביות ביום מול ממוצע של 23.3 מיליון לפני המלחמה, לפי הערכות Kpler ומעקב מיצר הורמוז",
-        "source": "CIG_telegram",
-        "sourceUrl": "https://t.me/CIG_telegram/87841"
+        "type": "strike",
+        "severity": "medium",
+        "description": "U.S. CENTCOM struck an Iranian unmanned vessel attempting to lay naval mines in the Strait of Hormuz, using precision munitions",
+        "descriptionHe": "פיקוד המרכז של ארה״ב תקף כלי שיט איראני בלתי מאויש שניסה להניח מוקשים ימיים במצר הורמוז באמצעות חימוש מדויק",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134471"
       },
-      "headline": "Global Oil Exports Plummet Amid US-Iran Gulf Confrontation",
-      "headlineHe": "יצוא נפט עולמי צונח בעקבות עימות ארה\"ב-איראן במפרץ",
-      "summary": "Shipping through the Strait of Hormuz has contracted sharply as military tensions threaten one of the world's most critical energy chokepoints, with Middle East exports falling by roughly 27% from pre-conflict levels.",
-      "summaryHe": "הספנות דרך מצר הורמוז התכווצה בחדות כאשר מתח צבאי מאיים על אחד ממעברי האנרגיה הקריטיים בעולם, כשיצוא מהמזרח התיכון ירד בכ-27% מרמות טרום-קונפליקט.",
-      "pickedAt": "2026-11-30T00:00:26.077Z",
+      "headline": "U.S. strikes Iranian vessel laying mines in Strait of Hormuz",
+      "headlineHe": "ארה\"ב תוקפת אונייה איראנית שהנחתה מוקשים במיצר הורמוז",
+      "summary": "The incident marks the latest military escalation in the strategic waterway as tensions over Iranian drone operations and U.S. interdiction efforts intensify.",
+      "summaryHe": "התקרית מסמנת את ההסלמה הצבאית העדכנית בנתיב המימי האסטרטגי כאשר המתיחות על פעולות כיפופי הדרונים האיראניים ומאמצי העכבה האמריקאיים מתעוררות.",
+      "pickedAt": "2026-11-30T09:45:26.192Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-11-30T01:24:17.383Z",
+    "lastUpdated": "2026-11-30T10:36:17.445Z",
     "stale": false,
     "viewerCount": 1,
     "ceasefire": false
@@ -1512,70 +1513,173 @@
   },
   "vitals": {
     "vitals": {
-      "internet": null,
+      "internet": 95,
       "cellular": null,
-      "lastUpdate": "2026-11-30T01:00:19.816Z",
-      "internetHistory": [],
+      "lastUpdate": "2026-11-30T10:30:18.289Z",
+      "internetHistory": [
+        {
+          "t": "2026-11-30T04:10:00.000Z",
+          "v": 100
+        },
+        {
+          "t": "2026-11-30T04:20:00.000Z",
+          "v": 99
+        },
+        {
+          "t": "2026-11-30T04:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-11-30T04:40:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-11-30T04:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-11-30T05:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-11-30T05:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-11-30T05:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-11-30T05:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-11-30T05:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T05:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T06:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T06:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T06:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T06:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T06:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T06:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T07:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-11-30T07:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T07:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T07:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T07:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T07:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T08:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T09:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T10:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-11-30T10:10:00.000Z",
+          "v": 95
+        }
+      ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-11-30T01:00:19.816Z"
+    "lastUpdated": "2026-11-30T10:30:18.289Z"
   },
   "developments": [
     {
-      "id": "iranstrike-c47f2e1a",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-11-29T18:32:01Z",
-      "title": "IranStrike event",
-      "description": "Iran allegedly used Starlink for drone C2; WaPo links to Kuwait strike killing 6 US troops",
-      "category": "other",
-      "severity": "critical",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Iran",
-      "country": "Iran",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "c47f2e1a",
-        "text": "Iran allegedly used Starlink for drone C2; WaPo links to Kuwait strike killing 6 US troops",
-        "textHe": "איראן כביכול השתמשה בסטארלינק לשליטה בדרונים; דיווח מקשר לתקיפה בכווית שהרגה 6 חיילים",
-        "severity": "critical",
-        "timestamp": "2026-11-29T18:32:01+00:00",
-        "entityIds": [
-          "IRN",
-          "USA",
-          "KWT"
-        ],
-        "eventIds": [
-          "lq2halxk9c00",
-          "1fkwco2nyxpc0"
-        ],
-        "sourceCount": 2
-      }
-    },
-    {
-      "id": "iranstrike-b8d93f4c",
+      "id": "iranstrike-a7f2e9d1",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-11-29T13:16:29Z",
       "title": "IranStrike event",
-      "description": "Persian Gulf oil exports halved; 17M bpd vs 23.3M pre-war amid Strait of Hormuz tension",
+      "description": "Persian Gulf exports halved amid US-Iran Strait of Hormuz tensions; oil output fell to 17M bpd",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -1596,9 +1700,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "b8d93f4c",
-        "text": "Persian Gulf oil exports halved; 17M bpd vs 23.3M pre-war amid Strait of Hormuz tension",
-        "textHe": "ייצוא נפט מתוך המפרץ הפרסי חצוי; 17 מיליון בפ״י מול 23.3 מיליון בממוצע",
+        "id": "a7f2e9d1",
+        "text": "Persian Gulf exports halved amid US-Iran Strait of Hormuz tensions; oil output fell to 17M bpd",
+        "textHe": "יצוא מפרס נחתך לחצי וטונות נפט ירדו ל-17 מיליון חביות ליום בעקבות המתיחות בתעלת הורמוז",
         "severity": "high",
         "timestamp": "2026-11-29T13:16:29+00:00",
         "entityIds": [
@@ -1612,14 +1716,58 @@
       }
     },
     {
-      "id": "iranstrike-d61e5b2f",
+      "id": "iranstrike-b4c1f8a2",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-11-30T06:59:01Z",
+      "title": "IranStrike event",
+      "description": "U.S. struck Iranian unmanned mine-laying vessel in Strait of Hormuz with precision munitions",
+      "category": "other",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "medium",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "struck iranian unmanned mine-laying vessel in strait of hormuz w",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "b4c1f8a2",
+        "text": "U.S. struck Iranian unmanned mine-laying vessel in Strait of Hormuz with precision munitions",
+        "textHe": "ארה\"ב תקפה כלי-ים בלתי מאויישת איראנית שניסתה להניח מוקשים בתעלת הורמוז",
+        "severity": "high",
+        "timestamp": "2026-11-30T06:59:01+00:00",
+        "entityIds": [
+          "USA",
+          "IRN"
+        ],
+        "eventIds": [
+          "sdvmsvcv24g0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-c5d2g7b3",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-11-29T11:39:01Z",
       "title": "IranStrike event",
-      "description": "Saudi airstrikes on Ras Isa port; Houthis vow retaliation against Jeddah, Saudi Red Sea",
+      "description": "Saudi airstrikes on Ras Isa port in Yemen; Houthis vow retaliation against Saudi Red Sea ports",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -1640,9 +1788,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "d61e5b2f",
-        "text": "Saudi airstrikes on Ras Isa port; Houthis vow retaliation against Jeddah, Saudi Red Sea",
-        "textHe": "תקיפות סעודיות על נמל ראס עיסא; הוותיים מאיימים על ג׳דה ונמלים סעודיים בים האדום",
+        "id": "c5d2g7b3",
+        "text": "Saudi airstrikes on Ras Isa port in Yemen; Houthis vow retaliation against Saudi Red Sea ports",
+        "textHe": "תקיפה סעודית בנמל ראס עיסא; הפי\"ים הציעו להשיב בתקפות על נמלים סעודים בים סוף",
         "severity": "medium",
         "timestamp": "2026-11-29T11:39:01+00:00",
         "entityIds": [
@@ -1655,26 +1803,28 @@
         ],
         "sourceCount": 2
       }
-    },
+    }
+  ],
+  "events": [
     {
-      "id": "iranstrike-a9c14e7d",
+      "id": "iranstrike-sdvmsvcv24g0",
       "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-11-29T05:36:22Z",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134471",
+      "date": "2026-11-30T06:59:01Z",
       "title": "IranStrike event",
-      "description": "US drone strikes Iranian fishing boat off Sirik; 2 injured, 1 missing reported",
-      "category": "other",
+      "description": "U.S. CENTCOM struck an Iranian unmanned vessel attempting to lay naval mines in the Strait of Hormuz, using precision munitions",
+      "category": "drone",
       "severity": "medium",
-      "attacker": "iran",
-      "attacker_label": "Iran",
-      "attacker_color": "#16a34a",
-      "attacker_confidence": "medium",
+      "attacker": "usa",
+      "attacker_label": "United States",
+      "attacker_color": "#2563eb",
+      "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "us drone strikes iranian fishing boat off sirik;",
-      "location": "Iran",
-      "country": "Iran",
+      "attacker_evidence": "centcom struck an iranian unmanned vessel attempting to lay nava",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -1685,23 +1835,22 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a9c14e7d",
-        "text": "US drone strikes Iranian fishing boat off Sirik; 2 injured, 1 missing reported",
-        "textHe": "דרון אמריקני תקף סירת דיג איראנית; 2 פצועים ו-1 נעדר לפי הדיווח",
+        "id": "sdvmsvcv24g0",
+        "timestamp": "2026-11-30T06:59:01+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
         "severity": "medium",
-        "timestamp": "2026-11-29T05:36:22+00:00",
-        "entityIds": [
-          "USA",
-          "IRN"
-        ],
-        "eventIds": [
-          "iiqcllr04480"
-        ],
-        "sourceCount": 1
+        "description": "U.S. CENTCOM struck an Iranian unmanned vessel attempting to lay naval mines in the Strait of Hormuz, using precision munitions",
+        "descriptionHe": "פיקוד המרכז של ארה״ב תקף כלי שיט איראני בלתי מאויש שניסה להניח מוקשים ימיים במצר הורמוז באמצעות חימוש מדויק",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134471"
       }
-    }
-  ],
-  "events": [
+    },
     {
       "id": "iranstrike-lq2halxk9c00",
       "source": "IranStrike",
