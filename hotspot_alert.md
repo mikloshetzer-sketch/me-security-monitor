@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-11-29T20:34:00.247545+00:00
+**Generated:** 2026-11-30T03:28:05.562467+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Yemen (4.6), prev 24h: 1.0, share: 42%.
+Top current hotspot (by risk): Middle East (0.5), prev 24h: 0.5, share: 100%.
 
 ## X POST VERSION
 
