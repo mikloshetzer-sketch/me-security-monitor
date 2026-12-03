@@ -1,54 +1,117 @@
 {
   "meta": {
-    "updated": "2026-12-02 05:48 UTC",
+    "updated": "2026-12-03 07:25 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
   },
   "summary": {
-    "period_start": "2026-11-26",
-    "period_end": "2026-12-02",
-    "total_events": 83,
-    "total_risk": 91.85,
-    "normalized_risk_score": 36.7,
+    "period_start": "2026-11-27",
+    "period_end": "2026-12-03",
+    "total_events": 95,
+    "total_risk": 100.0,
+    "normalized_risk_score": 40.0,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
     "military": 25,
-    "security": 5,
-    "political": 16,
-    "other": 37
+    "security": 6,
+    "political": 18,
+    "other": 46
   },
   "source_counts": {
-    "news": 83,
+    "news": 95,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Yemen",
-      "risk": 17.1
+      "name": "Israel",
+      "risk": 19.2
     },
     {
       "name": "West Bank",
-      "risk": 16.5
-    },
-    {
-      "name": "Israel",
-      "risk": 10.6
+      "risk": 14.85
     },
     {
       "name": "Iran",
-      "risk": 10.0
+      "risk": 14.25
+    },
+    {
+      "name": "Yemen",
+      "risk": 12.75
     },
     {
       "name": "Lebanon",
-      "risk": 6.9
+      "risk": 10.6
     }
   ],
   "top_events": [
     {
+      "score": 3.0,
+      "date": "2026-12-03",
+      "category": "military",
+      "source_type": "news",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower - Al Jazeera",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR"
+    },
+    {
       "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say - Reuters",
+      "location": "Lebanon",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHRxaFlTUGVveTN4S0ZpbkxveUtZMlRoeFhVS1p0WUhCZHd4YXdwempGNktjNVNGVmgzVUhwRDNqdS1oOHB4VXc4UkdLc3NJUUMtbzY0czZ1ejNPVy1KYWk4TERGVk1sMlg1RmRsNUl0dXQzSng1TU5VOWhsNmItZDRyRHgwdWphbkFRSGs3OFZ0MEwzSXNFbWpHdEk1UjR0UUJkd0JhSlR5NDJaNHk4MjBnbWtyQVdHX2VJbXJWeVUxcUg0dkRfY0kwSHU"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israel says tests of new Arrow-4 missile defence system a success - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXNPekNUbTdzRXVYOUQyTUxiWFNIMWxQOGZKa2h2MFF2c1hqYkdmUkhTcmRKSl9tek1NLW5rTjhPQzdFcDNFcUZ2TXZMYjFlS1VWNnU1ZkZNa2tmcENmM1Q5OHJGN3lDZWl3dDFCendvZWZQQm8tWF9YZk1TVzJ0dEw0VUp5VXdXOE5TcmF6bGV4X0tzMmlSczZpLVlYUjQtVTJhQUlwVnN3OHdxcms1MEdWamI"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Albania uses Israeli drones to curb protests - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzBUWUJUb2E0Nmh0SnZ0NHVQRWpld3RlWW9VamRFczJCaXlGX1liSVZCSVlJVVdwV29fdGU2ZVAwNmpzZWt3X0RkLUdxR2VOVzVSWlI4M0c5REhITlZ3Ti1TOHN5MmhIVHZ1b0k5azlHMVZkUW9KUF8xUFkyZEVBS052cVJKMUhGd0JZcGlHZV9qMEgyUDZyM3MtNNIBoAFBVV95cUxQZXlVdmJkVS1NSW83ZlR5a0VKbnV3U01ZWTFkY2hBSkV3RXZFc0JLYks0Y1JpS0tUQU9UbG9rVUhSd0JkdlNHU01Jb0FSRDBTNmpnS01zT2ZaU2FnSUhVTlk3QVpPZ21oWEp1UHg2ZlBoSTFTUHZqa1U5YjZubDg4ZGdOcVdCR2c1dVg3WXFUV2xnOFpXYVkwVU1JTC1UZ3I3"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "King Charles speaks out against Israeli settler attacks on churches - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnRQUGFpRzdpaDJZVDVZVl9UdVJQcEhFZ2taSXpybktQLVN1dUtGU055ZW8yUTVkTUFYV3JRNU1SSmEtWC1mR3pnOXdoM2NZZUp0NVlMbG9ybmcyV05fMFltTjA4UXZEY3MwT3FfaEs1VEdwZ0stY25ieFFVNGtGVng4VjZpZVZjb3M3OTBCTlBYMVNjUElURHhnd2ZuWjVoSjZ6cUVDUWszLTdo0gGyAUFVX3lxTE90S1F6LUZ1ZzBkZ2tBYzFoM0p1ODFmQVg4d0hFZUp3ejZKYWFMZHBiMEUxN2RvY29sc1RfOGRpWVloQVkzVFZyT2JhNGdHc0MtSGlRdzFTNGxmclI5TXJiak43V1JNSE1VOGE2dWJKTDlyVVJvUXVfVXliOW1iOHVLSVpOV1VrTnkzVVhLU3NIQmJEdnNORmpWRGdMYTM0WjhpNW5IOWRtLTR0NWhwM194bFE"
+    },
+    {
+      "score": 2.4,
       "date": "2026-12-01",
       "category": "military",
       "source_type": "news",
@@ -57,7 +120,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE"
     },
     {
-      "score": 2.7,
+      "score": 2.4,
       "date": "2026-12-01",
       "category": "military",
       "source_type": "news",
@@ -66,76 +129,13 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0hTWkNlbkpUdThLdHBzZ1BZWk1jU2FNMGtTblF5bVB3Nl85bnY3LVZSUzYwcHdMV2FEZkNxdTRWLTlMM1hDTTRnMTJMYjUtQnJkckN3SllJcnVoczYydGx3RUpyMzV6ejF1QjF4ODRoN1RfWUx3Uk16VW1fRjNCU1czd1o1c3RiRm5La2VVZDZTZldjRUpSbzZPUjB6VTFtOU9hcF9xT09CenYwYVN4ZFJ1TQ"
     },
     {
-      "score": 2.7,
+      "score": 2.4,
       "date": "2026-12-01",
       "category": "military",
       "source_type": "news",
       "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict - Reuters",
       "location": "Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXZuckRjZmhHOEFHd3VfNUpmQWhucXZPMTVfX0Q1TVJvNkcxdGM5YXlMMWdMeE1ZZjQxUGRaVHBDQ0RXS0wyNkRXN3BlSjRReDVxbkRvX19uNFV4RTEtb0pOQUFKcGdhRTJkWl9RRnhuNWJIaC1DejhrdDctV2VtbFBtZWNSekFDbVdlRjMyazJWQV8tTTFCV0VUZHF1OTdTWkdfYmYzR2JVZw"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
-      "location": "United Arab Emirates",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3d3di1wY0lXeVEwUHVOc0JpQUQxNlp3WUFOMWlVWFdNYXgtbTFOa1lJMzB3RHhieGQ3M0N4akVnYVpNMFVNc1hMMUN3SzhOSEQ1OUNRX2hDenU1M3VyQWpBd1NNV3h4eFptX2xCNXR4SlJ4aDFrU2RzUFkyUDcxVmYzU2syaFRINjhMUnI0U0F3Zm9UejBB"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Vatican condemns Israeli settler attacks on West Bank churches - Reuters",
-      "location": "West Bank",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFIzaVJLUVhLYi1hTmhla0tOeXJ3YldVU254OF9ZLU43MVN1bmJTcDB6NU5yZGJjZnRaU0REMWRXRzZPeFN2SUxFWTVTMDVMaDQ5enpiWjg5QllGV2xKenBuVnE3VjBKNDQ5TXRWQzFyaGVJZGZiZjdkWGEydlBTcm13NHMtV25zT0hSenZCTkhIZjNzOWpFWk1jTy0tZGJOV1hB"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "location": "West Bank",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
-      "location": "West Bank",
-      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-      "location": "West Bank",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFl2cjJCOWhzVVgyc211NlgzaW0tOEpkTUtIdEdpeXRXMEdjZ0Y2d1VDYmZtcnpZWGRKTnc3QVQwSGlHZzBUdEFwSVExODlsMGJQTHVOV2JfelBQejE1S1g0YzJCcDV3V0hzYjNHbHUxazdQajZCVGRyLTRzQzlaSHFJczE5R1hCbUhmNlkxYkx2ZFVrS1JFVVZEYW5MYW8yMVlYSHNoZHlwbmpsYzlDLVhB0gG3AUFVX3lxTE9tNlk5bFZNYmswYjZlS2NRa1RJVXljZlVQdEl1cmdTZENveExoaUZSci1oVllqNXYzLW53Rl82aExsNTJFaXVFS3dWZUsweUhySmpTcjFWVDRoOG83MmYyNEl0cE83VzFEd0ZtNnZrNlBmYTctYVhJZWxBVnJtVFFUaXEtNFR4YXl2clI4NFVwWEpCMnhLYVQwNjIwOVlmdVBSWW1PbTYtUXR2czdOankzYlFuQVRHOA"
     }
   ]
 }
