@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:38:14Z",
+  "generated_at": "2026-12-04T17:27:11Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -54,18 +54,18 @@
   "statistics": {
     "events_endpoint_records": 1000,
     "feed_event_records": 250,
-    "normalized_events": 2188,
-    "map_visualizable_events": 300,
-    "non_mappable_events": 1888,
-    "developments": 4
+    "normalized_events": 2198,
+    "map_visualizable_events": 301,
+    "non_mappable_events": 1897,
+    "developments": 3
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2188,
+      "total_events": 2198,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-04T07:59:47Z",
-      "geocoded_events": 300,
+      "latest_event_date": "2026-12-04T16:15:53Z",
+      "geocoded_events": 301,
       "geocoded_share": 13.7,
       "top_category": "infrastructure",
       "top_location": "Unknown",
@@ -73,17 +73,17 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 51,
-        "previous": 56,
-        "delta": -5,
-        "percent_change": -8.9,
+        "current": 56,
+        "previous": 59,
+        "delta": -3,
+        "percent_change": -5.1,
         "direction": "stable"
       },
       "latest_30_days": {
-        "current": 289,
-        "previous": 328,
-        "delta": -39,
-        "percent_change": -11.9,
+        "current": 298,
+        "previous": 322,
+        "delta": -24,
+        "percent_change": -7.5,
         "direction": "stable"
       }
     },
@@ -806,39 +806,39 @@
       },
       {
         "date": "2026-12-04",
-        "count": 4
+        "count": 14
       }
     ],
     "category_counts": {
-      "infrastructure": 660,
-      "missile": 472,
-      "strike": 296,
-      "drone": 258,
+      "infrastructure": 663,
+      "missile": 473,
+      "strike": 298,
+      "drone": 259,
       "airstrike": 157,
-      "movement": 141,
-      "ground": 84,
+      "movement": 142,
+      "ground": 85,
       "explosion": 78,
-      "alert": 23,
+      "alert": 24,
       "defense": 13,
       "political": 5,
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1146,
+      "medium": 1152,
       "high": 654,
-      "low": 375,
+      "low": 379,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1474,
+      "unknown": 1482,
       "iran": 451,
-      "israel": 221,
+      "israel": 223,
       "usa": 42
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 826
+        "count": 827
       },
       {
         "name": "Iran",
@@ -874,7 +874,7 @@
       },
       {
         "name": "Syria",
-        "count": 39
+        "count": 47
       },
       {
         "name": "Nabatieh",
@@ -900,7 +900,7 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 826
+        "count": 827
       },
       {
         "name": "Iran",
@@ -908,7 +908,7 @@
       },
       {
         "name": "Lebanon",
-        "count": 176
+        "count": 177
       },
       {
         "name": "Jordan",
@@ -927,12 +927,12 @@
         "count": 73
       },
       {
-        "name": "Red Sea",
-        "count": 57
+        "name": "Syria",
+        "count": 61
       },
       {
-        "name": "Syria",
-        "count": 53
+        "name": "Red Sea",
+        "count": 57
       },
       {
         "name": "Palestinian territories",
@@ -945,34 +945,34 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11506,
+    "totalCount": 11516,
     "spotlight": {
       "event": {
-        "id": "h519617a0qw0",
-        "timestamp": "2026-12-04T07:59:47+00:00",
-        "location": "SAU",
-        "origin": "YEM",
+        "id": "8ugocf0c1zw0",
+        "timestamp": "2026-12-04T16:15:53+00:00",
+        "location": "SYR",
+        "origin": "ISR",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "high",
-        "description": "Saudi media report a Houthi strike killed senior Syrian officers, including the navy commander and navy chief of staff, at a site whose location is not specified",
-        "descriptionHe": "סעודיה: האתר בו נהרגו הקצינים הסורים הבכירים (בהם מפקד חיל הים ורמ\"ט חיל הים) כתוצאה מתקיפה חות'ית",
-        "source": "abualiexpress",
-        "sourceUrl": "https://t.me/abualiexpress/134721"
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF fires on Syrian Bedouin infiltrators in Golan buffer zone with attack helicopters and drones, six suspects killed per IDF confirmation",
+        "descriptionHe": "צה\"ל פתח באש על מסתננים בדווים סורים באזור החיץ ברמת הגולן במסוקי תקיפה ומזל\"טים, שישה חשודים נהרגו לפי אישור צה\"ל",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88005"
       },
-      "headline": "Houthi Strike Kills Syrian Navy Commander in Saudi Arabia",
-      "headlineHe": "תקיפת חוות׳י הורגת את מפקד הצי הסורי בערב הסעודית",
-      "summary": "Saudi media reports a precision Houthi operation claimed senior Syrian military leadership at an undisclosed location, escalating cross-border strikes amid broader regional tensions.",
-      "summaryHe": "תקשורת סעודית מדווחת על פעולת חוות׳י דقיקה שהרגה מנהיגות צבאית סורית בכירה במיקום לא חשוף, במסגרת הסלמה של תקיפות חוצות גבולות.",
-      "pickedAt": "2026-12-04T08:00:26.067Z",
+      "headline": "IDF eliminates six armed infiltrators in Golan buffer zone",
+      "headlineHe": "צה\"ל חיסל שישה משתנסים חמושים בגולן",
+      "summary": "The incident represents the latest in a series of cross-border security operations along the Syria-Israel frontier involving militant cells attempting to breach Israeli territory.",
+      "summaryHe": "התקادם מייצג את העדכני ביותר בסדרה של פעולות אבטחה חוצות גבול לאורך קו הגבול סוריה-ישראל הכוללות תאים מיליטנטיים המנסים לפרוץ לשטח ישראלי.",
+      "pickedAt": "2026-12-04T17:15:25.653Z",
       "state": "SPOTLIGHT"
     },
-    "lastUpdated": "2026-12-04T08:36:17.519Z",
+    "lastUpdated": "2026-12-04T17:18:17.352Z",
     "stale": false,
-    "viewerCount": 0,
+    "viewerCount": 3,
     "ceasefire": false
   },
   "summary": {
@@ -1513,226 +1513,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 95,
+      "internet": 96,
       "cellular": null,
-      "lastUpdate": "2026-12-04T08:00:35.394Z",
+      "lastUpdate": "2026-12-04T17:00:21.268Z",
       "internetHistory": [
-        {
-          "t": "2026-12-03T08:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T08:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T08:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T08:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T08:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T08:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T09:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T10:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T10:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T10:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T10:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T10:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T10:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T11:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T11:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T11:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T11:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T11:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T11:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T12:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T12:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T12:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T12:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-03T12:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T12:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T13:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T14:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T15:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T15:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T15:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T15:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T15:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T15:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T16:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T16:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T16:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T16:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-03T16:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-03T16:50:00.000Z",
-          "v": 97
-        },
         {
           "t": "2026-12-03T17:00:00.000Z",
           "v": 97
@@ -2088,24 +1872,290 @@
         {
           "t": "2026-12-04T07:40:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-04T07:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T08:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T09:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T10:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T11:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T12:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T12:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T12:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T12:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T12:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T12:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T13:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T13:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T13:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T13:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T13:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T13:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T14:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T14:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T14:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-04T14:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T14:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T14:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T15:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T16:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T16:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T16:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T16:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-04T16:40:00.000Z",
+          "v": 96
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-04T08:00:35.394Z"
+    "lastUpdated": "2026-12-04T17:00:21.268Z"
   },
   "developments": [
     {
-      "id": "iranstrike-7f2a1b4c",
+      "id": "iranstrike-a7f2c3e1",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-04T16:15:53Z",
+      "title": "IranStrike event",
+      "description": "IDF eliminates 6-member armed cell near Syria-Israel border; helicopter lightly damaged",
+      "category": "other",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "a7f2c3e1",
+        "text": "IDF eliminates 6-member armed cell near Syria-Israel border; helicopter lightly damaged",
+        "textHe": "צה\"ל חיסל תא של 6 מזוינים ליד הגבול סוריה-ישראל; הליקופטר נפגע קל",
+        "severity": "high",
+        "timestamp": "2026-12-04T16:15:53+00:00",
+        "entityIds": [
+          "ISR",
+          "SYR"
+        ],
+        "eventIds": [
+          "8ugocf0c1zw0",
+          "27rgacainmm80",
+          "2huol9vft1600",
+          "v3e5on0wesw0",
+          "2xpqvoq980200",
+          "2rxdwnhmha800",
+          "3455m1kyapy0"
+        ],
+        "sourceCount": 4
+      }
+    },
+    {
+      "id": "iranstrike-b4e9d2f5",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-03T19:49:53Z",
       "title": "IranStrike event",
-      "description": "Houthis strike Saudi energy infrastructure; Syrian officers killed in Saudi Arabia",
+      "description": "Houthi strikes target Saudi military; unverified reports claim Syrian Navy commander killed",
       "category": "other",
-      "severity": "critical",
+      "severity": "high",
       "attacker": "unknown",
       "attacker_label": "Unknown actor",
       "attacker_color": "#64748b",
@@ -2124,10 +2174,10 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "7f2a1b4c",
-        "text": "Houthis strike Saudi energy infrastructure; Syrian officers killed in Saudi Arabia",
-        "textHe": "חות'ים תוקפים תשתיות אנרגיה סעודיות; קצינים סוריים נהרגו בערב הסעודית",
-        "severity": "critical",
+        "id": "b4e9d2f5",
+        "text": "Houthi strikes target Saudi military; unverified reports claim Syrian Navy commander killed",
+        "textHe": "התקפות חותיים במטרות צבאיות סעודיות; דיווחים לא מאומתים על מות מפקד חיל הים הסורי",
+        "severity": "high",
         "timestamp": "2026-12-03T19:49:53+00:00",
         "entityIds": [
           "YEM",
@@ -2136,112 +2186,20 @@
         ],
         "eventIds": [
           "1hxxpo4wedi80",
-          "cohq7tiumx40",
-          "28zqj5flqa3o0",
-          "x0enwmyqe5c0"
+          "h519617a0qw0"
         ],
-        "sourceCount": 3
+        "sourceCount": 2
       }
     },
     {
-      "id": "iranstrike-9e3c5d2b",
+      "id": "iranstrike-c6b1a4d8",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-03T15:07:39Z",
-      "title": "IranStrike event",
-      "description": "Iran claims drone strikes on U.S. radar sites in Bahrain; U.S. replacing losses",
-      "category": "other",
-      "severity": "high",
-      "attacker": "iran",
-      "attacker_label": "Iran",
-      "attacker_color": "#16a34a",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "iran claims drone strikes on u.s.",
-      "location": "Iran",
-      "country": "Iran",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "9e3c5d2b",
-        "text": "Iran claims drone strikes on U.S. radar sites in Bahrain; U.S. replacing losses",
-        "textHe": "איראן טוענת להתקפות רחפנים על אתרי רדאר אמריקאיים בחרטום",
-        "severity": "high",
-        "timestamp": "2026-12-03T15:07:39+00:00",
-        "entityIds": [
-          "IRN",
-          "USA",
-          "BHR"
-        ],
-        "eventIds": [
-          "1zv0fnuet5q80",
-          "c73mnwh0r680"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-a4f6c8e1",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-04T07:51:01Z",
+      "date": "2026-12-04T07:40:22Z",
       "title": "IranStrike event",
       "description": "Lebanese Army clashes with Hezbollah supporters; grenade attack wounds 3 soldiers",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "a4f6c8e1",
-        "text": "Lebanese Army clashes with Hezbollah supporters; grenade attack wounds 3 soldiers",
-        "textHe": "צבא לבנון התנגש עם תומכי חזבאללה; התקפת רימון פגעה ב-3 חיילים",
-        "severity": "high",
-        "timestamp": "2026-12-04T07:51:01+00:00",
-        "entityIds": [
-          "LBN"
-        ],
-        "eventIds": [
-          "22eu6x0os60w0",
-          "1eskmvo3h16o0"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-b5d7a9f2",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-03T19:49:53Z",
-      "title": "IranStrike event",
-      "description": "Saudi forces destroy Houthi ballistic missile TEL in Yemen's Hujjah",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2262,23 +2220,477 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "b5d7a9f2",
-        "text": "Saudi forces destroy Houthi ballistic missile TEL in Yemen's Hujjah",
-        "textHe": "כוחות סעודיים הרסו משגר טילים בליסטיים של חות'ים בחוג'ה",
+        "id": "c6b1a4d8",
+        "text": "Lebanese Army clashes with Hezbollah supporters; grenade attack wounds 3 soldiers",
+        "textHe": "צבא לבנון התנגש עם תומכי חזבאללה; התקפת רימון פצעה 3 חיילים",
         "severity": "medium",
-        "timestamp": "2026-12-03T19:49:53+00:00",
+        "timestamp": "2026-12-04T07:40:22+00:00",
         "entityIds": [
-          "SAU",
-          "YEM"
+          "LBN"
         ],
         "eventIds": [
-          "3ccgqg55ll400"
+          "22eu6x0os60w0",
+          "3m0psnprv6y00",
+          "1eskmvo3h16o0",
+          "3o4233zp7oq00"
         ],
         "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-8ugocf0c1zw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88005",
+      "date": "2026-12-04T16:15:53Z",
+      "title": "IranStrike event",
+      "description": "IDF fires on Syrian Bedouin infiltrators in Golan buffer zone with attack helicopters and drones, six suspects killed per IDF confirmation",
+      "category": "drone",
+      "severity": "medium",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "syr idf fires on syrian bedouin infiltrators in golan buffer zo",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "8ugocf0c1zw0",
+        "timestamp": "2026-12-04T16:15:53+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF fires on Syrian Bedouin infiltrators in Golan buffer zone with attack helicopters and drones, six suspects killed per IDF confirmation",
+        "descriptionHe": "צה\"ל פתח באש על מסתננים בדווים סורים באזור החיץ ברמת הגולן במסוקי תקיפה ומזל\"טים, שישה חשודים נהרגו לפי אישור צה\"ל",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88005"
+      }
+    },
+    {
+      "id": "iranstrike-27rgacainmm80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134753",
+      "date": "2026-12-04T15:10:50Z",
+      "title": "IranStrike event",
+      "description": "IDF forces kill at least four militants in the security zone of southern Syria; a combat helicopter sent to the scene was lightly damaged by small arms fire and landed safely in the Golan Heights",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "27rgacainmm80",
+        "timestamp": "2026-12-04T15:10:50+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF forces kill at least four militants in the security zone of southern Syria; a combat helicopter sent to the scene was lightly damaged by small arms fire and landed safely in the Golan Heights",
+        "descriptionHe": "כוחות צה\"ל חיסלו לפחות ארבעה מחבלים במרחב הביטחון בדרום סוריה; מסוק קרב שהוקפץ למקום נפגע קלות מירי נשק קל ונחת בבטחה ברמת הגולן",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134753"
+      }
+    },
+    {
+      "id": "iranstrike-2huol9vft1600",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134749",
+      "date": "2026-12-04T13:43:19Z",
+      "title": "IranStrike event",
+      "description": "Arab media report 4 Syrians killed by IDF fire, apparently from an attack helicopter, after approaching an IDF position near Wadi Abidin in the Yarmouk basin, southern Syria; video shows a helicopter firing flares",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "ia report 4 syrians killed by idf fire, apparently from an attack helicopter, after approaching an idf position nea",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2huol9vft1600",
+        "timestamp": "2026-12-04T13:43:19+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Arab media report 4 Syrians killed by IDF fire, apparently from an attack helicopter, after approaching an IDF position near Wadi Abidin in the Yarmouk basin, southern Syria; video shows a helicopter firing flares",
+        "descriptionHe": "כלי תקשורת ערבים מדווחים על 4 סורים שחוסלו מירי של צה\"ל (ככל הנראה ירי ממסוק קרב) לאחר שהתקרבו לעמדה של צה\"ל באזור ואדי עאבדין באגן הירמוך בדרום סוריה",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134749"
+      }
+    },
+    {
+      "id": "iranstrike-2xpqvoq980200",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66108",
+      "date": "2026-12-04T13:11:02Z",
+      "title": "IranStrike event",
+      "description": "Shoulder-fired RPG-type missile launched toward military assets during exchange of fire in southern Syria; missile did not hit and caused no damage",
+      "category": "missile",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2xpqvoq980200",
+        "timestamp": "2026-12-04T13:11:02+00:00",
+        "location": "SYR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "low",
+        "description": "Shoulder-fired RPG-type missile launched toward military assets during exchange of fire in southern Syria; missile did not hit and caused no damage",
+        "descriptionHe": "טיל כתף דמוי RPG שוגר לעבר אמצעים צבאיים במהלך חילופי אש בדרום סוריה; הטיל לא פגע ולא גרם נזק",
+        "source": "idkunim_il",
+        "weapons": [
+          {
+            "type": "rocket",
+            "count": 1
+          }
+        ],
+        "sourceUrl": "https://t.me/idkunim_il/66108"
+      }
+    },
+    {
+      "id": "iranstrike-v3e5on0wesw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66107",
+      "date": "2026-12-04T13:06:04Z",
+      "title": "IranStrike event",
+      "description": "IDF reports at least four of a six-member armed cell eliminated; the cell is the group sought near the Syria-Israel border",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "v3e5on0wesw0",
+        "timestamp": "2026-12-04T13:06:04+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF reports at least four of a six-member armed cell eliminated; the cell is the group sought near the Syria-Israel border",
+        "descriptionHe": "מדובר בחוליה של שישה מחבלים. עד כה צה״ל חיסל לפחות ארבעה מהם",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66107"
+      }
+    },
+    {
+      "id": "iranstrike-1dmtvrf97m3k0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66104",
+      "date": "2026-12-04T12:51:18Z",
+      "title": "IranStrike event",
+      "description": "Special forces units dispatched to the area to locate the armed suspects near the Syria-Israel border",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1dmtvrf97m3k0",
+        "timestamp": "2026-12-04T12:51:18+00:00",
+        "location": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Special forces units dispatched to the area to locate the armed suspects near the Syria-Israel border",
+        "descriptionHe": "יחידות מיוחדות הוקפצו למרחב במטרה לאתר את המחבלים",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66104"
+      }
+    },
+    {
+      "id": "iranstrike-hr4ri3yhpaw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66102",
+      "date": "2026-12-04T12:45:40Z",
+      "title": "IranStrike event",
+      "description": "Residents of nearby communities instructed to remain in their homes amid fighting near the Syria-Israel border",
+      "category": "infrastructure",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "hr4ri3yhpaw0",
+        "timestamp": "2026-12-04T12:45:40+00:00",
+        "location": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Residents of nearby communities instructed to remain in their homes amid fighting near the Syria-Israel border",
+        "descriptionHe": "התושבים ביישובים הסמוכים הונחו להישאר בבתיהם בעקבות הלחימה בסמוך לגבול ישראל-סוריה",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66102"
+      }
+    },
+    {
+      "id": "iranstrike-2rxdwnhmha800",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66101",
+      "date": "2026-12-04T12:44:34Z",
+      "title": "IranStrike event",
+      "description": "Attack helicopter opens fire at suspects in Syria; additional attack helicopters and aircraft scrambled to the area",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2rxdwnhmha800",
+        "timestamp": "2026-12-04T12:44:34+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Attack helicopter opens fire at suspects in Syria; additional attack helicopters and aircraft scrambled to the area",
+        "descriptionHe": "מסוק קרב פתח באש לעבר חשודים בסוריה; מסוקי קרב וכלי טיס נוספים הוזנקו למרחב",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66101"
+      }
+    },
+    {
+      "id": "iranstrike-3455m1kyapy0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66100",
+      "date": "2026-12-04T12:34:09Z",
+      "title": "IranStrike event",
+      "description": "4 armed suspects detected hundreds of meters from the Syria-Israel border; large forces deployed to search the area and alert raised in nearby Golan Heights communities",
+      "category": "alert",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3455m1kyapy0",
+        "timestamp": "2026-12-04T12:34:09+00:00",
+        "location": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "medium",
+        "description": "4 armed suspects detected hundreds of meters from the Syria-Israel border; large forces deployed to search the area and alert raised in nearby Golan Heights communities",
+        "descriptionHe": "זוהו 4 חשודים חמושים במרחק מאות מטרים מגבול סוריה-ישראל; כוחות רבים הוצבו לסריקות והועלתה כוננות ביישובי רמת הגולן הסמוכים",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66100"
+      }
+    },
+    {
+      "id": "iranstrike-3m0psnprv6y00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134743",
+      "date": "2026-12-04T12:16:14Z",
+      "title": "IranStrike event",
+      "description": "Hezbollah supporters burn tires and fire fireworks at Lebanese army troops on the Beirut airport road; Lebanese army moves forces to push them off the central axis",
+      "category": "ground",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3m0psnprv6y00",
+        "timestamp": "2026-12-04T12:16:14+00:00",
+        "location": "LBN",
+        "origin": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Hezbollah supporters burn tires and fire fireworks at Lebanese army troops on the Beirut airport road; Lebanese army moves forces to push them off the central axis",
+        "descriptionHe": "תומכי חיזבאללה מבעירים צמיגים ומבצעים ירי ישיר של זיקוקים לעבר חיילי צבא לבנון בכביש המוביל לשדה התעופה של ביירות; צבא לבנון מקדם כוחות כדי לדחוק אותם מהציר המרכזי",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134743"
+      }
+    },
     {
       "id": "iranstrike-h519617a0qw0",
       "source": "IranStrike",
@@ -101518,6 +101930,51 @@
     }
   ],
   "map_events": [
+    {
+      "id": "iranstrike-3m0psnprv6y00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/134743",
+      "date": "2026-12-04T12:16:14Z",
+      "title": "IranStrike event",
+      "description": "Hezbollah supporters burn tires and fire fireworks at Lebanese army troops on the Beirut airport road; Lebanese army moves forces to push them off the central axis",
+      "category": "ground",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3m0psnprv6y00",
+        "timestamp": "2026-12-04T12:16:14+00:00",
+        "location": "LBN",
+        "origin": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Hezbollah supporters burn tires and fire fireworks at Lebanese army troops on the Beirut airport road; Lebanese army moves forces to push them off the central axis",
+        "descriptionHe": "תומכי חיזבאללה מבעירים צמיגים ומבצעים ירי ישיר של זיקוקים לעבר חיילי צבא לבנון בכביש המוביל לשדה התעופה של ביירות; צבא לבנון מקדם כוחות כדי לדחוק אותם מהציר המרכזי",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/134743"
+      }
+    },
     {
       "id": "iranstrike-3o4233zp7oq00",
       "source": "IranStrike",
