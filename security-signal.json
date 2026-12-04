@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-04 06:51 UTC",
+    "updated": "2026-12-04 17:01 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-11-28",
     "period_end": "2026-12-04",
-    "total_events": 108,
-    "total_risk": 105.15,
-    "normalized_risk_score": 42.1,
+    "total_events": 62,
+    "total_risk": 62.0,
+    "normalized_risk_score": 24.8,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 27,
-    "security": 6,
-    "political": 18,
-    "other": 57
+    "military": 17,
+    "security": 2,
+    "political": 9,
+    "other": 34
   },
   "source_counts": {
-    "news": 108,
+    "news": 62,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Israel",
-      "risk": 26.05
+      "name": "Iran",
+      "risk": 12.0
     },
     {
       "name": "West Bank",
-      "risk": 14.25
+      "risk": 11.8
     },
     {
-      "name": "Iran",
-      "risk": 11.2
+      "name": "Israel",
+      "risk": 8.6
+    },
+    {
+      "name": "Syria",
+      "risk": 5.8
     },
     {
       "name": "Lebanon",
-      "risk": 9.3
-    },
-    {
-      "name": "Yemen",
-      "risk": 9.15
+      "risk": 5.7
     }
   ],
   "top_events": [
@@ -61,9 +61,9 @@
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
-      "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia - Al Jazeera",
-      "location": "Syria",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c"
+      "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "score": 2.7,
@@ -84,31 +84,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-03",
+      "score": 2.4,
+      "date": "2026-12-02",
       "category": "military",
       "source_type": "news",
-      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower - Al Jazeera",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-03",
-      "category": "military",
-      "source_type": "news",
-      "title": "Four injured in Riyadh after Houthi missile intercepted - Al Jazeera",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmpIWjFvLVhBeUk0V21mRXhRY2d2UVBjdl9sa29USkhOSUpkYzZNczF3b2RNYU5fRDhiMjEzLVRiTnhFM01qUlRwZjJjX3E0dVJrelFNdmNEU2hkMzJuNVV5MmVTbGU1VERvdTRDNTVoc1loQS1IR1BJbUljQVpXVk9XODdwYm5JNmN6Ui1VdktJcVI5TzBvMERMeDVvUHZxd3JGZi1UQWpaZ9IBrwFBVV95cUxPSkZaV2FUMERBTnZvTDRKTjNLOUljTTdvcXo4eXdaUTNfRUhGdUJrSEJTRnFISlB6aGtUWURmOHpnNHJWalUzTlNwVE5GUUg4dmsxVUU1TTZweVJucFNCdGJWNGdSR2FRQWx6Z0NCTXhoYmpBaVFqNngzdFNpUThnQkFQeVJmNzhoSUNiQktYbVVXVWcxWW55UUxQSzh3WXdicWhYSWFTMkdyQ0dfaDdB"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-03",
-      "category": "military",
-      "source_type": "news",
-      "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board - Al Jazeera",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVRlUWgzdnZXYm9qN2RZbXlFUWotN3RRY1pyVGh3bVlpaktTcVgxeV9udlVNWmxuVDVENTNVbjBsY0xEMWRScDcwYzVQR0xfampKRkJGVElNck1lUVNwaGRCWVRsRHlLNVFfbVctTTBPdW9lQXhLQzRhek02OC1CYlhqcVU1cWFuTEN3VlBETmFCV2JrRl9UNE41aGI5NlB2Mkk2QWtDSjR5LUZDbEVCedIBtgFBVV95cUxQVXFlMFFYQzhKQmYtSVVNYk1CXzZkNW1tdmpLTFBKMnZyNERxSUdNcE04Qnl0bFpnNVBIMlhMZlpuQnYyVVlvSVlaV1ZLVl9vdS1RYWhPYVJKYjlGMnE2c1Q4R1FNSzNseFZOVW1RV01qbVB5SFVuTzRJcTZJc2NSSUxmZGctQ2EtbW90b29RWTF6M0NFMEt3ZTlsSjkxeTlCT21lSHBmdnQzSUVKdWtjY2QxRU50QQ"
+      "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ"
     },
     {
       "score": 2.4,
@@ -124,18 +106,36 @@
       "date": "2026-12-02",
       "category": "military",
       "source_type": "news",
-      "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ"
+      "title": "Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say - Reuters",
+      "location": "Lebanon",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHRxaFlTUGVveTN4S0ZpbkxveUtZMlRoeFhVS1p0WUhCZHd4YXdwempGNktjNVNGVmgzVUhwRDNqdS1oOHB4VXc4UkdLc3NJUUMtbzY0czZ1ejNPVy1KYWk4TERGVk1sMlg1RmRsNUl0dXQzSng1TU5VOWhsNmItZDRyRHgwdWphbkFRSGs3OFZ0MEwzSXNFbWpHdEk1UjR0UUJkd0JhSlR5NDJaNHk4MjBnbWtyQVdHX2VJbXJWeVUxcUg0dkRfY0kwSHU?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "score": 2.4,
       "date": "2026-12-02",
       "category": "military",
       "source_type": "news",
-      "title": "Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say - Reuters",
-      "location": "Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHRxaFlTUGVveTN4S0ZpbkxveUtZMlRoeFhVS1p0WUhCZHd4YXdwempGNktjNVNGVmgzVUhwRDNqdS1oOHB4VXc4UkdLc3NJUUMtbzY0czZ1ejNPVy1KYWk4TERGVk1sMlg1RmRsNUl0dXQzSng1TU5VOWhsNmItZDRyRHgwdWphbkFRSGs3OFZ0MEwzSXNFbWpHdEk1UjR0UUJkd0JhSlR5NDJaNHk4MjBnbWtyQVdHX2VJbXJWeVUxcUg0dkRfY0kwSHU"
+      "title": "Israel says tests of new Arrow-4 missile defence system a success - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXNPekNUbTdzRXVYOUQyTUxiWFNIMWxQOGZKa2h2MFF2c1hqYkdmUkhTcmRKSl9tek1NLW5rTjhPQzdFcDNFcUZ2TXZMYjFlS1VWNnU1ZkZNa2tmcENmM1Q5OHJGN3lDZWl3dDFCendvZWZQQm8tWF9YZk1TVzJ0dEw0VUp5VXdXOE5TcmF6bGV4X0tzMmlSczZpLVlYUjQtVTJhQUlwVnN3OHdxcms1MEdWamI?oc=5"
+    },
+    {
+      "score": 2.1,
+      "date": "2026-12-01",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank - Reuters",
+      "location": "West Bank",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE"
+    },
+    {
+      "score": 2.1,
+      "date": "2026-12-01",
+      "category": "military",
+      "source_type": "news",
+      "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXZuckRjZmhHOEFHd3VfNUpmQWhucXZPMTVfX0Q1TVJvNkcxdGM5YXlMMWdMeE1ZZjQxUGRaVHBDQ0RXS0wyNkRXN3BlSjRReDVxbkRvX19uNFV4RTEtb0pOQUFKcGdhRTJkWl9RRnhuNWJIaC1DejhrdDctV2VtbFBtZWNSekFDbVdlRjMyazJWQV8tTTFCV0VUZHF1OTdTWkdfYmYzR2JVZw"
     }
   ]
 }
