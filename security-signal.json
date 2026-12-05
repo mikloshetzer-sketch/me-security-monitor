@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-05 01:00 UTC",
+    "updated": "2026-12-05 10:44 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,30 +8,34 @@
   "summary": {
     "period_start": "2026-11-29",
     "period_end": "2026-12-05",
-    "total_events": 104,
-    "total_risk": 96.3,
-    "normalized_risk_score": 38.5,
+    "total_events": 103,
+    "total_risk": 102.15,
+    "normalized_risk_score": 40.9,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 27,
-    "security": 4,
-    "political": 18,
-    "other": 55
+    "military": 29,
+    "security": 5,
+    "political": 16,
+    "other": 53
   },
   "source_counts": {
-    "news": 104,
+    "news": 103,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 19.45
+      "risk": 21.55
     },
     {
       "name": "Iran",
-      "risk": 16.75
+      "risk": 16.6
+    },
+    {
+      "name": "Syria",
+      "risk": 10.95
     },
     {
       "name": "Lebanon",
@@ -40,10 +44,6 @@
     {
       "name": "West Bank",
       "risk": 9.95
-    },
-    {
-      "name": "Syria",
-      "risk": 8.25
     }
   ],
   "top_events": [
@@ -52,9 +52,36 @@
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
+      "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-04",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli military says it killed six armed suspects in southern Syria - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-04",
+      "category": "military",
+      "source_type": "news",
       "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
       "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-04",
+      "category": "military",
+      "source_type": "news",
+      "title": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country - Reuters",
+      "location": "Syria",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9uSVc2SktiSmt5QllNd2RiaE43VTlHV3RpWC1FTWpHRFBwS3ZDMjEtVFdvbWJwQVRyX2NSZ3FOekNGSTU5YlZ1b01uQjhNWGUzclY1dk1tby1mQ2k0Z0RZM2F0aFpZazdvQ3dmbF9SdXhXcVZoVTdhN3NGTDBQTmd2RW9NV3dxNHBXVmVPQnNHcGlmOFduN1RZZUw2RFNYVEhCbUNIRXhxTVZta3VVbGZlaWt0eTAzWHBUckJ3"
     },
     {
       "score": 2.7,
@@ -88,15 +115,6 @@
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
-      "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus - Al Jazeera",
-      "location": "Damascus",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2pHS19lLXB4dHduVmNObHVSVFk5dFllMk51NUxrUk9mWDJSWlQ1eEFZV0ttSGZUejR4YmVjQnZuMmFKaXlFNzhkLWJyaVlxeTVRTGJPcnB5X1NDNmpseDl2clVKWHRhNVZjakViS0tpVWpBY1JRTDM2ZWtrdnR2MHZlZzJJYWJJLUZCak9lUk5Kd29rLTg5ZVpxV2tSdVRCd3BhNVFoTGNCOHB0Q2w0S21DbjTSAboBQVVfeXFMTVl5enJkTkpoeDVYWmI5MEJhdTU1b1hVcHRScnRadVExUTZOaUhmZF9oTFFhOXpCcC1HVnRDZmZJVHBBcUR0YXJhVmc4SWozb0ZVTGNFY3hKRW1iU2laUXNweTA2SVhiaDNyY2dSZE0xaGlwLXZuSktsdlh1aXMzcW5OckEwekw3RUdhbjFtRDA0Y2R2emhZY2FXZEpzSkF4ZGpnaDNKcV82UG5ELWxHR0haYkhWS01rUWRB"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-04",
-      "category": "military",
-      "source_type": "news",
       "title": "Clashes in Beirut as Hezbollah protests enter third day - Al Jazeera",
       "location": "Beirut",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUJRajAxM2xkSXZIMmM2dlZZSmdWTHQwNW55WHpQR19Va3ZHLW96RmtHck5PSmpHdlZLNjhDTjBPSld0eHc2cW5mQ3pQaEEzbGV4VHRKLTBVeThXME9UMGwtU3ExS0p1TE4xdFhxcHVwQTVNajNlNFlTV2p0V2s3OGJSMXVRY2xiTTJncmotWHJIdXdiY3VuMWhMRVhYRjFMMlhqTU5od1FOd9IBrwFBVV95cUxNaG82bzNreEt0eVBOclRPT2R1WHFjMU42Q0R6YnVlWC14Um05RTFQSmdHamhLMDhpTnBEc0VMX1ZmYXlzWnJNMUJteUxUSUx2SngzMG8xRFJHM3JYbU5HYzkxV1ZndlQxOHpQcUZrMmFqNTlNQnFZWnpXMGpnR3lXanZ3V192akNnam5GSm81OU9pZ25sSXRqWjBtQXZJOXFUbW9vc2xZRGlmZFlzOWhJ"
@@ -118,24 +136,6 @@
       "title": "Settlers return to West Bank outposts after Israeli raid - Reuters",
       "location": "West Bank",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-03",
-      "category": "military",
-      "source_type": "news",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "location": "Syria",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-03",
-      "category": "military",
-      "source_type": "news",
-      "title": "Four injured in Riyadh after Houthi missile intercepted - Al Jazeera",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmpIWjFvLVhBeUk0V21mRXhRY2d2UVBjdl9sa29USkhOSUpkYzZNczF3b2RNYU5fRDhiMjEzLVRiTnhFM01qUlRwZjJjX3E0dVJrelFNdmNEU2hkMzJuNVV5MmVTbGU1VERvdTRDNTVoc1loQS1IR1BJbUljQVpXVk9XODdwYm5JNmN6Ui1VdktJcVI5TzBvMERMeDVvUHZxd3JGZi1UQWpaZ9IBrwFBVV95cUxPSkZaV2FUMERBTnZvTDRKTjNLOUljTTdvcXo4eXdaUTNfRUhGdUJrSEJTRnFISlB6aGtUWURmOHpnNHJWalUzTlNwVE5GUUg4dmsxVUU1TTZweVJucFNCdGJWNGdSR2FRQWx6Z0NCTXhoYmpBaVFqNngzdFNpUThnQkFQeVJmNzhoSUNiQktYbVVXVWcxWW55UUxQSzh3WXdicWhYSWFTMkdyQ0dfaDdB"
     }
   ]
 }
