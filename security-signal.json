@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-06 03:16 UTC",
+    "updated": "2026-12-06 13:32 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,30 +8,30 @@
   "summary": {
     "period_start": "2026-11-30",
     "period_end": "2026-12-06",
-    "total_events": 94,
-    "total_risk": 75.85,
-    "normalized_risk_score": 30.3,
+    "total_events": 90,
+    "total_risk": 77.05,
+    "normalized_risk_score": 30.8,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 23,
-    "security": 2,
+    "military": 22,
+    "security": 3,
     "political": 13,
-    "other": 56
+    "other": 52
   },
   "source_counts": {
-    "news": 94,
+    "news": 90,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 14.45
+      "risk": 13.8
     },
     {
       "name": "Iran",
-      "risk": 12.8
+      "risk": 12.75
     },
     {
       "name": "Syria",
@@ -42,11 +42,20 @@
       "risk": 8.4
     },
     {
-      "name": "Riyadh",
-      "risk": 6.85
+      "name": "Lebanon",
+      "risk": 7.1
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-06",
+      "category": "military",
+      "source_type": "news",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "location": "Gaza Strip",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "score": 2.4,
       "date": "2026-12-04",
@@ -81,7 +90,7 @@
       "source_type": "news",
       "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
       "location": "Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "score": 2.4,
@@ -127,15 +136,6 @@
       "title": "Settlers return to West Bank outposts after Israeli raid - Reuters",
       "location": "West Bank",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-03",
-      "category": "military",
-      "source_type": "news",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "location": "Syria",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
