@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:58:34Z",
+  "generated_at": "2026-12-06T21:53:39Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -54,17 +54,17 @@
   "statistics": {
     "events_endpoint_records": 1000,
     "feed_event_records": 250,
-    "normalized_events": 2221,
+    "normalized_events": 2225,
     "map_visualizable_events": 303,
-    "non_mappable_events": 1918,
-    "developments": 5
+    "non_mappable_events": 1922,
+    "developments": 4
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2221,
+      "total_events": 2225,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-06T10:48:59Z",
+      "latest_event_date": "2026-12-06T20:52:50Z",
       "geocoded_events": 303,
       "geocoded_share": 13.6,
       "top_category": "infrastructure",
@@ -73,17 +73,17 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 64,
-        "previous": 54,
-        "delta": 10,
-        "percent_change": 18.5,
+        "current": 67,
+        "previous": 55,
+        "delta": 12,
+        "percent_change": 21.8,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 308,
-        "previous": 318,
-        "delta": -10,
-        "percent_change": -3.1,
+        "current": 301,
+        "previous": 312,
+        "delta": -11,
+        "percent_change": -3.5,
         "direction": "stable"
       }
     },
@@ -806,16 +806,16 @@
       },
       {
         "date": "2026-12-06",
-        "count": 2
+        "count": 6
       }
     ],
     "category_counts": {
-      "infrastructure": 676,
+      "infrastructure": 677,
       "missile": 473,
-      "strike": 300,
+      "strike": 302,
       "drone": 265,
       "airstrike": 157,
-      "movement": 142,
+      "movement": 143,
       "ground": 86,
       "explosion": 78,
       "alert": 25,
@@ -824,21 +824,21 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1167,
-      "high": 659,
-      "low": 382,
+      "medium": 1168,
+      "high": 661,
+      "low": 383,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1499,
+      "unknown": 1501,
       "iran": 454,
-      "israel": 226,
-      "usa": 42
+      "israel": 227,
+      "usa": 43
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 830
+        "count": 832
       },
       {
         "name": "Iran",
@@ -854,11 +854,11 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 113
+        "count": 114
       },
       {
         "name": "Israel",
-        "count": 57
+        "count": 58
       },
       {
         "name": "Red Sea",
@@ -900,7 +900,7 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 830
+        "count": 832
       },
       {
         "name": "Iran",
@@ -916,7 +916,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 113
+        "count": 114
       },
       {
         "name": "Iraq",
@@ -924,7 +924,7 @@
       },
       {
         "name": "Israel",
-        "count": 73
+        "count": 74
       },
       {
         "name": "Syria",
@@ -945,31 +945,32 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11539,
+    "totalCount": 11543,
     "spotlight": {
       "event": {
-        "id": "2adt854j8uqs0",
-        "timestamp": "2026-12-06T10:48:59+00:00",
-        "location": "IRN",
+        "id": "yq0kntd50tc0",
+        "timestamp": "2026-12-06T16:00:05+00:00",
+        "location": "SAU",
+        "origin": "YEM",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "medium",
-        "description": "Unconfirmed reports citing US media say the main line of investigation into the crash of a US aircraft in the Strait of Hormuz is US friendly fire",
-        "descriptionHe": "דיווחים לא מאומתים, בהסתמך על כלי תקשורת אמריקניים, לפיהם קו החקירה המרכזי להתרסקות מטוס אמריקני במיצר הורמוז הוא ירי דו-צדדי אמריקני",
-        "source": "idkunim_il",
-        "sourceUrl": "https://t.me/idkunim_il/66167"
+        "type": "strike",
+        "severity": "high",
+        "description": "Houthi forces strike Saudi military camps: Al-Thuwaylah (Nov 30, per AFP), Al-Mawsim camp in Jizan and Al-'Ashah camp in Asir (Dec 3); observers confirm 2 additional impacts from Nov 30 to Dec 5",
+        "descriptionHe": "כוחות החות'ים תוקפים מחנות צבא סעודיים: אל-ثויلة (30 בנובמבר, לפי AFP), מחנה אל-מוסים בג'יזאן ומחנה אל-עשאה באסיר (3 בדצמבר); משקיפים מאשרים 2 פגיעות נוספות בין 30 בנובמבר ל-5 בדצמבר",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88093"
       },
-      "headline": "US Aircraft Crash in Hormuz Strait Blamed on Friendly Fire",
-      "headlineHe": "התרסקות מטוס אמריקני במיצר הורמוז מיוחסת לירי ידידותי",
-      "summary": "The incident marks a significant escalation in US-Iran tensions amid ongoing military operations near critical shipping lanes.",
-      "summaryHe": "התקادם מסמן הסלמה משמעותית במתיחות בין ארה\"ב וואראן בתוך פעולות צבאיות מתמשכות ליד מסלולי הספנות הקריטיים.",
-      "pickedAt": "2026-12-06T12:30:25.556Z",
+      "headline": "Houthis strike multiple Saudi military camps in coordinated assault",
+      "headlineHe": "חות'ים תוקפים מחנות צבאיים סעודיים במתקפה מתואמת",
+      "summary": "The Yemen-based militant group has targeted Saudi military infrastructure across three separate locations over a week-long campaign, marking a significant escalation in cross-border strikes.",
+      "summaryHe": "הקבוצה הלוחמת הממוקדת ביום'ן תקפה תשתיות צבאיות סעודיות בשלוש מיקומות נפרדים על פני קמפיין שנמשך שבועה, המהווה הסלמה משמעותית בתקיפות חוצות גבול.",
+      "pickedAt": "2026-12-06T21:00:25.649Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-06T13:57:17.388Z",
+    "lastUpdated": "2026-12-06T21:51:17.383Z",
     "stale": false,
     "viewerCount": 0,
     "ceasefire": false
@@ -1512,202 +1513,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 96,
+      "internet": 97,
       "cellular": null,
-      "lastUpdate": "2026-12-06T13:30:16.191Z",
+      "lastUpdate": "2026-12-06T21:30:18.268Z",
       "internetHistory": [
-        {
-          "t": "2026-12-05T13:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-05T13:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-05T13:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-05T14:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T14:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T14:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T14:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-05T14:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T14:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T15:00:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T15:10:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T15:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T15:30:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T15:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T15:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T16:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T16:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T16:20:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T16:30:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T16:40:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T16:50:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T17:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T17:10:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T17:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T17:30:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T17:40:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T17:50:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T18:00:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T18:10:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T18:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T18:30:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T18:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T18:50:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T19:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T19:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T19:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T19:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T19:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T19:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T20:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T20:10:00.000Z",
-          "v": 98
-        },
-        {
-          "t": "2026-12-05T20:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T20:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T20:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T20:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T21:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T21:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-05T21:20:00.000Z",
-          "v": 97
-        },
         {
           "t": "2026-12-05T21:30:00.000Z",
           "v": 97
@@ -2087,163 +1896,216 @@
         {
           "t": "2026-12-06T13:10:00.000Z",
           "v": 96
+        },
+        {
+          "t": "2026-12-06T13:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T13:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T13:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T13:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T14:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T15:00:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T15:10:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T15:20:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T15:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T15:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T15:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T16:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T16:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T16:20:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T16:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T16:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T16:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T17:00:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T17:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T17:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T17:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T17:40:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T17:50:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T18:00:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T18:10:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T18:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T18:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T18:40:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T18:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T19:00:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T19:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T19:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T19:30:00.000Z",
+          "v": 98
+        },
+        {
+          "t": "2026-12-06T19:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T19:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T20:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T21:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-06T21:10:00.000Z",
+          "v": 97
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-06T13:30:16.191Z"
+    "lastUpdated": "2026-12-06T21:30:18.268Z"
   },
   "developments": [
     {
-      "id": "iranstrike-d7f2e1a6",
+      "id": "iranstrike-a7f2c3e1",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-06T10:48:59Z",
+      "date": "2026-12-06T16:00:05Z",
       "title": "IranStrike event",
-      "description": "US fighter jet crashed in Strait of Hormuz; friendly fire suspected, Iranian involvement under investigation",
+      "description": "Houthi strikes hit 3+ Saudi military camps; hundreds KIA claimed",
       "category": "other",
       "severity": "high",
-      "attacker": "iran",
-      "attacker_label": "Iran",
-      "attacker_color": "#16a34a",
-      "attacker_confidence": "medium",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "friendly fire suspected, iranian involvement under investigation מטוס קרב אמריקאי",
-      "location": "Persian Gulf",
-      "country": "Persian Gulf",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "d7f2e1a6",
-        "text": "US fighter jet crashed in Strait of Hormuz; friendly fire suspected, Iranian involvement under investigation",
-        "textHe": "מטוס קרב אמריקאי התרסק במצר הורמוז; חשד לירי ידידותי, חקירה על מעורבות איראנית",
-        "severity": "high",
-        "timestamp": "2026-12-06T10:48:59+00:00",
-        "entityIds": [
-          "USA",
-          "IRN"
-        ],
-        "eventIds": [
-          "2adt854j8uqs0",
-          "1y06cgw90yps0"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-c5b3a2d9",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-05T17:53:35Z",
-      "title": "IranStrike event",
-      "description": "IDF kills 6 militants in southern Syria including foreign jihadists; group armed with explosives, rifles, RPGs",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Syria",
-      "country": "Syria",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "c5b3a2d9",
-        "text": "IDF kills 6 militants in southern Syria including foreign jihadists; group armed with explosives, rifles, RPGs",
-        "textHe": "צה\"ל הרג 6 מלחמים בדרום סוריה כולל גיהדיסטים זרים; הקבוצה חמוש בחומרי נפץ, רובים, RPG",
-        "severity": "high",
-        "timestamp": "2026-12-05T17:53:35+00:00",
-        "entityIds": [
-          "ISR",
-          "SYR"
-        ],
-        "eventIds": [
-          "3ixpvsr7nii00",
-          "1ur3zhb4cqbk0",
-          "3rfjyi996ys00",
-          "utfdka4ccw00"
-        ],
-        "sourceCount": 3
-      }
-    },
-    {
-      "id": "iranstrike-b8f4c1e2",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-06T07:00:53Z",
-      "title": "IranStrike event",
-      "description": "Iran's IRGC claims capture of US vessel in Strait of Hormuz; unconfirmed reports of strikes on UAE tankers",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Persian Gulf",
-      "country": "Persian Gulf",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "b8f4c1e2",
-        "text": "Iran's IRGC claims capture of US vessel in Strait of Hormuz; unconfirmed reports of strikes on UAE tankers",
-        "textHe": "הסיעה האיראנית טוענת לתפיסת כלי שיט אמריקאי במצר הורמוז; דיווחים לא מאומתים על תקיפות טנקרים בחוף האמירויות",
-        "severity": "high",
-        "timestamp": "2026-12-06T07:00:53+00:00",
-        "entityIds": [
-          "IRN",
-          "USA",
-          "ARE"
-        ],
-        "eventIds": [
-          "1gs23xycpqhs0",
-          "3bwfnneyhjs00",
-          "rboz5qna44w0"
-        ],
-        "sourceCount": 3
-      }
-    },
-    {
-      "id": "iranstrike-a9e6d3f7",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-05T15:56:11Z",
-      "title": "IranStrike event",
-      "description": "Saudi Arabia strikes Houthi-controlled oil facility in Sanaa, Yemen after evacuation orders",
-      "category": "other",
-      "severity": "medium",
       "attacker": "unknown",
       "attacker_label": "Unknown actor",
       "attacker_color": "#64748b",
@@ -2262,30 +2124,31 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a9e6d3f7",
-        "text": "Saudi Arabia strikes Houthi-controlled oil facility in Sanaa, Yemen after evacuation orders",
-        "textHe": "ערב הסעודית תוקפת מתקן נפט בשליטת חות'ים בסנעא, תימן לאחר הוראות פינוי",
-        "severity": "medium",
-        "timestamp": "2026-12-05T15:56:11+00:00",
+        "id": "a7f2c3e1",
+        "text": "Houthi strikes hit 3+ Saudi military camps; hundreds KIA claimed",
+        "textHe": "הותיים תקפו 3+ בסיסים צבאיים סעודים; מאות הנפגעים לדבריהם",
+        "severity": "high",
+        "timestamp": "2026-12-06T16:00:05+00:00",
         "entityIds": [
-          "SAU",
-          "YEM"
+          "YEM",
+          "SAU"
         ],
         "eventIds": [
-          "2qqk4bjh1xk00"
+          "yq0kntd50tc0",
+          "3kczrl02lqo0"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-f2c7b4a1",
+      "id": "iranstrike-b4e9d2f6",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-05T18:20:01Z",
+      "date": "2026-12-06T20:52:50Z",
       "title": "IranStrike event",
-      "description": "Hezbollah supporters throw grenade at Lebanese security forces in Beirut protest; 25+ injured",
+      "description": "U.S. F-16 Strait of Hormuz shootdown confirmed friendly fire",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2294,34 +2157,305 @@
       "attacker_confidence": "none",
       "attacker_method": "none",
       "attacker_evidence": "",
-      "location": "Beirut",
-      "country": "Lebanon",
-      "latitude": 33.8938,
-      "longitude": 35.5018,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "beirut",
-      "geocode_confidence": "high",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
       "verified": "",
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "f2c7b4a1",
-        "text": "Hezbollah supporters throw grenade at Lebanese security forces in Beirut protest; 25+ injured",
-        "textHe": "תומכי חזבאללה הטילו רימון על כוחות ביטחון לבנוניים בהפגנה בביירות; 25+ פצועים",
+        "id": "b4e9d2f6",
+        "text": "U.S. F-16 Strait of Hormuz shootdown confirmed friendly fire",
+        "textHe": "ירי ידידותי אמריקני הוביל להפילת F-16 בתעלת הורמוז",
         "severity": "medium",
-        "timestamp": "2026-12-05T18:20:01+00:00",
+        "timestamp": "2026-12-06T20:52:50+00:00",
         "entityIds": [
-          "LBN"
+          "USA",
+          "IRN"
         ],
         "eventIds": [
-          "30gczow951m00"
+          "fjn2jnw01iw0",
+          "2adt854j8uqs0"
+        ],
+        "sourceCount": 2
+      }
+    },
+    {
+      "id": "iranstrike-c6a1e4b9",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-06T07:00:53Z",
+      "title": "IranStrike event",
+      "description": "Iran claims USV capture near Hormuz; U.S. denies strike reports",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "c6a1e4b9",
+        "text": "Iran claims USV capture near Hormuz; U.S. denies strike reports",
+        "textHe": "איראן טוענת ללכידת כלי טס חסר אדם אמריקני; ארה\"ב מכחישה",
+        "severity": "medium",
+        "timestamp": "2026-12-06T07:00:53+00:00",
+        "entityIds": [
+          "IRN",
+          "USA"
+        ],
+        "eventIds": [
+          "1gs23xycpqhs0",
+          "lwwflpuj6og0"
+        ],
+        "sourceCount": 2
+      }
+    },
+    {
+      "id": "iranstrike-d8b3f5c2",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-06T18:03:47Z",
+      "title": "IranStrike event",
+      "description": "IDF conducts multi-front training exercise vs. Iran threat",
+      "category": "other",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "d8b3f5c2",
+        "text": "IDF conducts multi-front training exercise vs. Iran threat",
+        "textHe": "צה\"ל מבצע תרגיל הכנה לקרב רב-חזיתי נגד איראן",
+        "severity": "low",
+        "timestamp": "2026-12-06T18:03:47+00:00",
+        "entityIds": [
+          "ISR",
+          "IRN"
+        ],
+        "eventIds": [
+          "35nkht9hiaw00"
         ],
         "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-fjn2jnw01iw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88104",
+      "date": "2026-12-06T20:52:50Z",
+      "title": "IranStrike event",
+      "description": "CENTCOM confirms U.S. Air Force F-16 shot down last week over Strait of Hormuz was friendly fire from another U.S. fighter due to incorrect targeting",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "usa",
+      "attacker_label": "United States",
+      "attacker_color": "#2563eb",
+      "attacker_confidence": "medium",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "strait of hormuz was friendly fire from another u.s.",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "fjn2jnw01iw0",
+        "timestamp": "2026-12-06T20:52:50+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "CENTCOM confirms U.S. Air Force F-16 shot down last week over Strait of Hormuz was friendly fire from another U.S. fighter due to incorrect targeting",
+        "descriptionHe": "פיקוד המרכז האמריקאי מאשר כי מטוס F-16 של חיל האוויר האמריקאי שהופל בשבוע שעבר מעל מצר הורמוז היה ירי ידידותי ממטוס קרב אמריקאי אחר עקב 'מיקוד שגוי'",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88104"
+      }
+    },
+    {
+      "id": "iranstrike-35nkht9hiaw00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66177",
+      "date": "2026-12-06T18:03:47Z",
+      "title": "IranStrike event",
+      "description": "Israeli Air Force training exercise in southern Israel practices strike missions and aerial refueling with dozens of aircraft, preparing for a possible multi-front campaign against Iran",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "training exercise in southern israel practices strike missions and aerial refueling with dozens of airc",
+      "location": "Israel",
+      "country": "Israel",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "35nkht9hiaw00",
+        "timestamp": "2026-12-06T18:03:47+00:00",
+        "location": "ISR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Israeli Air Force training exercise in southern Israel practices strike missions and aerial refueling with dozens of aircraft, preparing for a possible multi-front campaign against Iran",
+        "descriptionHe": "חיל האוויר קיים אימון בדרום הארץ שבו תורגלו עשרות כלי טיס במשימות תקיפה ותדלוק אווירי, לקראת מערכה אפשרית מול איראן",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66177"
+      }
+    },
+    {
+      "id": "iranstrike-yq0kntd50tc0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88093",
+      "date": "2026-12-06T16:00:05Z",
+      "title": "IranStrike event",
+      "description": "Houthi forces strike Saudi military camps: Al-Thuwaylah (Nov 30, per AFP), Al-Mawsim camp in Jizan and Al-'Ashah camp in Asir (Dec 3); observers confirm 2 additional impacts from Nov 30 to Dec 5",
+      "category": "strike",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "yq0kntd50tc0",
+        "timestamp": "2026-12-06T16:00:05+00:00",
+        "location": "SAU",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "high",
+        "description": "Houthi forces strike Saudi military camps: Al-Thuwaylah (Nov 30, per AFP), Al-Mawsim camp in Jizan and Al-'Ashah camp in Asir (Dec 3); observers confirm 2 additional impacts from Nov 30 to Dec 5",
+        "descriptionHe": "כוחות החות'ים תוקפים מחנות צבא סעודיים: אל-ثויلة (30 בנובמבר, לפי AFP), מחנה אל-מוסים בג'יזאן ומחנה אל-עשאה באסיר (3 בדצמבר); משקיפים מאשרים 2 פגיעות נוספות בין 30 בנובמבר ל-5 בדצמבר",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88093"
+      }
+    },
+    {
+      "id": "iranstrike-3kczrl02lqo0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88093",
+      "date": "2026-12-06T16:00:05Z",
+      "title": "IranStrike event",
+      "description": "Unverified claim that Saudi KIA are probably in the hundreds following Houthi strikes on military camps",
+      "category": "infrastructure",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3kczrl02lqo0",
+        "timestamp": "2026-12-06T16:00:05+00:00",
+        "location": "SAU",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "high",
+        "description": "Unverified claim that Saudi KIA are probably in the hundreds following Houthi strikes on military camps",
+        "descriptionHe": "טענה שלא אומתה לפיה מספר הנפגעים ההרוגים הסעודים עשוי להגיע למאות בעקבות התקיפות של החות'ים על מחנות צבא",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88093"
+      }
+    },
     {
       "id": "iranstrike-2adt854j8uqs0",
       "source": "IranStrike",
