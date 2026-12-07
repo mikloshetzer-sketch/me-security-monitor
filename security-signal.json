@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-07 03:32 UTC",
+    "updated": "2026-12-07 15:26 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-01",
     "period_end": "2026-12-07",
-    "total_events": 88,
-    "total_risk": 73.0,
-    "normalized_risk_score": 29.2,
+    "total_events": 74,
+    "total_risk": 70.5,
+    "normalized_risk_score": 28.2,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 21,
-    "security": 3,
-    "political": 15,
-    "other": 49
+    "military": 16,
+    "security": 4,
+    "political": 17,
+    "other": 37
   },
   "source_counts": {
-    "news": 88,
+    "news": 74,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 12.9
-    },
-    {
-      "name": "Iran",
-      "risk": 12.3
+      "risk": 17.95
     },
     {
       "name": "Gaza Strip",
-      "risk": 11.1
+      "risk": 11.0
+    },
+    {
+      "name": "Iran",
+      "risk": 9.65
     },
     {
       "name": "Riyadh",
-      "risk": 8.25
+      "risk": 6.75
     },
     {
       "name": "West Bank",
-      "risk": 6.85
+      "risk": 5.4
     }
   ],
   "top_events": [
@@ -52,9 +52,36 @@
       "date": "2026-12-07",
       "category": "military",
       "source_type": "news",
+      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-07",
+      "category": "military",
+      "source_type": "news",
       "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
       "location": "Gaza Strip",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-07",
+      "category": "military",
+      "source_type": "news",
+      "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
+      "location": "United Arab Emirates",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-07",
+      "category": "military",
+      "source_type": "news",
+      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3pwejNXR2FJNTBrc2pzekNRYXdlMUZodFpfOUt2Q29fQXpoNkpzOWhMeFg0a2pMRzZ5OEQtV1dpeDhXcHl6OElkMVBiNEVIUGdJRV9NaHROU0JzUGhVM2NvZlZjNUhsTW5EV19lUzkyZVpKLWVLdUMtekhDME8yNDJxWTh5RjUzTHN6RGtIM3k4ZF9Rcl9QaFN5b3RidnpSZFZRN190RFLSAa4BQVVfeXFMTUZ2NXhTX2V3d3g5d0FobU56aUkzMG95bm5IeHRsaFo3dXBQSWFwYy1USHktT1BjNlhXdmY1NlN5N2F5TVJOTnNNekJCRnlOTUFDRVo2Z1J5ajI3NnpMMndGeXFFRG5xSnNSQWdlZlhjWk5yMU5VVVlBdVRrZUJienNqZkxDX0ZtMVljRFpielJfdnp1TENpd3JaMTNvWmRBMVhqNU82cVBGRUxFdGt3"
     },
     {
       "score": 3.0,
@@ -70,18 +97,9 @@
       "date": "2026-12-06",
       "category": "military",
       "source_type": "news",
-      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-06",
-      "category": "military",
-      "source_type": "news",
       "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief - Reuters",
       "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnZ2M1BzZlZSOEs4ZmpTQTZvQmxKZXA1NzdFbS1mTUVEclJfcXpqQjBoRnFCcnY0RG5sT2wwdENCQkRCNnRyX214eVk5a0pIOUtDZ1phem9yb3lqTnY0Qi1nMy1sMklGWlB1WWg0YWJHZ0xNaFAwdlpFLUYyQ0k0dlhwVThFNzJnQ3lOam42dlR6Yl90QXhUejRWczhIc3pMR05OMjZJdlJIcG42d01acQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnZ2M1BzZlZSOEs4ZmpTQTZvQmxKZXA1NzdFbS1mTUVEclJfcXpqQjBoRnFCcnY0RG5sT2wwdENCQkRCNnRyX214eVk5a0pIOUtDZ1phem9yb3lqTnY0Qi1nMy1sMklGWlB1WWg0YWJHZ0xNaFAwdlpFLUYyQ0k0dlhwVThFNzJnQ3lOam42dlR6Yl90QXhUejRWczhIc3pMR05OMjZJdlJIcG42d01acQ"
     },
     {
       "score": 2.7,
@@ -99,7 +117,7 @@
       "source_type": "news",
       "title": "Israeli military says it killed six armed suspects in southern Syria - Reuters",
       "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ"
     },
     {
       "score": 2.1,
@@ -118,24 +136,6 @@
       "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera",
       "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3UtRnNXX2QydTIwb1FpVUNYTzdmaGtkdkVtVTMtNHpwUUdOTm40dVNVMnFJenlIWlRBTlBHZjBPaFA5aXhoZ1ZwUFY3TFp4WnozNjlaeEwwOGowenkzUGRjQkRSanhvNlA5ZWZYd2lGOHlJMkVOZ3ljc19kd1hmQnY0NWpaOWN6ZjZ0S3Bxai0tMTBzSlhydzRlQWVhZlRTdExLOUgwZk81cERrYW9UcGtLa9IBuAFBVV95cUxNUjFueVYtWEFsbWpRdW1Ca29CSHhXQ3VZLUwxbG9nRXVzSTh4TjV1TlJCOFB0OWgtN2ZvNTdrM0psZ0lTWjZkX185UVpDangyRjhEVUpKMnNCTkRLV2xUWlNheVFjakc4OEhKN0xaWnFKak9jQUFYTzFSQS1VcE91aWY1aUwydVdmNmJlVzYtYVhnWl9uSFpFNnZfRWRGVTRnRUwtdTNFRWtpUnl0Qy1DZG9QNTJZUnRT"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-04",
-      "category": "military",
-      "source_type": "news",
-      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
-      "location": "Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-04",
-      "category": "military",
-      "source_type": "news",
-      "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia - Al Jazeera",
-      "location": "Syria",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c"
     }
   ]
 }

@@ -1,9 +1,9 @@
 # Daily OSINT Signal
 
-**Generated:** 2026-12-07T03:32:00.704972+00:00
+**Generated:** 2026-12-07T15:26:23.984956+00:00
 
 ## Summary (last 24h)
-- Events recorded: **4**
+- Events recorded: **17**
 - Dominant category: **political**
 - Highest activity location: **Israel**
 
@@ -11,7 +11,7 @@
 
 Middle East Security Monitor – Daily Signal
 
-Events (last 24h): 4
+Events (last 24h): 17
 Dominant category: political
 Highest activity location: Israel
 
