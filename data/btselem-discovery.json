@@ -1,9 +1,1198 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:08:05+00:00",
-  "status": "rate_limited",
-  "requested_url": "https://www.btselem.org/map",
-  "http_status": 429,
-  "message": "The public page could not be inspected from this GitHub Actions runner because the server returned HTTP 429 after respectful retries.",
-  "next_step": "Retry later, run manually from a different network, or use browser network capture locally."
+  "generated_at": "2026-12-07T17:11:20+00:00",
+  "tool": {
+    "name": "discover_btselem_sources.py",
+    "version": "1.0",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 ME-Security-Monitor-Discovery/1.1",
+    "static_only": true
+  },
+  "page": {
+    "requested_url": "https://www.btselem.org/map",
+    "final_url": "https://www.btselem.org/map",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 62753
+  },
+  "html_summary": {
+    "asset_reference_count": 127,
+    "inline_script_count": 7,
+    "meta_value_count": 31
+  },
+  "technology_signals": {
+    "api": [
+      "map HTML",
+      "https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS"
+    ],
+    "arcgis": [
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ],
+    "geojson": [
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ],
+    "leaflet": [
+      "map HTML",
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ],
+    "mapbox": [
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ],
+    "tile_template": [
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ],
+    "wms_wfs": [
+      "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo"
+    ]
+  },
+  "assets": [
+    {
+      "url": "http://philip.sl",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "http://www.facebook.com/btselem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "http://www.linnovate.net/",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://conquer-and-divide.btselem.org/",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://statistics.btselem.org/en/all-fatalities/by-date-of-incident?section=overall&tab=overview",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://statistics.btselem.org/en/demolitions/pretext-unlawful-construction?structureSensor=%5B%22residential%22%2C%22non-residential%22%5D&tab=overview&stateSensor=%22west-bank%22&demoScopeSensor=%22false%22",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://twitter.com/btselem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/about_btselem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/about_btselem/board",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/arabic/map?title=Beit+El",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/campaignlist",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/communities_facing_expulsion",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/donate",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/duty_to_end_occupation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/facing_expulsion_blog",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/hebrew/map?title=Beit+El",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/jerusalem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/list_of_topics",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/map",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/maps",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/newsletter",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/ota",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/photo-blogs",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/press_releases",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/publications",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/routine_founded_on_violence",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=A+Routine+Founded+on+Violence",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Administrative+Detention",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Agriculture",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Apartheid",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Area+C",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Attacks+on+Israeli+Civilians+by+Palestinians",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Beating+and+Abuse",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Communities+Facing+Expulsion",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Demolition+for+Alleged+Military+Necessity",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Demonstrations",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Deportation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Detainees+%26+Prisoners",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=East+Jerusalem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Economic+%26+Social+Rights",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Education",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Environmental+Damage",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Freedom+of+Expression",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=General",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Harassment",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Harm+to+suspected+collaborators",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Hebron+City+Center",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Home+Demolition+as+Collective+Punishment",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=House+demolition",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Human+Shields",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Intra-Palestinian+Violations",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Legislation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Medical+treatment",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Minors",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=No+Accountability",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Open-Fire+Policy",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Planning+Policy+in+the+West+Bank",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Residency+%26+Family+Separation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Restrictions+on+Movement",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Settlements",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Settler+Violence+%3D+State+Violence",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Tear+Gas",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Gaza+Strip",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Jordan+Valley",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Military+Courts",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Occupied+Territories+and+International+Law",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Separation+Barrier",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+South+Hebron+Hills",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=The+Supreme+Court+of+the+Occupation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Theft+and+Property+Damage",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Torture+and+Abuse",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Water+Crisis",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/search?gs=Workers+from+the+Territories",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/settler_violence_updates_list",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/settler_violence_updates_list?importance=1",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/settler_violence_updates_overview",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/statistics",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/themes/custom/betselem8/favicon.ico",
+      "kind": "link",
+      "source": "link[rel=icon]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/accountability",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/administrative_detention",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/apartheid",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/communities_facing_expulsion",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/firearms",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/freedom_of_movement",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/gaza_strip",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/hebron",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/human_shields",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/international_law",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/israeli_civilians",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/jerusalem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/jordan_valley",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/military_courts",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/planning_and_building",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/punitive_demolitions",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/razing",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/routine_founded_on_violence",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/separation_barrier",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/settlements",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/settler_violence",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/south_hebron_hills",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/supreme_court_of_occupation",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/torture",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/topic/water",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/video",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/voices_from_gaza",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.instagram.com/btselem/",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.youtube.com/user/btselem",
+      "kind": "link",
+      "source": "a[href]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/images/info.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/border-crossing.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-blue.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-dirtmound.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-hebron.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-open.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-red.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-road-closed.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/modules/custom/btselem_maps/imgs/checkpoint-road-open.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files/inline-images/ngo_eng1.jpg",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files2/btselemmap/mapicons/checkpoint-green.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files2/btselemmap/mapicons/tunnel.png",
+      "kind": "media",
+      "source": "img[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": [
+        "api"
+      ]
+    },
+    {
+      "url": "https://use.typekit.net/oaj5fsq.js",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files/css/css_ERYS3ZgEZqpzrKEGJXk9lYs_n4zfqTwHr4LwAjQ45RY.css?delta=0&language=en&theme=betselem8&include=eJx1js0SwiAMhF-IlqtvwwSINTb8SMAOby-O1XrQ2367s8larIKM4aQXThbYSO1McVH25ZsAWfQO0xM-SdrYOCipDdQDpjeoBe4EYiwnt9pG7LHoH94MIuP9fC4pVoxeXW8NSzeNjIeKmdw6iodU-ZJqko0y6kPO4yLwV2Z8jxDIjXG5Uor6f7R3pUvFoC0IPgCoUGyE",
+      "kind": "stylesheet",
+      "source": "link[rel=stylesheet]",
+      "same_origin": true,
+      "map_relevance": []
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files/css/css_rSKb_gNj-RBYfY4Ox5qNZFXmMiihItVxS3U90UcskkM.css?delta=1&language=en&theme=betselem8&include=eJx1js0SwiAMhF-IlqtvwwSINTb8SMAOby-O1XrQ2367s8larIKM4aQXThbYSO1McVH25ZsAWfQO0xM-SdrYOCipDdQDpjeoBe4EYiwnt9pG7LHoH94MIuP9fC4pVoxeXW8NSzeNjIeKmdw6iodU-ZJqko0y6kPO4yLwV2Z8jxDIjXG5Uor6f7R3pUvFoC0IPgCoUGyE",
+      "kind": "stylesheet",
+      "source": "link[rel=stylesheet]",
+      "same_origin": true,
+      "map_relevance": []
+    }
+  ],
+  "inspected_assets": [
+    {
+      "url": "https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": true,
+      "map_relevance": [],
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 78748,
+      "final_url": "https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+      "error": ""
+    },
+    {
+      "url": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": true,
+      "map_relevance": [],
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 1588071,
+      "final_url": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "error": ""
+    },
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": [
+        "api"
+      ],
+      "status": 200,
+      "content_type": "text/javascript; charset=UTF-8",
+      "bytes": 17698,
+      "final_url": "https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js",
+      "error": ""
+    },
+    {
+      "url": "https://use.typekit.net/oaj5fsq.js",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": [],
+      "status": 200,
+      "content_type": "text/javascript;charset=utf-8",
+      "bytes": 22631,
+      "final_url": "https://use.typekit.net/oaj5fsq.js",
+      "error": ""
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS",
+      "kind": "script",
+      "source": "script[src]",
+      "same_origin": false,
+      "map_relevance": [],
+      "status": 200,
+      "content_type": "application/javascript; charset=UTF-8",
+      "bytes": 510589,
+      "final_url": "https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS",
+      "error": ""
+    }
+  ],
+  "candidate_endpoints": [
+    {
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "arcgis",
+        "tile_template"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "image/jpeg",
+      "content_length": 14401,
+      "final_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://www.btselem.org/api/editor/view",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "api"
+      ],
+      "same_origin": true,
+      "probe_status": 404,
+      "content_type": "",
+      "content_length": null,
+      "final_url": "",
+      "response_hint": "",
+      "error": "HTTP 404: Not Found"
+    },
+    {
+      "url": "https://www.btselem.org/api/v1/form/",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "api"
+      ],
+      "same_origin": true,
+      "probe_status": 404,
+      "content_type": "",
+      "content_length": null,
+      "final_url": "",
+      "response_hint": "",
+      "error": "HTTP 404: Not Found"
+    },
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js",
+      "discovered_in": "map HTML",
+      "discovery_method": "script[src]",
+      "categories": [
+        "api"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/javascript; charset=UTF-8",
+      "content_length": 17698,
+      "final_url": "https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/js?v=3.exp&sensor=false&callback=_wf_maps_loaded&key=",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "api"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/javascript; charset=UTF-8",
+      "content_length": 325460,
+      "final_url": "https://maps.googleapis.com/maps/api/js?v=3.exp&sensor=false&callback=_wf_maps_loaded&key=",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://vimeo.com/api/v2/video/",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "api"
+      ],
+      "same_origin": false,
+      "probe_status": 404,
+      "content_type": "",
+      "content_length": null,
+      "final_url": "",
+      "response_hint": "",
+      "error": "HTTP 404: Not Found"
+    },
+    {
+      "url": "https://vzaar.com/api/videos/",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "api"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": 582181,
+      "final_url": "https://www.dacast.com/?from=legacy",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/mapbox/mapbox-gl-js/issues/2907",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "unquoted_service_url",
+      "categories": [
+        "mapbox"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": 394110,
+      "final_url": "https://github.com/mapbox/mapbox-gl-js/issues/2907",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://unpkg.com/@mapbox/mapbox-gl-rtl-text@0.2.3/mapbox-gl-rtl-text.js",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "mapbox"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "content_length": 426809,
+      "final_url": "https://unpkg.com/@mapbox/mapbox-gl-rtl-text@0.2.3/mapbox-gl-rtl-text.js",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Leaflet/Leaflet/blob/v1.9.4/LICENSE",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "unquoted_service_url",
+      "categories": [
+        "leaflet"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": 180155,
+      "final_url": "https://github.com/Leaflet/Leaflet/blob/v1.9.4/LICENSE",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/maplibre/maplibre-gl-leaflet/blob/main/LICENSE",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "unquoted_service_url",
+      "categories": [
+        "leaflet"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": 174912,
+      "final_url": "https://github.com/maplibre/maplibre-gl-leaflet/blob/main/LICENSE",
+      "response_hint": "",
+      "error": ""
+    },
+    {
+      "url": "https://leafletjs.com",
+      "discovered_in": "https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo",
+      "discovery_method": "quoted_url",
+      "categories": [
+        "leaflet"
+      ],
+      "same_origin": false,
+      "probe_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": 15199,
+      "final_url": "https://leafletjs.com",
+      "response_hint": "",
+      "error": ""
+    }
+  ],
+  "structured_candidate_count": 7,
+  "interpretation": [
+    "This report is static discovery: it does not execute the map's browser JavaScript or capture runtime network traffic.",
+    "A GeoJSON, ArcGIS FeatureServer/MapServer, WFS, or stable JSON endpoint is suitable for the next ingestion step.",
+    "Raster tiles alone are useful for display but normally do not provide object-level geometry or stable IDs for change tracking.",
+    "Territorial change can be calculated only from comparable dated geometries or from snapshots collected consistently over time.",
+    "Before production use, review B'Tselem's applicable terms, copyright notices, robots policy, and attribution requirements.",
+    "7 potentially structured endpoint(s) were identified for manual verification."
+  ]
 }
