@@ -1,55 +1,55 @@
 {
   "meta": {
-    "updated": "2026-12-06 21:54 UTC",
+    "updated": "2026-12-07 03:32 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
   },
   "summary": {
-    "period_start": "2026-11-30",
-    "period_end": "2026-12-06",
-    "total_events": 95,
-    "total_risk": 89.45,
-    "normalized_risk_score": 35.8,
+    "period_start": "2026-12-01",
+    "period_end": "2026-12-07",
+    "total_events": 88,
+    "total_risk": 73.0,
+    "normalized_risk_score": 29.2,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 25,
+    "military": 21,
     "security": 3,
-    "political": 16,
-    "other": 51
+    "political": 15,
+    "other": 49
   },
   "source_counts": {
-    "news": 95,
+    "news": 88,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 17.0
+      "risk": 12.9
     },
     {
       "name": "Iran",
-      "risk": 13.1
-    },
-    {
-      "name": "Riyadh",
-      "risk": 12.85
+      "risk": 12.3
     },
     {
       "name": "Gaza Strip",
-      "risk": 9.7
+      "risk": 11.1
     },
     {
-      "name": "Syria",
-      "risk": 9.0
+      "name": "Riyadh",
+      "risk": 8.25
+    },
+    {
+      "name": "West Bank",
+      "risk": 6.85
     }
   ],
   "top_events": [
     {
       "score": 3.0,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "category": "military",
       "source_type": "news",
       "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
@@ -58,15 +58,33 @@
     },
     {
       "score": 3.0,
+      "date": "2026-12-07",
+      "category": "military",
+      "source_type": "news",
+      "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc"
+    },
+    {
+      "score": 2.7,
       "date": "2026-12-06",
       "category": "military",
       "source_type": "news",
       "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
       "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
     },
     {
-      "score": 3.0,
+      "score": 2.7,
+      "date": "2026-12-06",
+      "category": "military",
+      "source_type": "news",
+      "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnZ2M1BzZlZSOEs4ZmpTQTZvQmxKZXA1NzdFbS1mTUVEclJfcXpqQjBoRnFCcnY0RG5sT2wwdENCQkRCNnRyX214eVk5a0pIOUtDZ1phem9yb3lqTnY0Qi1nMy1sMklGWlB1WWg0YWJHZ0xNaFAwdlpFLUYyQ0k0dlhwVThFNzJnQ3lOam42dlR6Yl90QXhUejRWczhIc3pMR05OMjZJdlJIcG42d01acQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "score": 2.7,
       "date": "2026-12-06",
       "category": "military",
       "source_type": "news",
@@ -75,25 +93,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 3.0,
-      "date": "2026-12-06",
-      "category": "military",
-      "source_type": "news",
-      "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc"
-    },
-    {
-      "score": 2.4,
+      "score": 2.1,
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
       "title": "Israeli military says it killed six armed suspects in southern Syria - Reuters",
       "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
-      "score": 2.4,
+      "score": 2.1,
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
@@ -102,25 +111,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E"
     },
     {
-      "score": 2.4,
-      "date": "2026-12-04",
-      "category": "military",
-      "source_type": "news",
-      "title": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country - Reuters",
-      "location": "Syria",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9uSVc2SktiSmt5QllNd2RiaE43VTlHV3RpWC1FTWpHRFBwS3ZDMjEtVFdvbWJwQVRyX2NSZ3FOekNGSTU5YlZ1b01uQjhNWGUzclY1dk1tby1mQ2k0Z0RZM2F0aFpZazdvQ3dmbF9SdXhXcVZoVTdhN3NGTDBQTmd2RW9NV3dxNHBXVmVPQnNHcGlmOFduN1RZZUw2RFNYVEhCbUNIRXhxTVZta3VVbGZlaWt0eTAzWHBUckJ3"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-04",
-      "category": "military",
-      "source_type": "news",
-      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
-      "location": "Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB"
-    },
-    {
-      "score": 2.4,
+      "score": 2.1,
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
@@ -129,7 +120,16 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3UtRnNXX2QydTIwb1FpVUNYTzdmaGtkdkVtVTMtNHpwUUdOTm40dVNVMnFJenlIWlRBTlBHZjBPaFA5aXhoZ1ZwUFY3TFp4WnozNjlaeEwwOGowenkzUGRjQkRSanhvNlA5ZWZYd2lGOHlJMkVOZ3ljc19kd1hmQnY0NWpaOWN6ZjZ0S3Bxai0tMTBzSlhydzRlQWVhZlRTdExLOUgwZk81cERrYW9UcGtLa9IBuAFBVV95cUxNUjFueVYtWEFsbWpRdW1Ca29CSHhXQ3VZLUwxbG9nRXVzSTh4TjV1TlJCOFB0OWgtN2ZvNTdrM0psZ0lTWjZkX185UVpDangyRjhEVUpKMnNCTkRLV2xUWlNheVFjakc4OEhKN0xaWnFKak9jQUFYTzFSQS1VcE91aWY1aUwydVdmNmJlVzYtYVhnWl9uSFpFNnZfRWRGVTRnRUwtdTNFRWtpUnl0Qy1DZG9QNTJZUnRT"
     },
     {
-      "score": 2.4,
+      "score": 2.1,
+      "date": "2026-12-04",
+      "category": "military",
+      "source_type": "news",
+      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
+      "location": "Lebanon",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "score": 2.1,
       "date": "2026-12-04",
       "category": "military",
       "source_type": "news",
