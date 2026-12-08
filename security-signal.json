@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08 05:04 UTC",
+    "updated": "2026-12-08 18:30 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,54 @@
   "summary": {
     "period_start": "2026-12-02",
     "period_end": "2026-12-08",
-    "total_events": 76,
-    "total_risk": 61.4,
-    "normalized_risk_score": 24.6,
+    "total_events": 66,
+    "total_risk": 53.2,
+    "normalized_risk_score": 21.3,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 11,
+    "military": 8,
     "security": 4,
-    "political": 16,
-    "other": 45
+    "political": 11,
+    "other": 43
   },
   "source_counts": {
-    "news": 76,
+    "news": 66,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 15.6
+      "risk": 11.2
     },
     {
       "name": "Iran",
-      "risk": 9.55
+      "risk": 9.0
     },
     {
       "name": "Gaza Strip",
-      "risk": 8.25
+      "risk": 7.5
     },
     {
       "name": "Riyadh",
-      "risk": 5.8
+      "risk": 5.75
     },
     {
-      "name": "Lebanon",
-      "risk": 4.35
+      "name": "Saudi Arabia",
+      "risk": 3.85
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-08",
+      "category": "military",
+      "source_type": "news",
+      "title": "Houthi drone injures four, disrupts operations at Saudi gas facility - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw"
+    },
     {
       "score": 2.7,
       "date": "2026-12-07",
@@ -61,18 +70,9 @@
       "date": "2026-12-07",
       "category": "military",
       "source_type": "news",
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-07",
-      "category": "military",
-      "source_type": "news",
-      "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
-      "location": "United Arab Emirates",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE"
+      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E"
     },
     {
       "score": 2.7,
@@ -97,9 +97,9 @@
       "date": "2026-12-06",
       "category": "military",
       "source_type": "news",
-      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E"
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0"
     },
     {
       "score": 2.4,
@@ -120,22 +120,22 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXRpRkxmRlZXbWx3b2xFSDJRZFJ3US1MQjFjd3BON2N0a2VQYlIzdzZQSXkyLWNaSTVnSmFmVmcxRzhNSW1DbFk1eUR5c2I1bHJMcVdjTGZWVlNCazQwamxaMTNVUUxfYUFGaUlUcWppYWxOVFhOSWJhVmRVMjNGWms3b0ZmbUNyWlg5Smc5cUNBaGN4RTNiX2VaeTVrZUdjTDhpdE91MVBHQ3YyUDBaSW45UHI3WVU"
     },
     {
-      "score": 1.8,
-      "date": "2026-12-04",
-      "category": "military",
+      "score": 1.6,
+      "date": "2026-12-06",
+      "category": "security",
       "source_type": "news",
-      "title": "Israeli military says it killed six armed suspects in southern Syria - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ"
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "location": "Tehran",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 1.8,
-      "date": "2026-12-04",
-      "category": "military",
+      "score": 1.6,
+      "date": "2026-12-06",
+      "category": "security",
       "source_type": "news",
-      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
-      "location": "Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB"
+      "title": "Qatar PM says Middle East security must come from within the region - Al Jazeera",
+      "location": "Qatar",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNzZ6dzEzaHRaQk9pRDRYMW8yRlNBV1VGeGZUalJPUm9NbE85Q2RncXd2T0hIYWtFTXhxMWJFYVVtMVV2NDRiUU1iQmQ5QW5DSzdMU2pISkpqdzU1Qk5mcTJfcHdWTDlfQmtrdHR3Tjc1ekt3dzc1anhpc1F4dUtDOTFQbU5EYjJFOGxzMWtZaTh1dC04dFVmaFFMYTU2akx1Rk9TMm1CUXVOQXUw0gGyAUFVX3lxTFAzblkyWkdaUm5COW1mUFNjRG5FTlVGQktGdktFSXQ0MjJCVmtYUUN3ZTlZQUFhOE14TzhPbUpjbjUzVGR6UDNzS2JUZklTSUVIclo5Nm9VeS1kMUFuZFUtTzQ4aTBjMXNHVTlzbTlWMld5Z2pmdTFjU1h0cXk3YWRxZDk5dXhrYjFrSE44MzI0anpQV2RQeEEwNDEydXlzZVVVR3ZYc0VhMl90Ymx6YjhRR2c"
     }
   ]
 }
