@@ -1,19 +1,19 @@
 # Daily OSINT Signal
 
-**Generated:** 2026-12-08T18:30:51.659489+00:00
+**Generated:** 2026-12-09T04:48:31.999932+00:00
 
 ## Summary (last 24h)
-- Events recorded: **8**
-- Dominant category: **other**
-- Highest activity location: **Iran**
+- Events recorded: **5**
+- Dominant category: **military**
+- Highest activity location: **Riyadh**
 
 ## X POST VERSION
 
 Middle East Security Monitor – Daily Signal
 
-Events (last 24h): 8
-Dominant category: other
-Highest activity location: Iran
+Events (last 24h): 5
+Dominant category: military
+Highest activity location: Riyadh
 
 Trend: monitoring continues across the region.
 
