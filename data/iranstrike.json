@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:22:55Z",
+  "generated_at": "2026-12-12T03:45:52Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -54,17 +54,17 @@
   "statistics": {
     "events_endpoint_records": 1000,
     "feed_event_records": 250,
-    "normalized_events": 2246,
+    "normalized_events": 2251,
     "map_visualizable_events": 304,
-    "non_mappable_events": 1942,
-    "developments": 1
+    "non_mappable_events": 1947,
+    "developments": 4
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2246,
+      "total_events": 2251,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-11T07:16:05Z",
+      "latest_event_date": "2026-12-12T01:11:28Z",
       "geocoded_events": 304,
       "geocoded_share": 13.5,
       "top_category": "infrastructure",
@@ -73,25 +73,21 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 42,
-        "previous": 47,
-        "delta": -5,
-        "percent_change": -10.6,
-        "direction": "stable"
+        "current": 32,
+        "previous": 54,
+        "delta": -22,
+        "percent_change": -40.7,
+        "direction": "decrease"
       },
       "latest_30_days": {
-        "current": 279,
-        "previous": 288,
-        "delta": -9,
-        "percent_change": -3.1,
+        "current": 264,
+        "previous": 281,
+        "delta": -17,
+        "percent_change": -6.0,
         "direction": "stable"
       }
     },
     "daily_trend": [
-      {
-        "date": "2026-06-15",
-        "count": 0
-      },
       {
         "date": "2026-06-16",
         "count": 0
@@ -806,47 +802,51 @@
       },
       {
         "date": "2026-12-11",
-        "count": 1
+        "count": 4
+      },
+      {
+        "date": "2026-12-12",
+        "count": 2
       }
     ],
     "category_counts": {
-      "infrastructure": 689,
+      "infrastructure": 691,
       "missile": 475,
-      "strike": 302,
-      "drone": 267,
+      "strike": 303,
+      "drone": 268,
       "airstrike": 157,
       "movement": 146,
       "ground": 86,
-      "explosion": 79,
+      "explosion": 80,
       "alert": 26,
       "defense": 13,
       "political": 5,
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1174,
+      "medium": 1179,
       "high": 667,
       "low": 392,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1518,
+      "unknown": 1522,
       "iran": 454,
-      "israel": 231,
+      "israel": 232,
       "usa": 43
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 846
+        "count": 848
       },
       {
         "name": "Iran",
-        "count": 493
+        "count": 494
       },
       {
         "name": "Lebanon",
-        "count": 137
+        "count": 139
       },
       {
         "name": "Jordan",
@@ -900,15 +900,15 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 846
+        "count": 848
       },
       {
         "name": "Iran",
-        "count": 635
+        "count": 636
       },
       {
         "name": "Lebanon",
-        "count": 179
+        "count": 181
       },
       {
         "name": "Jordan",
@@ -945,34 +945,34 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11564,
+    "totalCount": 11569,
     "spotlight": {
       "event": {
-        "id": "3v39kjk4w6000",
-        "timestamp": "2026-12-11T07:16:05+00:00",
-        "location": "SYR",
-        "origin": "ISR",
+        "id": "1e3x0jdsmt7k0",
+        "timestamp": "2026-12-12T01:11:28+00:00",
+        "location": "YEM",
+        "origin": "YEM",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "low",
-        "description": "Unconfirmed Syrian reports of overnight IDF raid on villages Jamla and Aabidin near the Syria-Jordan-Israel tripoint, with at least 5 military vehicles and at least 3 locals detained, helicopters and drones overhead",
-        "descriptionHe": "דיווחים לא מאומתים מערוצים סוריים על פשיטה לילית של צה\"ל על הכפרים ג'מלה ועאבדין הסמוכים למשולש הגבולות סוריה-ירדן-ישראל, לפחות 5 רכבים צבאיים ולפחות 3 מקומיים נעצרו, מסוקים וכטב\"מים ליוו את הכוחות",
-        "source": "abualiexpress",
-        "sourceUrl": "https://t.me/abualiexpress/135119"
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthi forces resume offensive on Jabal Sabr, reportedly seizing Jabal al-Jamimah and advancing on Jabal al-Arus to encircle the PLC garrison at Al-Shaqab",
+        "descriptionHe": "החות'ים חידשו את המתקפה על ג'בל סבר, לפי הדיווחים השתלטו על ג'בל אל-ג'מימה ומתקדמים לג'בל אל-ארוס במטרה לכתר את חامية הממשלה במחנה אל-שקאב",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88348"
       },
-      "headline": "IDF Raid Targets Syria Border Villages Near Tripoint Zone",
-      "headlineHe": "תקיפת צה\"ל בכפרים סוריים ליד משולש הגבולות",
-      "summary": "Syrian reports indicate Israeli forces conducted overnight operations in the Jamla and Aabidin area, detaining at least three civilians amid regional tensions near the Syria-Jordan-Israel intersection.",
-      "summaryHe": "דיווחים סוריים מצביעים על פעולה צה\"לית בלילה בשטח כפרים ליד גבול סוריה, עם מעצרים של תושבים אזרחים ותיחזוקה מתיחה באזור המשולש.",
-      "pickedAt": "2026-12-11T09:30:25.986Z",
+      "headline": "Houthis Resume Offensive in Yemen, Seize Strategic Mountain Position",
+      "headlineHe": "חות'ים חוזרים להתקפה ביום','ן, כובשים עמדה הר אסטרטגית",
+      "summary": "Houthi forces are pressing a coordinated multi-front campaign in Yemen's Taizz province, attempting to encircle government-held garrisons while PLC forces mount defensive operations to prevent deeper territorial losses.",
+      "summaryHe": "כוחות חות'י מנהלים קמפיין מתואם בחזית מרובה בתחום טעיז ביום','ן, בניסיון להקיף מחנות שמירה בשליטת הממשלה כשכוחות PLC מנהלים פעולות הגנה.",
+      "pickedAt": "2026-12-12T03:15:26.202Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-11T10:21:17.348Z",
+    "lastUpdated": "2026-12-12T03:45:17.403Z",
     "stale": false,
-    "viewerCount": 2,
+    "viewerCount": 1,
     "ceasefire": false
   },
   "summary": {
@@ -1513,430 +1513,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 94,
+      "internet": 95,
       "cellular": null,
-      "lastUpdate": "2026-12-11T10:00:38.210Z",
+      "lastUpdate": "2026-12-12T03:30:25.272Z",
       "internetHistory": [
-        {
-          "t": "2026-12-10T10:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T10:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T10:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T10:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T10:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T10:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T11:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T11:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T11:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T11:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T11:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-10T11:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T12:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T13:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T13:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T13:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-10T13:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T13:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T13:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T14:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T14:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T14:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T14:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-10T14:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T14:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T15:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T16:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T17:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T18:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T18:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T18:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T18:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T18:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T18:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T19:00:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T19:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T19:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T19:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T19:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T19:50:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T20:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T20:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T20:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T20:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T20:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T20:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T21:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T21:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-10T21:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T21:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T21:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T21:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T22:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-10T23:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T00:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T01:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T01:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T01:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T01:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T01:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T01:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-11T02:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T02:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T02:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T02:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T02:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T02:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T03:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T03:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-11T03:20:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-11T03:30:00.000Z",
           "v": 95
@@ -2088,22 +1668,487 @@
         {
           "t": "2026-12-11T09:40:00.000Z",
           "v": 94
+        },
+        {
+          "t": "2026-12-11T09:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T10:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T10:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T10:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T10:30:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-11T10:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-11T10:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T11:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-11T11:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T11:20:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-11T11:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T11:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T11:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T12:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-11T13:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T13:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T13:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T13:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T13:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T13:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T14:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T14:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T14:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-11T14:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-11T14:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-11T14:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-11T15:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-11T15:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T15:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T15:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T15:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T15:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T16:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T16:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T16:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T16:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T16:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-11T16:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-11T17:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T17:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T17:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T17:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T17:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T17:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T18:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T19:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T19:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T19:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T19:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-11T19:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T19:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T20:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T21:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T22:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-11T23:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T00:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T00:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T00:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T00:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T00:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T00:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T01:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T01:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-12T01:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T01:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T01:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T01:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T02:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T03:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-12T03:10:00.000Z",
+          "v": 95
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-11T10:00:38.210Z"
+    "lastUpdated": "2026-12-12T03:30:25.272Z"
   },
   "developments": [
     {
-      "id": "iranstrike-a7c2f3e1",
+      "id": "iranstrike-3pqa346kk3m00",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-11T07:16:05Z",
+      "date": "2026-12-11T19:23:47Z",
       "title": "IranStrike event",
-      "description": "IDF operations near Syria-Jordan border; raid on villages, detainees reported",
+      "description": "IDF strikes multiple southern Lebanese villages; ongoing ops in Taizz region",
+      "category": "other",
+      "severity": "high",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "idf strikes multiple southern lebanese villages;",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3pqa346kk3m00",
+        "text": "IDF strikes multiple southern Lebanese villages; ongoing ops in Taizz region",
+        "textHe": "צה\"ל תקף כפרים בדרום לבנון; פעולות מתמשכות באזור תעיז",
+        "severity": "high",
+        "timestamp": "2026-12-11T19:23:47+00:00",
+        "entityIds": [
+          "ISR",
+          "LBN"
+        ],
+        "eventIds": [
+          "3pqa346kk3m00",
+          "i1wnfjiouxc0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-1e3x0jdsmt7k0",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-12T01:11:28Z",
+      "title": "IranStrike event",
+      "description": "Houthis advance in Jabal Sabr, seize positions near Al-Shaqab garrison",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2111,6 +2156,94 @@
       "attacker_color": "#64748b",
       "attacker_confidence": "none",
       "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1e3x0jdsmt7k0",
+        "text": "Houthis advance in Jabal Sabr, seize positions near Al-Shaqab garrison",
+        "textHe": "חות'ים מתקדמים בג'בל צברה, כבשו עמדות ליד חנות אל-שקאב",
+        "severity": "medium",
+        "timestamp": "2026-12-12T01:11:28+00:00",
+        "entityIds": [
+          "YEM"
+        ],
+        "eventIds": [
+          "1e3x0jdsmt7k0",
+          "1m5pnq4unszk0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-3tisfmlfvw800",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-11T19:25:12Z",
+      "title": "IranStrike event",
+      "description": "IRGC Navy claims seizure of third U.S. REMUS 600 UUV; recovery unconfirmed",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3tisfmlfvw800",
+        "text": "IRGC Navy claims seizure of third U.S. REMUS 600 UUV; recovery unconfirmed",
+        "textHe": "חיל ים של IRGC טוען להשתלטות על שלישי REMUS 600 אמריקני",
+        "severity": "medium",
+        "timestamp": "2026-12-11T19:25:12+00:00",
+        "entityIds": [
+          "IRN",
+          "USA"
+        ],
+        "eventIds": [
+          "3tisfmlfvw800"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-3v39kjk4w6000",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-11T07:16:05Z",
+      "title": "IranStrike event",
+      "description": "Unconfirmed IDF raid near Syria-Jordan-Israel tripoint; 3+ detentions reported",
+      "category": "other",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "low",
+      "attacker_method": "conflicting_or_weak_signal",
       "attacker_evidence": "",
       "location": "Syria",
       "country": "Syria",
@@ -2124,24 +2257,248 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a7c2f3e1",
-        "text": "IDF operations near Syria-Jordan border; raid on villages, detainees reported",
-        "textHe": "פעולות צה\"ל ליד הגבול סוריה-ירדן; דיווחים על פשיטה וכלואים",
-        "severity": "medium",
+        "id": "3v39kjk4w6000",
+        "text": "Unconfirmed IDF raid near Syria-Jordan-Israel tripoint; 3+ detentions reported",
+        "textHe": "פשיטת צה\"ל לא מאומתת ליד משולש סוריה-יורדן-ישראל",
+        "severity": "low",
         "timestamp": "2026-12-11T07:16:05+00:00",
         "entityIds": [
           "ISR",
           "SYR"
         ],
         "eventIds": [
-          "3v39kjk4w6000",
-          "2nwxfrivkwg00"
+          "3v39kjk4w6000"
         ],
-        "sourceCount": 2
+        "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-1m5pnq4unszk0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88348",
+      "date": "2026-12-12T01:11:28Z",
+      "title": "IranStrike event",
+      "description": "PLC forces repel most Houthi attempts to advance into Taizz and hold western edge of the city, Camp Matter al-Qadim reportedly still under government control",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1m5pnq4unszk0",
+        "timestamp": "2026-12-12T01:11:28+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "defense",
+        "severity": "medium",
+        "description": "PLC forces repel most Houthi attempts to advance into Taizz and hold western edge of the city, Camp Matter al-Qadim reportedly still under government control",
+        "descriptionHe": "כוחות הממשלה המוכרת (PLC) הדפו את רוב ניסיונות החות'ים להתקדם לתעיז ומחזיקים בקצה המערבי של העיר, מחנה מטר אל-קדים לפי הדיווחים נותר בשליטתם",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88348"
+      }
+    },
+    {
+      "id": "iranstrike-1e3x0jdsmt7k0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88348",
+      "date": "2026-12-12T01:11:28Z",
+      "title": "IranStrike event",
+      "description": "Houthi forces resume offensive on Jabal Sabr, reportedly seizing Jabal al-Jamimah and advancing on Jabal al-Arus to encircle the PLC garrison at Al-Shaqab",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1e3x0jdsmt7k0",
+        "timestamp": "2026-12-12T01:11:28+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthi forces resume offensive on Jabal Sabr, reportedly seizing Jabal al-Jamimah and advancing on Jabal al-Arus to encircle the PLC garrison at Al-Shaqab",
+        "descriptionHe": "החות'ים חידשו את המתקפה על ג'בל סבר, לפי הדיווחים השתלטו על ג'בל אל-ג'מימה ומתקדמים לג'בל אל-ארוס במטרה לכתר את חامية הממשלה במחנה אל-שקאב",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88348"
+      }
+    },
+    {
+      "id": "iranstrike-3tisfmlfvw800",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "OSINTdefender",
+      "source_url": "https://t.me/OSINTdefender/20954",
+      "date": "2026-12-11T19:25:12Z",
+      "title": "IranStrike event",
+      "description": "IRGC Navy claims it seized a third U.S. REMUS 600 unmanned underwater vehicle and recovered navigation and communications equipment; claims not independently verified",
+      "category": "drone",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3tisfmlfvw800",
+        "timestamp": "2026-12-11T19:25:12+00:00",
+        "location": "IRN",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "IRGC Navy claims it seized a third U.S. REMUS 600 unmanned underwater vehicle and recovered navigation and communications equipment; claims not independently verified",
+        "descriptionHe": "חיל הים של משמרות המהפכה טוען כי תפס רחפן תת-מימי שלישי של ארה\"ב מסוג REMUS 600 ושחזר ציוד ניווט ותקשורת; הטענות לא אומתו באופן עצמאי",
+        "source": "OSINTdefender",
+        "sourceUrl": "https://t.me/OSINTdefender/20954"
+      }
+    },
+    {
+      "id": "iranstrike-3pqa346kk3m00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135144",
+      "date": "2026-12-11T19:23:47Z",
+      "title": "IranStrike event",
+      "description": "IDF fighter jets struck villages of Talousa and Bra'shit in southern Lebanon; IDF now also striking Kfar Tebnit, Bint al-Sayed and al-Mansouri",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "lbn idf fighter jets struck villages of talousa and bra'shit in southern leba",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3pqa346kk3m00",
+        "timestamp": "2026-12-11T19:23:47+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF fighter jets struck villages of Talousa and Bra'shit in southern Lebanon; IDF now also striking Kfar Tebnit, Bint al-Sayed and al-Mansouri",
+        "descriptionHe": "מטוסי קרב של צה\"ל תקפו בכפרים טלוסה וברעשית בדרום לבנון; צה\"ל תוקף כעת גם בכפר תבנית, ביות א-סייד ואלמנצורי",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135144"
+      }
+    },
+    {
+      "id": "iranstrike-i1wnfjiouxc0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135131",
+      "date": "2026-12-11T11:40:24Z",
+      "title": "IranStrike event",
+      "description": "IDF controlled detonation of a building in Zawtar al-Sharqiya, southern Lebanon, per Lebanese footage",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "i1wnfjiouxc0",
+        "timestamp": "2026-12-11T11:40:24+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF controlled detonation of a building in Zawtar al-Sharqiya, southern Lebanon, per Lebanese footage",
+        "descriptionHe": "פיצוץ יזום שביצעו חיילי צה\"ל למבנה בכפר זוטר א-שרקיה בדרום לבנון",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135131"
+      }
+    },
     {
       "id": "iranstrike-3v39kjk4w6000",
       "source": "IranStrike",
