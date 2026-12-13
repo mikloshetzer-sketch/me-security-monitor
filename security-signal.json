@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13 06:26 UTC",
+    "updated": "2026-12-13 23:49 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,63 @@
   "summary": {
     "period_start": "2026-12-07",
     "period_end": "2026-12-13",
-    "total_events": 77,
-    "total_risk": 65.85,
-    "normalized_risk_score": 26.3,
+    "total_events": 71,
+    "total_risk": 61.8,
+    "normalized_risk_score": 24.7,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 17,
-    "security": 2,
+    "military": 13,
+    "security": 1,
     "political": 15,
-    "other": 43
+    "other": 42
   },
   "source_counts": {
-    "news": 77,
+    "news": 71,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Yemen",
-      "risk": 14.0
-    },
-    {
-      "name": "Iran",
-      "risk": 13.0
-    },
-    {
       "name": "Israel",
-      "risk": 12.5
+      "risk": 15.35
+    },
+    {
+      "name": "Yemen",
+      "risk": 13.95
     },
     {
       "name": "Gaza Strip",
-      "risk": 10.65
+      "risk": 8.85
     },
     {
-      "name": "Oman",
-      "risk": 3.5
+      "name": "Iran",
+      "risk": 8.1
+    },
+    {
+      "name": "Syria",
+      "risk": 3.25
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-13",
+      "category": "military",
+      "source_type": "news",
+      "title": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
+      "location": "Syria",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-13",
+      "category": "military",
+      "source_type": "news",
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA"
+    },
     {
       "score": 2.7,
       "date": "2026-12-12",
@@ -64,6 +82,15 @@
       "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
       "location": "Yemen",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-12",
+      "category": "military",
+      "source_type": "news",
+      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw"
     },
     {
       "score": 2.7,
@@ -102,24 +129,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg"
     },
     {
-      "score": 2.4,
-      "date": "2026-12-11",
-      "category": "military",
-      "source_type": "news",
-      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-10",
-      "category": "military",
-      "source_type": "news",
-      "title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE"
-    },
-    {
       "score": 2.1,
       "date": "2026-12-10",
       "category": "military",
@@ -127,15 +136,6 @@
       "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows - Al Jazeera",
       "location": "Sana'a",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-10",
-      "category": "military",
-      "source_type": "news",
-      "title": "Colombia’s president says drone missed him but killed a woman - Al Jazeera",
-      "location": "Oman",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTZEVXlvdFhqczd2OHpCU05VOGlaWWp5R2txM0h2dFRUbmR5Qy1EU0JlVy1RTm92NnpOeFllSmNsN1BzRUM3ejFZTXZHd0o0OWlMVEFNSjZLY2E1c3JJYVpqVEd5RnBTdTcyZHVhTS1OTm16dTZNbEt2MXo0NjhldFBKMzN4UmF6Y1BEY1BGT2p1bDByZXl3Qkc5RWJlWmVXTUc2X2pmNWZFeGVFRkk5R3ln0gG3AUFVX3lxTE9idTN1WUNnZ2hvOTVzNGpjck1LRjViZTdNZVVqb0FQVWpQOUdjeVBCX2xZalZ4MHItVmdVWnVpeXBSMWRLRmNaemVJYjRnRERlZF83X2wwTWhjcER3M1ZVMmhNMzNybms3RlV5ZEQ5RmtQakQ0Q1JuNGpjbWxuTWdNVXZCaWRLdUw3TTd4YjR4LUtzNnMzcV81dVRZSUxWVHNIcXBvcDZwMFBSTUw3VUJ2eUt4QzJiWQ"
     }
   ]
 }
