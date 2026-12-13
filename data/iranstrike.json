@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:58:35Z",
+  "generated_at": "2026-12-13T23:49:39Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,19 +52,19 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 1000,
-    "feed_event_records": 250,
-    "normalized_events": 2252,
+    "events_endpoint_records": 2,
+    "feed_event_records": 2,
+    "normalized_events": 2254,
     "map_visualizable_events": 304,
-    "non_mappable_events": 1948,
-    "developments": 0
+    "non_mappable_events": 1950,
+    "developments": 2
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2252,
+      "total_events": 2254,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-12T16:22:57Z",
+      "latest_event_date": "2026-12-13T19:39:05Z",
       "geocoded_events": 304,
       "geocoded_share": 13.5,
       "top_category": "infrastructure",
@@ -73,25 +73,21 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 29,
-        "previous": 61,
-        "delta": -32,
-        "percent_change": -52.5,
+        "current": 27,
+        "previous": 67,
+        "delta": -40,
+        "percent_change": -59.7,
         "direction": "decrease"
       },
       "latest_30_days": {
-        "current": 255,
-        "previous": 276,
-        "delta": -21,
-        "percent_change": -7.6,
+        "current": 253,
+        "previous": 284,
+        "delta": -31,
+        "percent_change": -10.9,
         "direction": "stable"
       }
     },
     "daily_trend": [
-      {
-        "date": "2026-06-16",
-        "count": 0
-      },
       {
         "date": "2026-06-17",
         "count": 3
@@ -807,16 +803,20 @@
       {
         "date": "2026-12-12",
         "count": 3
+      },
+      {
+        "date": "2026-12-13",
+        "count": 2
       }
     ],
     "category_counts": {
       "infrastructure": 691,
       "missile": 475,
       "strike": 304,
-      "drone": 268,
+      "drone": 269,
       "airstrike": 157,
       "movement": 146,
-      "ground": 86,
+      "ground": 87,
       "explosion": 80,
       "alert": 26,
       "defense": 13,
@@ -824,13 +824,13 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1180,
+      "medium": 1181,
       "high": 667,
-      "low": 392,
+      "low": 393,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1522,
+      "unknown": 1524,
       "iran": 454,
       "israel": 233,
       "usa": 43
@@ -861,12 +861,12 @@
         "count": 59
       },
       {
-        "name": "Red Sea",
+        "name": "Syria",
         "count": 57
       },
       {
-        "name": "Syria",
-        "count": 55
+        "name": "Red Sea",
+        "count": 57
       },
       {
         "name": "Bandar Abbas",
@@ -928,7 +928,7 @@
       },
       {
         "name": "Syria",
-        "count": 70
+        "count": 72
       },
       {
         "name": "Red Sea",
@@ -945,32 +945,39 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11570,
+    "totalCount": 11572,
     "spotlight": {
       "event": {
-        "id": "3c342d82nbe00",
-        "timestamp": "2026-12-12T16:22:57+00:00",
-        "location": "LBN",
-        "origin": "ISR",
+        "id": "38rkoeateh600",
+        "timestamp": "2026-12-13T18:38:57+00:00",
+        "location": "SYR",
+        "origin": "IRN",
         "coordinates": [
           0,
           0
         ],
-        "type": "strike",
+        "type": "report",
         "severity": "medium",
-        "description": "IDF fighter jets struck targets in southern Lebanon today and yesterday (headline digest, no casualty or target details given)",
-        "descriptionHe": "מטוסי קרב של צה\"ל תקפו היום ואתמול בדרום לבנון",
-        "source": "abualiexpress",
-        "sourceUrl": "https://t.me/abualiexpress/135173"
+        "description": "Unconfirmed defense-establishment assessment (per Itay Blumenthal) that a drone was launched from Iran shortly before the government swearing-in on Thursday and was intercepted over Syria",
+        "descriptionHe": "מתחזקת הערכה במערכת הביטחון שכטב\"ם שוגר מאיראן רגע לפני השבעת הממשלה ביום חמישי האחרון, והכלי יורט בסוריה",
+        "source": "idkunim_il",
+        "weapons": [
+          {
+            "type": "drone",
+            "count": 1,
+            "intercepted": 1
+          }
+        ],
+        "sourceUrl": "https://t.me/idkunim_il/66622"
       },
-      "headline": "IDF Fighter Jets Strike Targets in Southern Lebanon",
-      "headlineHe": "מטוסי קרב של צה\"ל תוקפים מטרות בדרום לבנון",
-      "summary": "The strikes represent continued Israeli military operations in Lebanese territory amid regional tensions.",
-      "summaryHe": "התקפות אלו מייצגות המשך פעולות צבאיות ישראליות בשטח לבנוני על רקע מתיחות אזורית.",
-      "pickedAt": "2026-12-13T01:15:24.721Z",
+      "headline": "Iran-Launched Drone Intercepted Over Syria Before Israeli Swearing-In",
+      "headlineHe": "רחפן שיוגר מאיראן יורט מעל סוריה לפני השבעת הממשלה",
+      "summary": "Defense officials assess the unmanned aircraft was sent as a show of force during a sensitive political transition in Israel.",
+      "summaryHe": "גורמי הביטחון מעריכים שהרחפן נשלח כהפגנת כוח במהלך מעבר פוליטי רגיש בישראל.",
+      "pickedAt": "2026-12-13T20:45:25.426Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-13T07:51:17.422Z",
+    "lastUpdated": "2026-12-13T23:48:17.351Z",
     "stale": false,
     "viewerCount": 0,
     "ceasefire": false
@@ -1513,202 +1520,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 95,
+      "internet": 94,
       "cellular": null,
-      "lastUpdate": "2026-12-13T07:30:27.397Z",
+      "lastUpdate": "2026-12-13T23:30:38.340Z",
       "internetHistory": [
-        {
-          "t": "2026-12-12T07:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T07:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T07:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T08:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T08:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T08:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T08:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T08:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T08:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T09:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T09:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T09:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T09:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T09:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T09:50:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T10:00:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T10:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T10:20:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T10:30:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T10:40:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T10:50:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:00:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:10:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:20:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:30:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:40:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T11:50:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T12:00:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T12:10:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T12:20:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T12:30:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-12T12:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T12:50:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T13:00:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-12T13:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T13:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T13:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T13:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-12T13:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T14:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T15:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T15:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-12T15:20:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-12T15:30:00.000Z",
           "v": 94
@@ -2088,14 +1903,393 @@
         {
           "t": "2026-12-13T07:10:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-13T07:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T07:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T07:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T07:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T08:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T08:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T08:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-13T08:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T08:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T08:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T09:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T10:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T10:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T10:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T10:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T10:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T10:50:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:10:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:20:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:30:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T11:50:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:10:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:20:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:30:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T12:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T13:50:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T14:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-13T14:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T14:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T14:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T14:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T14:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-13T15:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-13T15:10:00.000Z",
+          "v": 94
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-13T07:30:27.397Z"
+    "lastUpdated": "2026-12-13T23:30:38.340Z"
   },
-  "developments": [],
+  "developments": [
+    {
+      "id": "iranstrike-38rk0ea7",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-13T18:38:57Z",
+      "title": "IranStrike event",
+      "description": "Iran launches drone toward Israel; intercepted over Syria before swearing-in",
+      "category": "other",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "iran launches drone toward israel;",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "38rk0ea7",
+        "text": "Iran launches drone toward Israel; intercepted over Syria before swearing-in",
+        "textHe": "איראן שיגרה דרון לעבר ישראל; יוצא מהстроя מעל סוריה לפני השבעון",
+        "severity": "high",
+        "timestamp": "2026-12-13T18:38:57+00:00",
+        "entityIds": [
+          "IRN",
+          "ISR",
+          "SYR"
+        ],
+        "eventIds": [
+          "38rkoeateh600"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-1m5m0bz4",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-13T19:39:05Z",
+      "title": "IranStrike event",
+      "description": "IDF and Shin Bet arrest two suspects in Syria-Israel weapons smuggling case",
+      "category": "other",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1m5m0bz4",
+        "text": "IDF and Shin Bet arrest two suspects in Syria-Israel weapons smuggling case",
+        "textHe": "צה\"ל והשב\"כ עצרו שני חשודים בתיק הברחת נשקים מסוריה לישראל",
+        "severity": "low",
+        "timestamp": "2026-12-13T19:39:05+00:00",
+        "entityIds": [
+          "ISR",
+          "SYR"
+        ],
+        "eventIds": [
+          "1m5m0bzvjlk00"
+        ],
+        "sourceCount": 1
+      }
+    }
+  ],
   "events": [
+    {
+      "id": "iranstrike-1m5m0bzvjlk00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66624",
+      "date": "2026-12-13T19:39:05Z",
+      "title": "IranStrike event",
+      "description": "Israeli naval commandos and Shin Bet arrest two wanted suspects involved in smuggling weapons from Syria into Israel, raiding a building to detain one",
+      "category": "ground",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1m5m0bzvjlk00",
+        "timestamp": "2026-12-13T19:39:05+00:00",
+        "location": "ISR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Israeli naval commandos and Shin Bet arrest two wanted suspects involved in smuggling weapons from Syria into Israel, raiding a building to detain one",
+        "descriptionHe": "לוחמי הימ\"מ והשב\"כ עצרו שני מבוקשים המעורבים בהברחות אמצעי לחימה משטח סוריה לשטח ישראל, וכוחות פשטו על מבנה ועצרו אחד מהם",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66624"
+      }
+    },
+    {
+      "id": "iranstrike-38rkoeateh600",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66622",
+      "date": "2026-12-13T18:38:57Z",
+      "title": "IranStrike event",
+      "description": "Unconfirmed defense-establishment assessment (per Itay Blumenthal) that a drone was launched from Iran shortly before the government swearing-in on Thursday and was intercepted over Syria",
+      "category": "drone",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "low",
+      "attacker_method": "conflicting_or_weak_signal",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "38rkoeateh600",
+        "timestamp": "2026-12-13T18:38:57+00:00",
+        "location": "SYR",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Unconfirmed defense-establishment assessment (per Itay Blumenthal) that a drone was launched from Iran shortly before the government swearing-in on Thursday and was intercepted over Syria",
+        "descriptionHe": "מתחזקת הערכה במערכת הביטחון שכטב\"ם שוגר מאיראן רגע לפני השבעת הממשלה ביום חמישי האחרון, והכלי יורט בסוריה",
+        "source": "idkunim_il",
+        "weapons": [
+          {
+            "type": "drone",
+            "count": 1,
+            "intercepted": 1
+          }
+        ],
+        "sourceUrl": "https://t.me/idkunim_il/66622"
+      }
+    },
     {
       "id": "iranstrike-3c342d82nbe00",
       "source": "IranStrike",
