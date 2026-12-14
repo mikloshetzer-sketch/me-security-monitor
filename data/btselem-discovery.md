@@ -1,11 +1,11 @@
 # B’Tselem map source discovery
 
-- Generated: `2026-12-07T17:11:20+00:00`
+- Generated: `2026-12-14T22:52:52+00:00`
 - Page: `https://www.btselem.org/map`
 - Final URL: `https://www.btselem.org/map`
 - HTTP status: `200`
 - Content type: `text/html; charset=utf-8`
-- HTML bytes: `62753`
+- HTML bytes: `62178`
 
 ## Technology signals
 
