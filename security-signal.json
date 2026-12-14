@@ -1,24 +1,24 @@
 {
   "meta": {
-    "updated": "2026-12-13 23:49 UTC",
+    "updated": "2026-12-14 14:10 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
   },
   "summary": {
-    "period_start": "2026-12-07",
-    "period_end": "2026-12-13",
+    "period_start": "2026-12-08",
+    "period_end": "2026-12-14",
     "total_events": 71,
-    "total_risk": 61.8,
-    "normalized_risk_score": 24.7,
+    "total_risk": 75.6,
+    "normalized_risk_score": 30.2,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 13,
-    "security": 1,
-    "political": 15,
-    "other": 42
+    "military": 18,
+    "security": 3,
+    "political": 13,
+    "other": 37
   },
   "source_counts": {
     "news": 71,
@@ -26,29 +26,83 @@
   },
   "top_locations": [
     {
+      "name": "Iran",
+      "risk": 17.0
+    },
+    {
       "name": "Israel",
-      "risk": 15.35
+      "risk": 17.0
     },
     {
       "name": "Yemen",
-      "risk": 13.95
+      "risk": 15.4
     },
     {
       "name": "Gaza Strip",
-      "risk": 8.85
+      "risk": 9.65
     },
     {
-      "name": "Iran",
-      "risk": 8.1
-    },
-    {
-      "name": "Syria",
-      "risk": 3.25
+      "name": "Middle East",
+      "risk": 3.0
     }
   ],
   "top_events": [
     {
       "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters",
+      "location": "Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-14",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 2.7,
       "date": "2026-12-13",
       "category": "military",
       "source_type": "news",
@@ -57,7 +111,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw"
     },
     {
-      "score": 3.0,
+      "score": 2.7,
       "date": "2026-12-13",
       "category": "military",
       "source_type": "news",
@@ -66,16 +120,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-12",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA"
-    },
-    {
-      "score": 2.7,
+      "score": 2.4,
       "date": "2026-12-12",
       "category": "military",
       "source_type": "news",
@@ -84,58 +129,13 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-12",
-      "category": "military",
-      "source_type": "news",
-      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-12",
-      "category": "military",
-      "source_type": "news",
-      "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-12",
-      "category": "military",
-      "source_type": "news",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "location": "Gaza Strip",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-12",
-      "category": "military",
-      "source_type": "news",
-      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWVLZXVxaENfck1xT0Y4ck94c0hjY1c5RjF4eHg5bWVNRWJ4dG9FVzdmQnJiS0Q1ZzFhMUo4WnItWXk3ZEFDNzVCejVaa3Bpd2tYa2VJdFZRMVNzcFVfUnkwazA1NWM5YlVfMnpwSnJhbU0xbTF5UFVPSUEwdjJ1dGtaUUZ5SW13MEUtMnNGZjI0NUxBYnl4THd5M1RHVkFPOVVtRjZFOWNoT3hpQkROWWw5Z9IBuAFBVV95cUxQemt3TlE0MEdmeExJU2V0LWpJcWI0OFBpYl9YS1JIMHJwOFhYNHJDRENZRGFndmFDanZpRmJzeTRLa2VvckJ6VUw4TERVdHpnNUQ3R3ZHSXgwbnpmYzZIV1dLMGtGWjRaWlljZ3Q4cUVJZHpJWEhtQjM4Ulh6SHlFZFd3MWdOQzRoRWMySDdpbTh0bVRYQmxoWTZyR280TVc5TmE5SkhUSDNUbVdGR0lGS2JrTktYV2g2"
-    },
-    {
       "score": 2.4,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "category": "military",
       "source_type": "news",
-      "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+      "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
       "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-10",
-      "category": "military",
-      "source_type": "news",
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows - Al Jazeera",
-      "location": "Sana'a",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA"
     }
   ]
 }
