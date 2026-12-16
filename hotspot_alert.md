@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-12-16T05:58:43.055315+00:00
+**Generated:** 2026-12-16T17:16:51.072890+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Lebanon (0.5), prev 24h: 0.0, share: 50%.
+Top current hotspot (by risk): Israel (7.1), prev 24h: 1.1, share: 30%.
 
 ## X POST VERSION
 
