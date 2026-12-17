@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-17 19:01 UTC",
+    "updated": "2026-12-17 23:39 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-11",
     "period_end": "2026-12-17",
-    "total_events": 59,
-    "total_risk": 72.85,
-    "normalized_risk_score": 29.1,
+    "total_events": 99,
+    "total_risk": 111.25,
+    "normalized_risk_score": 44.5,
     "risk_level": "LOW",
-    "confidence": "LOW"
+    "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 20,
-    "security": 2,
-    "political": 11,
-    "other": 26
+    "military": 26,
+    "security": 6,
+    "political": 14,
+    "other": 53
   },
   "source_counts": {
-    "news": 59,
+    "news": 99,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 16.05
+      "risk": 31.05
     },
     {
       "name": "Iran",
-      "risk": 9.4
+      "risk": 15.8
     },
     {
       "name": "Yemen",
-      "risk": 7.9
+      "risk": 10.9
+    },
+    {
+      "name": "Gaza Strip",
+      "risk": 8.75
     },
     {
       "name": "Saudi Arabia",
-      "risk": 7.2
-    },
-    {
-      "name": "Middle East",
-      "risk": 6.2
+      "risk": 8.7
     }
   ],
   "top_events": [
@@ -52,9 +52,9 @@
       "date": "2026-12-17",
       "category": "military",
       "source_type": "news",
-      "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns - Reuters",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
       "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk"
     },
     {
       "score": 3.0,
@@ -79,15 +79,6 @@
       "date": "2026-12-17",
       "category": "military",
       "source_type": "news",
-      "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
-    },
-    {
-      "score": 3.0,
-      "date": "2026-12-17",
-      "category": "military",
-      "source_type": "news",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "location": "Israel",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
@@ -102,6 +93,42 @@
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "score": 3.0,
+      "date": "2026-12-17",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli attack on UN troops raises questions over Syria mission - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd19tOXpCczNoVUhRTGVqYzN2Z2EtbkFpUmRUX2s3T2hJVk1EX3Z4LTF1MUZpbk14UmFTLVNJcjF6T2FpN0tuYk1hRklNMG5SSjJ1WGN0SG5zLW0yS3Z2TnREbWNubkhCcEtJMERHay1XTXZMN0ZlTkJzWGRQVkdkMWo0QlV1Y2g4eGFKTVhzdzRRZTZ0ZFlKcmNLOVQxc3Q0QTlZeGtOa3Jma2pZZEIxcnJGUWtMZ9IBuwFBVV95cUxPTF9oLXI4SExuT0hzLXJVV1NVOW5aa1JiOXdhVW9DeGc3Z0lEazJfU0lGZUptNzhGeUZfUndEY3hONFExZ2ZDeHBGSW5RUmV0NkpnbGdpdENLODN0YW1jb3A4dTZHWk91am9YR3BXNDNESUM3dFNkaFMtYzZMLVo5cHlOWURqNW9zRHVZV2NYT3U3SzdnQTItZVZmRzNYNmlZMlJGc1BjRmtEZlY4SzZoeVQxaWZJdFVNODFr"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-17",
+      "category": "military",
+      "source_type": "news",
+      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSEpCclU4VzlrS001djB2UjJWX3ZzdGU4MmNKRXdRT01sU1hDcmpUbHpybjZxRkUwSFduUVNBZGtidXFsaTVPZlpJRWVZLVg5ZVpTZWJxaGFnckloSldseE1oNEtLa3BydkpZVXBnNGxkNm4yX3ktZUlQdmE4SHdHdUFoSnZyU1ZsbUk2TmdKMFN0SVlGRkV6VlNJclQyRmJWVzZuXzZuNTJRZVRUSEtURlpIZ9IBuAFBVV95cUxPRUppVkdoclo4VVBMVjhYM3Z5SU1saTRBZW0yeFd2RlRKVC1GblVoR2lUbXBwYWVHYUw0VXp4eVdOdXhHSkQ1YUdJZzJScENHbnc3RTBNZG42R3JCSmdwMldaSmRxbWVPWUhEQ1pRV2xmYzhOSGxlTEhPV2lwT3loLU1QMkoya3FTZmpNV0NsQlJxaXVraWtxai14aXJkZGRua2phLU52RGd6UW11Y09ncXpHQldCMjcw"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-17",
+      "category": "military",
+      "source_type": "news",
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed - Al Jazeera",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmVmZGVrNVAyXzNXMmZqdVNFbEZZek00YzFLQmE0U2xuTUFfcEtNenpZYklyTGZMOTY3Ynh5cHU0VXM1OTlVQWt1QTJsZXAxaTVITFJ4SWlvOW5rUWdHRlBKSE9hanE4bThDMm9oTDJTT21CTGxYTWRyRlJBcUN5ZUxIT1QzN3NsLWpyQ1FDS19ta3Y3LWJaaThMa0VRYzZBUDBqaFJfNlpzU2R3bEYzMVRCTUfSAboBQVVfeXFMUEFqc3FfNHVVNGtfMkpLaWJNeEpGS01meEtmNmZyYU9SMllsNW1Bc3F0dENMa3hUTl9wVTRBbGZxVGtKa1paVTdPczBEMWdkc1RTdTBUQjE2UGQxakYxdm9FVnByOUlPMGpmY0hybnJnRTdrWFJWdGFpMWo4c2M4ZTBadnRhTGktSDdyTFBJazNxbjJZZlV5TG5oVk1LQnR4dDk0a1VmU09CVlk2VE1LVFk1Z2NSOXhmamhB"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-17",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ"
+    },
+    {
       "score": 2.7,
       "date": "2026-12-16",
       "category": "military",
@@ -109,33 +136,6 @@
       "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
       "location": "Middle East",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-16",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-16",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnQyaEUzRHNyWkU1UXZ6ZVZqUzVOSHIwUWZtbE5iZGotOGh4Vk1XUjFRRVF1MjlpcTFuei1HOE1ZZGN4UHloRzZ0UjNZUUJHZEdnLTFjWFNuVWNTSTQzdWtrbldBcWNnZ3FHSGNpMDBCNjVmbjY0WFgxZ1FoYmlnWVpvTUVDUm1PN3VSSkVTYVFOT25JSGpGRThlVXh6WU96VUVvbXljN2xndEN0UVZxa3drbklzMmlpbzV1UC1GbjZMTDlPa0toTUpB"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-16",
-      "category": "military",
-      "source_type": "news",
-      "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5"
     }
   ]
 }
