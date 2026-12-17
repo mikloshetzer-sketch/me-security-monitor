@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:04:44Z",
+  "generated_at": "2026-12-17T16:37:19Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,20 +52,20 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 36,
-    "feed_event_records": 36,
-    "normalized_events": 2288,
-    "map_visualizable_events": 309,
-    "non_mappable_events": 1979,
+    "events_endpoint_records": 39,
+    "feed_event_records": 39,
+    "normalized_events": 2291,
+    "map_visualizable_events": 310,
+    "non_mappable_events": 1981,
     "developments": 4
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2288,
+      "total_events": 2291,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-17T09:30:17Z",
-      "geocoded_events": 309,
+      "latest_event_date": "2026-12-17T15:23:48Z",
+      "geocoded_events": 310,
       "geocoded_share": 13.5,
       "top_category": "infrastructure",
       "top_location": "Unknown",
@@ -73,17 +73,17 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 41,
-        "previous": 55,
-        "delta": -14,
-        "percent_change": -25.5,
-        "direction": "decrease"
+        "current": 43,
+        "previous": 47,
+        "delta": -4,
+        "percent_change": -8.5,
+        "direction": "stable"
       },
       "latest_30_days": {
         "current": 251,
-        "previous": 281,
-        "delta": -30,
-        "percent_change": -10.7,
+        "previous": 284,
+        "delta": -33,
+        "percent_change": -11.6,
         "direction": "stable"
       }
     },
@@ -806,13 +806,13 @@
       },
       {
         "date": "2026-12-17",
-        "count": 1
+        "count": 4
       }
     ],
     "category_counts": {
-      "infrastructure": 706,
+      "infrastructure": 707,
       "missile": 482,
-      "strike": 306,
+      "strike": 308,
       "drone": 274,
       "airstrike": 157,
       "movement": 147,
@@ -825,13 +825,13 @@
     },
     "severity_counts": {
       "medium": 1203,
-      "high": 676,
-      "low": 396,
+      "high": 678,
+      "low": 397,
       "critical": 13
     },
     "attacker_counts": {
-      "unknown": 1548,
-      "iran": 459,
+      "unknown": 1549,
+      "iran": 461,
       "israel": 238,
       "usa": 43
     },
@@ -854,11 +854,11 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 114
+        "count": 115
       },
       {
         "name": "Syria",
-        "count": 62
+        "count": 63
       },
       {
         "name": "Israel",
@@ -916,15 +916,15 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 114
+        "count": 115
       },
       {
         "name": "Iraq",
-        "count": 104
+        "count": 105
       },
       {
         "name": "Syria",
-        "count": 79
+        "count": 80
       },
       {
         "name": "Israel",
@@ -945,37 +945,32 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11606,
+    "totalCount": 11609,
     "spotlight": {
       "event": {
-        "id": "woq0b6hexmo0",
-        "timestamp": "2026-12-17T09:30:17+00:00",
-        "location": "ISR",
+        "id": "1uyb5m7cyz1c0",
+        "timestamp": "2026-12-17T15:23:48+00:00",
+        "location": "ARE",
+        "origin": "IRN",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "medium",
-        "description": "Ashdod police detectives found two IDF-type sabotage devices concealed inside a gravestone at the Ashdod cemetery",
-        "descriptionHe": "בלשי תחנת אשדוד איתרו שתי לבנות חבלה צה\"ליות שהוסלקו בתוך מצבה בבית העלמין באשדוד",
-        "source": "idkunim_il",
-        "weapons": [
-          {
-            "type": "other",
-            "count": 2
-          }
-        ],
-        "sourceUrl": "https://t.me/idkunim_il/66763"
+        "type": "strike",
+        "severity": "high",
+        "description": "Iran attacked several tankers at Fujairah (UAE) and in the Strait of Hormuz over 24 hours, part of at least 8 confirmed hits across the region",
+        "descriptionHe": "איראן תקפה מספר מכליות בפוג'יירה (איחוד האמירויות) ובמצר הורמוז במהלך 24 השעות האחרונות, חלק מלפחות 8 פגיעות מאושרות באזור",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88518"
       },
-      "headline": "IDF Finds Two Sabotage Devices Hidden in Israeli Cemetery",
-      "headlineHe": "צה\"ל מצא שני התקני חבלה מוסתרים בבית הקברות בישראל",
-      "summary": "The discovery at Ashdod cemetery suggests a potential security threat within Israeli territory, prompting investigation into how the devices were planted.",
-      "summaryHe": "הגילוי בבית הקברות אשדוד מעלה חשד לאיום ביטחוני בתוך השטח הישראלי, ומעורר חקירה כיצד הותקנו ההתקנים.",
-      "pickedAt": "2026-12-17T10:00:25.786Z",
+      "headline": "Iran strikes multiple tankers across Persian Gulf waters",
+      "headlineHe": "איראן תוקפת מספר רב של כלי דלק במימי המפרץ הפרסי",
+      "summary": "The coordinated maritime attacks represent a significant escalation in regional tensions, with at least eight confirmed hits spanning the UAE and Strait of Hormuz corridor.",
+      "summaryHe": "ההתקפות הימיות המתואמות מייצגות הסלמה משמעותית במתחים האזוריים, עם לפחות שמונה פגיעות מאומתות על פני מחוז בעריםארית האמירויות ותעלת הורמוז.",
+      "pickedAt": "2026-12-17T15:30:26.458Z",
       "state": "SPOTLIGHT"
     },
-    "lastUpdated": "2026-12-17T10:03:18.689Z",
+    "lastUpdated": "2026-12-17T16:36:19.285Z",
     "stale": false,
     "viewerCount": 1,
     "ceasefire": false
@@ -1518,166 +1513,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 92,
+      "internet": 96,
       "cellular": null,
-      "lastUpdate": "2026-12-17T09:30:14.005Z",
+      "lastUpdate": "2026-12-17T16:00:14.019Z",
       "internetHistory": [
-        {
-          "t": "2026-12-16T09:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T09:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T09:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T10:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T11:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T11:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-16T11:20:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-16T11:30:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-16T11:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T11:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-16T12:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-16T13:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-16T13:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-16T13:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-16T13:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-16T13:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-16T13:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-16T14:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-16T14:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-16T14:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-16T14:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-16T14:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-16T14:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-16T15:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-16T15:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-16T15:20:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-16T15:30:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-16T15:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-16T15:50:00.000Z",
-          "v": 97
-        },
         {
           "t": "2026-12-16T16:00:00.000Z",
           "v": 97
@@ -2093,32 +1932,188 @@
         {
           "t": "2026-12-17T09:10:00.000Z",
           "v": 92
+        },
+        {
+          "t": "2026-12-17T09:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T09:30:00.000Z",
+          "v": 89
+        },
+        {
+          "t": "2026-12-17T09:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T09:50:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T10:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T10:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T10:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T10:30:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T10:40:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T10:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T11:50:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T12:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-17T12:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T12:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T12:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-17T12:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T12:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T13:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T13:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T13:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T13:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-17T13:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T13:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-17T14:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-17T15:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-17T15:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-17T15:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-17T15:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-17T15:40:00.000Z",
+          "v": 96
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-17T09:30:14.005Z"
+    "lastUpdated": "2026-12-17T16:00:14.019Z"
   },
   "developments": [
     {
-      "id": "iranstrike-b4c7a2f1",
+      "id": "iranstrike-a7f2c9e1",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-16T18:19:39Z",
+      "date": "2026-12-17T15:23:48Z",
       "title": "IranStrike event",
-      "description": "IDF shell hits UN position in Syria; 3 Nepali peacekeepers killed, 10+ wounded",
+      "description": "Iran strikes 8+ tankers across UAE, Hormuz, Iraq in 24-hour campaign",
       "category": "other",
       "severity": "high",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
       "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf shell hits un position in syria;",
-      "location": "Syria",
-      "country": "Syria",
+      "attacker_evidence": "iran strikes 8+ tankers across uae, hormuz, iraq in 24-hour ca",
+      "location": "Iraq",
+      "country": "Iraq",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2129,34 +2124,32 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "b4c7a2f1",
-        "text": "IDF shell hits UN position in Syria; 3 Nepali peacekeepers killed, 10+ wounded",
-        "textHe": "פגז צה\"ל פוגע בעמדת האו\"ם בסוריה; 3 חיילי שלום נפליים נהרגו, 10+ פצועים",
+        "id": "a7f2c9e1",
+        "text": "Iran strikes 8+ tankers across UAE, Hormuz, Iraq in 24-hour campaign",
+        "textHe": "איראן תקפה 8+ טנקרים בעבר 24 שעות בעוד, הורמוז ועיראק",
         "severity": "high",
-        "timestamp": "2026-12-16T18:19:39+00:00",
+        "timestamp": "2026-12-17T15:23:48+00:00",
         "entityIds": [
-          "ISR",
-          "SYR"
+          "IRN",
+          "ARE",
+          "IRQ"
         ],
         "eventIds": [
-          "375oxv489uw00",
-          "wtz22rxqfio0",
-          "2p0yco9q65s00",
-          "37t4qz8x5ug00",
-          "hpnyursa5uw0"
+          "1uyb5m7cyz1c0",
+          "qmu9c8nuyb40"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-d8e3f5c2",
+      "id": "iranstrike-b4e8d2f6",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-16T21:27:19Z",
+      "date": "2026-12-16T18:19:39Z",
       "title": "IranStrike event",
-      "description": "Houthis besiege Dabba on Ta'izz axis; claim capture of Al-Awat, Al-Anin, Yanan",
+      "description": "IDF shell kills 3 Nepali peacekeepers at Syrian UN post; probe ordered",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2177,31 +2170,77 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "d8e3f5c2",
-        "text": "Houthis besiege Dabba on Ta'izz axis; claim capture of Al-Awat, Al-Anin, Yanan",
-        "textHe": "חות'ים כוללים את דבה בציר תעיז; טוענים לכיבוש אל-אוואט, אל-אנין, יאנן",
+        "id": "b4e8d2f6",
+        "text": "IDF shell kills 3 Nepali peacekeepers at Syrian UN post; probe ordered",
+        "textHe": "פגז צה\"ל הרג 3 שומרי שלום נפליים בתצפית האו\"ם בסוריה",
         "severity": "high",
+        "timestamp": "2026-12-16T18:19:39+00:00",
+        "entityIds": [
+          "ISR",
+          "SYR"
+        ],
+        "eventIds": [
+          "375oxv489uw00",
+          "wtz22rxqfio0",
+          "2p0yco9q65s00"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-c3b6a9d7",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-16T21:27:19Z",
+      "title": "IranStrike event",
+      "description": "Houthis capture 3 settlements, besiege Dabba; territorial gains Ta'izz",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "c3b6a9d7",
+        "text": "Houthis capture 3 settlements, besiege Dabba; territorial gains Ta'izz",
+        "textHe": "חוסיים תפסו 3 יישובים, כלאו דבה; התקדמות בתא'יז",
+        "severity": "medium",
         "timestamp": "2026-12-16T21:27:19+00:00",
         "entityIds": [
           "YEM"
         ],
         "eventIds": [
           "ypyj6ojclu80",
-          "1dfet3fhoq1s0",
-          "2vzqfdkvhbw00"
+          "2vzqfdkvhbw00",
+          "1dfet3fhoq1s0"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-a1b9e4d3",
+      "id": "iranstrike-d5c1e8b2",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-16T16:13:48Z",
       "title": "IranStrike event",
-      "description": "Iraq seizes 6 Iranian-made Hadid-110 kamikaze drones from Islamic Resistance",
+      "description": "Iraq seizes 6 Iranian kamikaze drones from Islamic Resistance cells",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2222,9 +2261,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a1b9e4d3",
-        "text": "Iraq seizes 6 Iranian-made Hadid-110 kamikaze drones from Islamic Resistance",
-        "textHe": "עיראק תופס 6 כלים ללא טייס קמיקזה חדית איראנית מהתנגדות אסלאמית",
+        "id": "d5c1e8b2",
+        "text": "Iraq seizes 6 Iranian kamikaze drones from Islamic Resistance cells",
+        "textHe": "עיראק תפסה 6 מזלטים עוין איראנים מתאים ההתנגדות",
         "severity": "medium",
         "timestamp": "2026-12-16T16:13:48+00:00",
         "entityIds": [
@@ -2236,26 +2275,73 @@
         ],
         "sourceCount": 1
       }
+    }
+  ],
+  "events": [
+    {
+      "id": "iranstrike-qmu9c8nuyb40",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88518",
+      "date": "2026-12-17T15:23:48Z",
+      "title": "IranStrike event",
+      "description": "Iran attacked tankers at Basra (Iraq) in the past 24 hours, part of at least 8 confirmed hits across the region",
+      "category": "strike",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "irq iran attacked tankers at basra (iraq) in the past 24 hours, par",
+      "location": "Basra",
+      "country": "Iraq",
+      "latitude": 30.5085,
+      "longitude": 47.7804,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "basra",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "qmu9c8nuyb40",
+        "timestamp": "2026-12-17T15:23:48+00:00",
+        "location": "IRQ",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "high",
+        "description": "Iran attacked tankers at Basra (Iraq) in the past 24 hours, part of at least 8 confirmed hits across the region",
+        "descriptionHe": "איראן תקפה מכליות בבצרה (עיראק) במהלך 24 השעות האחרונות, חלק מלפחות 8 פגיעות מאושרות באזור",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88518"
+      }
     },
     {
-      "id": "iranstrike-c5f2b8e9",
+      "id": "iranstrike-1uyb5m7cyz1c0",
       "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-17T09:30:17Z",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88518",
+      "date": "2026-12-17T15:23:48Z",
       "title": "IranStrike event",
-      "description": "Ashdod police uncover 2 IDF-type sabotage devices in cemetery gravestone",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "",
-      "country": "",
+      "description": "Iran attacked several tankers at Fujairah (UAE) and in the Strait of Hormuz over 24 hours, part of at least 8 confirmed hits across the region",
+      "category": "strike",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "are iran attacked several tankers at fujairah (uae) and in the stra",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2266,22 +2352,67 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "c5f2b8e9",
-        "text": "Ashdod police uncover 2 IDF-type sabotage devices in cemetery gravestone",
-        "textHe": "משטרת אשדוד חשפה 2 התקנות חבלה מסוג צה\"ל בציבת קברים",
-        "severity": "medium",
-        "timestamp": "2026-12-17T09:30:17+00:00",
-        "entityIds": [
-          "ISR"
+        "id": "1uyb5m7cyz1c0",
+        "timestamp": "2026-12-17T15:23:48+00:00",
+        "location": "ARE",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
         ],
-        "eventIds": [
-          "woq0b6hexmo0"
-        ],
-        "sourceCount": 1
+        "type": "strike",
+        "severity": "high",
+        "description": "Iran attacked several tankers at Fujairah (UAE) and in the Strait of Hormuz over 24 hours, part of at least 8 confirmed hits across the region",
+        "descriptionHe": "איראן תקפה מספר מכליות בפוג'יירה (איחוד האמירויות) ובמצר הורמוז במהלך 24 השעות האחרונות, חלק מלפחות 8 פגיעות מאושרות באזור",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88518"
       }
-    }
-  ],
-  "events": [
+    },
+    {
+      "id": "iranstrike-10cip8bbhc8w0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66766",
+      "date": "2026-12-17T12:17:54Z",
+      "title": "IranStrike event",
+      "description": "IDF Chief of Staff orders investigation committee into accidental friendly-fire incident in southern Syria the previous day",
+      "category": "infrastructure",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Syria",
+      "country": "Syria",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "10cip8bbhc8w0",
+        "timestamp": "2026-12-17T12:17:54+00:00",
+        "location": "SYR",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "IDF Chief of Staff orders investigation committee into accidental friendly-fire incident in southern Syria the previous day",
+        "descriptionHe": "הרמטכ\"ל הנחה על הקמת ועדת חקירה לאירוע הירי בשוגג במרחב דרום סוריה אתמול",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66766"
+      }
+    },
     {
       "id": "iranstrike-woq0b6hexmo0",
       "source": "IranStrike",
@@ -106079,6 +106210,51 @@
     }
   ],
   "map_events": [
+    {
+      "id": "iranstrike-qmu9c8nuyb40",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88518",
+      "date": "2026-12-17T15:23:48Z",
+      "title": "IranStrike event",
+      "description": "Iran attacked tankers at Basra (Iraq) in the past 24 hours, part of at least 8 confirmed hits across the region",
+      "category": "strike",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "irq iran attacked tankers at basra (iraq) in the past 24 hours, par",
+      "location": "Basra",
+      "country": "Iraq",
+      "latitude": 30.5085,
+      "longitude": 47.7804,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "basra",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "qmu9c8nuyb40",
+        "timestamp": "2026-12-17T15:23:48+00:00",
+        "location": "IRQ",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "high",
+        "description": "Iran attacked tankers at Basra (Iraq) in the past 24 hours, part of at least 8 confirmed hits across the region",
+        "descriptionHe": "איראן תקפה מכליות בבצרה (עיראק) במהלך 24 השעות האחרונות, חלק מלפחות 8 פגיעות מאושרות באזור",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88518"
+      }
+    },
     {
       "id": "iranstrike-37t4qz8x5ug00",
       "source": "IranStrike",
