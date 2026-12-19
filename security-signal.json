@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-19 12:12 UTC",
+    "updated": "2026-12-19 17:09 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,54 @@
   "summary": {
     "period_start": "2026-12-13",
     "period_end": "2026-12-19",
-    "total_events": 89,
-    "total_risk": 97.65,
-    "normalized_risk_score": 39.1,
+    "total_events": 87,
+    "total_risk": 99.3,
+    "normalized_risk_score": 39.7,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 26,
+    "military": 27,
     "security": 7,
-    "political": 13,
-    "other": 43
+    "political": 11,
+    "other": 42
   },
   "source_counts": {
-    "news": 89,
+    "news": 87,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 28.5
+      "risk": 30.8
     },
     {
       "name": "Iran",
-      "risk": 16.8
+      "risk": 17.0
     },
     {
       "name": "Gaza Strip",
-      "risk": 9.6
+      "risk": 8.9
+    },
+    {
+      "name": "Yemen",
+      "risk": 8.45
     },
     {
       "name": "Middle East",
       "risk": 8.05
-    },
-    {
-      "name": "Yemen",
-      "risk": 7.95
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-19",
+      "category": "military",
+      "source_type": "news",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh"
+    },
     {
       "score": 3.0,
       "date": "2026-12-19",
@@ -127,15 +136,6 @@
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "location": "Israel",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-17",
-      "category": "military",
-      "source_type": "news",
-      "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
-      "location": "Saudi Arabia",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
