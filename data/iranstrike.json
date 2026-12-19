@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:15:14Z",
+  "generated_at": "2026-12-19T17:40:49Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,19 +52,19 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 46,
-    "feed_event_records": 46,
-    "normalized_events": 2298,
+    "events_endpoint_records": 51,
+    "feed_event_records": 51,
+    "normalized_events": 2303,
     "map_visualizable_events": 313,
-    "non_mappable_events": 1985,
-    "developments": 4
+    "non_mappable_events": 1990,
+    "developments": 3
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2298,
+      "total_events": 2303,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-19T12:51:08Z",
+      "latest_event_date": "2026-12-19T15:46:36Z",
       "geocoded_events": 313,
       "geocoded_share": 13.6,
       "top_category": "infrastructure",
@@ -73,17 +73,17 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 45,
+        "current": 50,
         "previous": 30,
-        "delta": 15,
-        "percent_change": 50.0,
+        "delta": 20,
+        "percent_change": 66.7,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 238,
-        "previous": 281,
-        "delta": -43,
-        "percent_change": -15.3,
+        "current": 237,
+        "previous": 283,
+        "delta": -46,
+        "percent_change": -16.3,
         "direction": "decrease"
       }
     },
@@ -806,16 +806,16 @@
       },
       {
         "date": "2026-12-19",
-        "count": 1
+        "count": 6
       }
     ],
     "category_counts": {
-      "infrastructure": 708,
-      "missile": 483,
-      "strike": 312,
+      "infrastructure": 709,
+      "missile": 485,
+      "strike": 313,
       "drone": 275,
       "airstrike": 157,
-      "movement": 147,
+      "movement": 148,
       "ground": 90,
       "explosion": 81,
       "alert": 26,
@@ -824,29 +824,29 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1208,
+      "medium": 1211,
       "high": 678,
-      "low": 399,
-      "critical": 13
+      "low": 400,
+      "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1554,
-      "iran": 461,
+      "unknown": 1557,
+      "iran": 463,
       "israel": 240,
       "usa": 43
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 864
+        "count": 865
       },
       {
         "name": "Iran",
-        "count": 501
+        "count": 502
       },
       {
         "name": "Lebanon",
-        "count": 143
+        "count": 145
       },
       {
         "name": "Jordan",
@@ -854,7 +854,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 115
+        "count": 116
       },
       {
         "name": "Syria",
@@ -900,15 +900,15 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 864
+        "count": 865
       },
       {
         "name": "Iran",
-        "count": 644
+        "count": 645
       },
       {
         "name": "Lebanon",
-        "count": 187
+        "count": 189
       },
       {
         "name": "Jordan",
@@ -916,7 +916,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 115
+        "count": 116
       },
       {
         "name": "Iraq",
@@ -945,32 +945,38 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11616,
+    "totalCount": 11621,
     "spotlight": {
       "event": {
-        "id": "31c5lkqjqls00",
-        "timestamp": "2026-12-19T12:51:08+00:00",
-        "location": "LBN",
-        "origin": "ISR",
+        "id": "3axa53ycnwy00",
+        "timestamp": "2026-12-19T14:09:02+00:00",
+        "location": "IRN",
+        "origin": "IRN",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "medium",
-        "description": "Lebanese channels report two killed by an Israeli drone strike near Kafr Tebnit in southern Lebanon, bodies recovered the next morning",
-        "descriptionHe": "ערוצים לבנוניים מדווחים על שני הרוגים מתקיפת כטב\"מ ישראלי באזור כפר תבנית שבדרום לבנון, גופותיהם חולצו הבוקר",
-        "source": "abualiexpress",
-        "sourceUrl": "https://t.me/abualiexpress/135517"
+        "type": "strike",
+        "severity": "critical",
+        "description": "IRGC launches at least 97 anti-ship cruise missiles over 14 hours toward the Strait of Hormuz and Persian Gulf, with numerous oil tankers struck (130 launches over 21 hours including prior 7 hours)",
+        "descriptionHe": "משמרות המהפכה שיגרו לפחות 97 טילי שיוט נגד ספינות לעבר מיצר הורמוז והמפרץ הפרסי במשך 14 שעות, ונסיוני נפט רבים נפגעו (130 שיגורים במשך 21 שעות כולל 7 השעות שקדמו)",
+        "source": "CIG_telegram",
+        "weapons": [
+          {
+            "type": "cruise_missile",
+            "count": 97
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/88621"
       },
-      "headline": "Israeli drone strike kills two in southern Lebanon",
-      "headlineHe": "תקיפת רחפן ישראלית הרגה שניים בדרום לבנון",
-      "summary": "The incident marks continued cross-border strikes amid regional tensions between Israel and Lebanese militant groups.",
-      "summaryHe": "התקרית מסמנת המשך תקיפות חוצות גבול בעת מתיחות אזורית בין ישראל לקבוצות לוחמות לבנוניות.",
-      "pickedAt": "2026-12-19T13:00:25.315Z",
-      "state": "SPOTLIGHT"
+      "headline": "Iran launches 97 cruise missiles at Persian Gulf shipping",
+      "headlineHe": "איראן שוגרת 97 טילי שיוט לעבר הפרסי",
+      "summary": "The barrage, part of a broader 130-missile campaign over 21 hours, reportedly struck multiple oil tankers in a major escalation of regional maritime tensions.",
+      "summaryHe": "ההמצע, שהיה חלק מקמפיין רחב יותר של 130 טילים על פני 21 שעות, דווח כי פגע בטנקרי נפט מרובים בהסלמה משמעותית של המתיחויות הימיות באזור.",
+      "pickedAt": "2026-12-19T16:15:25.776Z",
+      "state": "TODAY"
     },
-    "lastUpdated": "2026-12-19T13:12:19.014Z",
+    "lastUpdated": "2026-12-19T17:39:20.078Z",
     "stale": false,
     "viewerCount": 1,
     "ceasefire": false
@@ -1513,118 +1519,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 92,
+      "internet": 97,
       "cellular": null,
-      "lastUpdate": "2026-12-19T13:00:14.863Z",
+      "lastUpdate": "2026-12-19T17:30:13.644Z",
       "internetHistory": [
-        {
-          "t": "2026-12-18T13:00:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-18T13:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-18T13:20:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-18T13:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-18T13:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-18T13:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T14:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T14:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T14:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T14:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T14:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T14:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T15:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T15:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T15:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-18T15:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-18T15:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T15:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T16:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-18T17:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T17:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-18T17:20:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-18T17:30:00.000Z",
           "v": 95
@@ -2088,69 +1986,357 @@
         {
           "t": "2026-12-19T12:40:00.000Z",
           "v": 92
+        },
+        {
+          "t": "2026-12-19T12:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-19T13:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-19T13:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-19T13:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-19T13:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T13:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T13:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T14:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T14:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T14:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-19T14:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-19T14:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T14:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T15:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:10:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:20:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:30:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:40:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T16:50:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T17:00:00.000Z",
+          "v": 97
+        },
+        {
+          "t": "2026-12-19T17:10:00.000Z",
+          "v": 97
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-19T13:00:14.863Z"
+    "lastUpdated": "2026-12-19T17:30:13.644Z"
   },
   "developments": [
     {
-      "id": "iranstrike-7f2a9c1e",
+      "id": "iranstrike-c7f2a1e3",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-17T15:23:48Z",
+      "date": "2026-12-19T14:09:02Z",
       "title": "IranStrike event",
-      "description": "Iran strikes 8+ tankers across Hormuz Strait, Fujairah, Basra region",
+      "description": "Iran launches 97+ anti-ship cruise missiles toward Strait of Hormuz; oil tankers struck",
       "category": "other",
-      "severity": "high",
+      "severity": "critical",
       "attacker": "iran",
       "attacker_label": "Iran",
       "attacker_color": "#16a34a",
       "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "iran strikes 8+ tankers across hormuz strait, fujairah, basra",
-      "location": "Basra",
-      "country": "Iraq",
-      "latitude": 30.5085,
-      "longitude": 47.7804,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "basra",
-      "geocode_confidence": "high",
+      "attacker_evidence": "iran launches 97+ anti-ship cruise missiles toward strait of ho",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
       "verified": "",
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "7f2a9c1e",
-        "text": "Iran strikes 8+ tankers across Hormuz Strait, Fujairah, Basra region",
-        "textHe": "איראן תקפה 8+ טנקרים בעמק הורמוז, פוג'ירה, אזור בסרה",
-        "severity": "high",
-        "timestamp": "2026-12-17T15:23:48+00:00",
+        "id": "c7f2a1e3",
+        "text": "Iran launches 97+ anti-ship cruise missiles toward Strait of Hormuz; oil tankers struck",
+        "textHe": "איראן שיגרה 97+ טילי שיוט נגד ספינות לכיוון מצר הורמוז; ספינות נפט נפגעו",
+        "severity": "critical",
+        "timestamp": "2026-12-19T14:09:02+00:00",
         "entityIds": [
           "IRN",
-          "ARE",
-          "IRQ"
+          "USA"
         ],
         "eventIds": [
-          "1uyb5m7cyz1c0",
-          "qmu9c8nuyb40"
+          "3axa53ycnwy00",
+          "17wgm5etct340"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-3d4b8e6f",
+      "id": "iranstrike-b4d8e9f1",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-18T14:57:35Z",
+      "date": "2026-12-19T15:46:36Z",
       "title": "IranStrike event",
-      "description": "Houthis capture Dabba pocket, Jabal al-Arus, Taizz area settlements",
+      "description": "IDF strikes eliminate 2 Hezbollah operatives in southern Lebanon; civilians killed in separate drone strike",
       "category": "other",
+      "severity": "high",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "idf strikes eliminate 2 hezbollah operatives in southern leba",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "b4d8e9f1",
+        "text": "IDF strikes eliminate 2 Hezbollah operatives in southern Lebanon; civilians killed in separate drone strike",
+        "textHe": "צה\"ל חיסל 2 כוחות חזבאללה בדרום לבנון; אזרחים נהרגו בתקיפת רחפן נפרדת",
+        "severity": "high",
+        "timestamp": "2026-12-19T15:46:36+00:00",
+        "entityIds": [
+          "ISR",
+          "LBN"
+        ],
+        "eventIds": [
+          "lxer0mn40b40",
+          "31c5lkqjqls00"
+        ],
+        "sourceCount": 2
+      }
+    },
+    {
+      "id": "iranstrike-a2f6b5d9",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-19T15:46:36Z",
+      "title": "IranStrike event",
+      "description": "Houthis control ~98% of Taiz governorate after advances; UNIFIL to withdraw southern Lebanon in 2 weeks",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "a2f6b5d9",
+        "text": "Houthis control ~98% of Taiz governorate after advances; UNIFIL to withdraw southern Lebanon in 2 weeks",
+        "textHe": "חות'ים שולטים ב-~98% של מחוז תעיז לאחר התקדמות; יוניפיל תעזוב דרום לבנון בעוד שבועיים",
+        "severity": "medium",
+        "timestamp": "2026-12-19T15:46:36+00:00",
+        "entityIds": [
+          "YEM",
+          "LBN"
+        ],
+        "eventIds": [
+          "3dq90htfwhs00",
+          "898qjs0osxc0"
+        ],
+        "sourceCount": 2
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "iranstrike-lxer0mn40b40",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66814",
+      "date": "2026-12-19T15:46:36Z",
+      "title": "IranStrike event",
+      "description": "IDF kills two Hezbollah operatives on a motorcycle approaching IDF forces in southern Lebanon",
+      "category": "strike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "lxer0mn40b40",
+        "timestamp": "2026-12-19T15:46:36+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF kills two Hezbollah operatives on a motorcycle approaching IDF forces in southern Lebanon",
+        "descriptionHe": "צה״ל חיסל שני מחבלי חיזבאללה שרכבו על אופנוע והתקרבו לכוחות צה״ל בדרום לבנון",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66814"
+      }
+    },
+    {
+      "id": "iranstrike-898qjs0osxc0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66814",
+      "date": "2026-12-19T15:46:36Z",
+      "title": "IranStrike event",
+      "description": "UN Security Council decides UNIFIL peacekeeping forces will end operations in southern Lebanon in about two weeks",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "898qjs0osxc0",
+        "timestamp": "2026-12-19T15:46:36+00:00",
+        "location": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "UN Security Council decides UNIFIL peacekeeping forces will end operations in southern Lebanon in about two weeks",
+        "descriptionHe": "מועצת הביטחון של האו״ם החליטה שחיילי כוח יוניפי״ל יסיימו את פעילותם בדרום לבנון בעוד כשבועיים",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66814"
+      }
+    },
+    {
+      "id": "iranstrike-3dq90htfwhs00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135520",
+      "date": "2026-12-19T15:21:00Z",
+      "title": "IranStrike event",
+      "description": "Houthis reportedly control about 9,800 km² (~97.9%) of Taiz governorate after recent advances; Saudi-backed government holds only 159 km² (~1.5%)",
+      "category": "infrastructure",
       "severity": "medium",
       "attacker": "unknown",
       "attacker_label": "Unknown actor",
@@ -2170,84 +2356,41 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "3d4b8e6f",
-        "text": "Houthis capture Dabba pocket, Jabal al-Arus, Taizz area settlements",
-        "textHe": "חות'ים כיכבו את כיס דבה, ג'בל אל-ארוס ויישובים בטעיז",
+        "id": "3dq90htfwhs00",
+        "timestamp": "2026-12-19T15:21:00+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
         "severity": "medium",
-        "timestamp": "2026-12-18T14:57:35+00:00",
-        "entityIds": [
-          "YEM"
-        ],
-        "eventIds": [
-          "16aloomcsi800",
-          "1k29okimrfj40"
-        ],
-        "sourceCount": 1
+        "description": "Houthis reportedly control about 9,800 km² (~97.9%) of Taiz governorate after recent advances; Saudi-backed government holds only 159 km² (~1.5%)",
+        "descriptionHe": "החות'ים שולטים לפי הדיווחים בכ-9,800 קמ\"ר ממחוז תעז (כ-97.9%), ואילו ממשלת תימן הנתמכת בסעודיה שולטת ב-159 קמ\"ר בלבד",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135520"
       }
     },
     {
-      "id": "iranstrike-2c5a9d4b",
+      "id": "iranstrike-3axa53ycnwy00",
       "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-18T07:30:01Z",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88621",
+      "date": "2026-12-19T14:09:02Z",
       "title": "IranStrike event",
-      "description": "IDF strikes southern Lebanon: Ayta al-Jabal, Beaufort, Balkhiyam, Nabatieh",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
+      "description": "IRGC launches at least 97 anti-ship cruise missiles over 14 hours toward the Strait of Hormuz and Persian Gulf, with numerous oil tankers struck (130 launches over 21 hours including prior 7 hours)",
+      "category": "missile",
+      "severity": "critical",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
       "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf strikes southern lebanon: ayta al-jabal, beaufort, balkhi",
-      "location": "Nabatieh",
-      "country": "Lebanon",
-      "latitude": 33.3772,
-      "longitude": 35.4838,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "nabatieh",
-      "geocode_confidence": "high",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "2c5a9d4b",
-        "text": "IDF strikes southern Lebanon: Ayta al-Jabal, Beaufort, Balkhiyam, Nabatieh",
-        "textHe": "צה\"ל תקף בדרום לבנון: עיתא אל-ג'בל, בופור, בלכיה, נבטיה",
-        "severity": "medium",
-        "timestamp": "2026-12-18T07:30:01+00:00",
-        "entityIds": [
-          "ISR",
-          "LBN"
-        ],
-        "eventIds": [
-          "eerola7wy600"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-6e1f3a9c",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-17T19:15:51Z",
-      "title": "IranStrike event",
-      "description": "Iraq seizes 181 UAVs, missiles, warheads in counter-terrorism operation",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Iraq",
-      "country": "Iraq",
+      "attacker_evidence": "irn irgc launches at least 97 anti-ship cruise missiles over 14 hou",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2258,22 +2401,73 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "6e1f3a9c",
-        "text": "Iraq seizes 181 UAVs, missiles, warheads in counter-terrorism operation",
-        "textHe": "עיראק תפס 181 מל\"טים, טילים וראשים בתיקיה נגד טרור",
-        "severity": "medium",
-        "timestamp": "2026-12-17T19:15:51+00:00",
-        "entityIds": [
-          "IRQ"
+        "id": "3axa53ycnwy00",
+        "timestamp": "2026-12-19T14:09:02+00:00",
+        "location": "IRN",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
         ],
-        "eventIds": [
-          "8fjdnvf6rf00"
+        "type": "strike",
+        "severity": "critical",
+        "description": "IRGC launches at least 97 anti-ship cruise missiles over 14 hours toward the Strait of Hormuz and Persian Gulf, with numerous oil tankers struck (130 launches over 21 hours including prior 7 hours)",
+        "descriptionHe": "משמרות המהפכה שיגרו לפחות 97 טילי שיוט נגד ספינות לעבר מיצר הורמוז והמפרץ הפרסי במשך 14 שעות, ונסיוני נפט רבים נפגעו (130 שיגורים במשך 21 שעות כולל 7 השעות שקדמו)",
+        "source": "CIG_telegram",
+        "weapons": [
+          {
+            "type": "cruise_missile",
+            "count": 97
+          }
         ],
-        "sourceCount": 1
+        "sourceUrl": "https://t.me/CIG_telegram/88621"
       }
-    }
-  ],
-  "events": [
+    },
+    {
+      "id": "iranstrike-17wgm5etct340",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88621",
+      "date": "2026-12-19T14:09:02Z",
+      "title": "IranStrike event",
+      "description": "U.S. targets at least one IRGC anti-ship cruise missile launcher in Jask, southern Iran",
+      "category": "missile",
+      "severity": "medium",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "medium",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "targets at least one irgc anti-ship cruise missile launcher in jask, southe",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "17wgm5etct340",
+        "timestamp": "2026-12-19T14:09:02+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "U.S. targets at least one IRGC anti-ship cruise missile launcher in Jask, southern Iran",
+        "descriptionHe": "ארה\"ב תקפה לפחות משגר טילי שיוט נגד ספינות אחד של משמרות המהפכה בעיר ג'אסק שבדרום איראן",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88621"
+      }
+    },
     {
       "id": "iranstrike-31c5lkqjqls00",
       "source": "IranStrike",
