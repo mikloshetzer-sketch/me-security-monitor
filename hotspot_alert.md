@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-12-18T23:44:02.681612+00:00
+**Generated:** 2026-12-19T05:16:38.964332+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Iran (2.7), prev 24h: 4.2, share: 16%.
+Top current hotspot (by risk): Israel (0.5), prev 24h: 3.6, share: 100%.
 
 ## X POST VERSION
 
