@@ -1,6 +1,6 @@
 # Daily OSINT Signal
 
-**Generated:** 2026-12-19T17:09:31.858599+00:00
+**Generated:** 2026-12-19T21:21:19.180914+00:00
 
 ## Summary (last 24h)
 - Events recorded: **7**
