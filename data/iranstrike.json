@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:45:39Z",
+  "generated_at": "2026-12-20T14:53:52Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,21 +52,21 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 51,
-    "feed_event_records": 51,
-    "normalized_events": 2303,
-    "map_visualizable_events": 313,
-    "non_mappable_events": 1990,
-    "developments": 3
+    "events_endpoint_records": 57,
+    "feed_event_records": 57,
+    "normalized_events": 2309,
+    "map_visualizable_events": 317,
+    "non_mappable_events": 1992,
+    "developments": 4
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2303,
+      "total_events": 2309,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-19T15:46:36Z",
-      "geocoded_events": 313,
-      "geocoded_share": 13.6,
+      "latest_event_date": "2026-12-20T14:28:45Z",
+      "geocoded_events": 317,
+      "geocoded_share": 13.7,
       "top_category": "infrastructure",
       "top_location": "Unknown",
       "top_country": "Unknown"
@@ -74,24 +74,20 @@
     "comparisons": {
       "latest_7_days": {
         "current": 50,
-        "previous": 30,
-        "delta": 20,
-        "percent_change": 66.7,
+        "previous": 25,
+        "delta": 25,
+        "percent_change": 100.0,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 237,
-        "previous": 283,
-        "delta": -46,
-        "percent_change": -16.3,
-        "direction": "decrease"
+        "current": 235,
+        "previous": 274,
+        "delta": -39,
+        "percent_change": -14.2,
+        "direction": "stable"
       }
     },
     "daily_trend": [
-      {
-        "date": "2026-06-23",
-        "count": 0
-      },
       {
         "date": "2026-06-24",
         "count": 0
@@ -807,38 +803,42 @@
       {
         "date": "2026-12-19",
         "count": 6
+      },
+      {
+        "date": "2026-12-20",
+        "count": 6
       }
     ],
     "category_counts": {
-      "infrastructure": 709,
+      "infrastructure": 712,
       "missile": 485,
       "strike": 313,
       "drone": 275,
-      "airstrike": 157,
+      "airstrike": 158,
       "movement": 148,
       "ground": 90,
-      "explosion": 81,
+      "explosion": 83,
       "alert": 26,
       "defense": 13,
       "political": 5,
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1211,
-      "high": 678,
+      "medium": 1215,
+      "high": 680,
       "low": 400,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1557,
-      "iran": 463,
+      "unknown": 1562,
+      "iran": 464,
       "israel": 240,
       "usa": 43
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 865
+        "count": 866
       },
       {
         "name": "Iran",
@@ -854,7 +854,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 116
+        "count": 117
       },
       {
         "name": "Syria",
@@ -886,7 +886,7 @@
       },
       {
         "name": "Tehran",
-        "count": 23
+        "count": 27
       },
       {
         "name": "Aqaba",
@@ -900,11 +900,11 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 865
+        "count": 866
       },
       {
         "name": "Iran",
-        "count": 645
+        "count": 649
       },
       {
         "name": "Lebanon",
@@ -916,7 +916,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 116
+        "count": 117
       },
       {
         "name": "Iraq",
@@ -945,38 +945,32 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11621,
+    "totalCount": 11627,
     "spotlight": {
       "event": {
-        "id": "3axa53ycnwy00",
-        "timestamp": "2026-12-19T14:09:02+00:00",
+        "id": "sp1rs2ujy5s0",
+        "timestamp": "2026-12-20T10:21:22+00:00",
         "location": "IRN",
         "origin": "IRN",
         "coordinates": [
           0,
           0
         ],
-        "type": "strike",
-        "severity": "critical",
-        "description": "IRGC launches at least 97 anti-ship cruise missiles over 14 hours toward the Strait of Hormuz and Persian Gulf, with numerous oil tankers struck (130 launches over 21 hours including prior 7 hours)",
-        "descriptionHe": "משמרות המהפכה שיגרו לפחות 97 טילי שיוט נגד ספינות לעבר מיצר הורמוז והמפרץ הפרסי במשך 14 שעות, ונסיוני נפט רבים נפגעו (130 שיגורים במשך 21 שעות כולל 7 השעות שקדמו)",
+        "type": "report",
+        "severity": "high",
+        "description": "Reports Iran escalating strikes on the Strait of Hormuz and openly defying the U.S. blockade; oil back above $90 per barrel",
+        "descriptionHe": "דיווחים על הסלמה בתקיפות איראניות במיצר הורמוז והתרסה גלויה נגד המצור האמריקאי; מחיר הנפט חזר מעל 90 דולר לחבית",
         "source": "CIG_telegram",
-        "weapons": [
-          {
-            "type": "cruise_missile",
-            "count": 97
-          }
-        ],
-        "sourceUrl": "https://t.me/CIG_telegram/88621"
+        "sourceUrl": "https://t.me/CIG_telegram/88669"
       },
-      "headline": "Iran launches 97 missiles toward Persian Gulf oil tankers",
-      "headlineHe": "איראן שיגרה 97 טילים לעבר דלקי נפט במפרץ הפרסי",
-      "summary": "The IRGC barrage represents a significant escalation in maritime strikes, with over 130 total launches documented across a 21-hour period targeting commercial shipping in one of the world's most critical energy corridors.",
-      "summaryHe": "הגבה של כוחות הקודס מייצגת הסלמה משמעותית בתקיפות ימיות, כשיותר מ-130 שיגורים תועדו על פני תקופה של 21 שעות כלפי הספנות המסחרית בנמל קריטי של אנרגיה עולמית.",
-      "pickedAt": "2026-12-20T00:00:26.241Z",
+      "headline": "Iran Escalates Strikes on Strait of Hormuz, Defies U.S. Blockade",
+      "headlineHe": "איראן מגבירה התקפות על מצר הורמוז, מתנגדת לחסימה האמריקנית",
+      "summary": "The escalation marks a significant shift in Iranian assertiveness in a critical global shipping chokepoint, pushing oil prices above $90 per barrel amid heightened regional tensions.",
+      "summaryHe": "ההסלמה מסמנת שינוי משמעותי בעזרות איראן בנקודת צוואר בקבוק ביטחונית עולמית קריטית, דוחפת את מחירי הנפט מעל 90 דולר לחבית בעת הסלמה אזורית.",
+      "pickedAt": "2026-12-20T14:45:25.590Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-20T08:45:17.626Z",
+    "lastUpdated": "2026-12-20T14:51:18.638Z",
     "stale": false,
     "viewerCount": 0,
     "ceasefire": false
@@ -1521,152 +1515,8 @@
     "vitals": {
       "internet": 95,
       "cellular": null,
-      "lastUpdate": "2026-12-20T08:30:14.039Z",
+      "lastUpdate": "2026-12-20T14:30:14.086Z",
       "internetHistory": [
-        {
-          "t": "2026-12-19T08:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T08:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T08:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T09:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T09:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T09:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T09:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T09:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T09:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T10:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T10:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T10:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T10:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T10:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-19T10:50:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-19T11:00:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-19T11:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-19T11:20:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-19T11:30:00.000Z",
-          "v": 90
-        },
-        {
-          "t": "2026-12-19T11:40:00.000Z",
-          "v": 90
-        },
-        {
-          "t": "2026-12-19T11:50:00.000Z",
-          "v": 90
-        },
-        {
-          "t": "2026-12-19T12:00:00.000Z",
-          "v": 90
-        },
-        {
-          "t": "2026-12-19T12:10:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-19T12:20:00.000Z",
-          "v": 90
-        },
-        {
-          "t": "2026-12-19T12:30:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-19T12:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-19T12:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T13:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-19T13:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T13:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-19T13:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-19T13:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-19T13:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-19T14:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-19T14:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-19T14:20:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-19T14:30:00.000Z",
           "v": 96
@@ -2094,30 +1944,220 @@
         {
           "t": "2026-12-20T08:10:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-20T08:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-20T08:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T08:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T08:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T09:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T10:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T11:00:00.000Z",
+          "v": 92
+        },
+        {
+          "t": "2026-12-20T11:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T11:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T11:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T11:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T11:50:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:00:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:10:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:20:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:30:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:40:00.000Z",
+          "v": 93
+        },
+        {
+          "t": "2026-12-20T12:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T13:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T13:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T13:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T13:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-20T13:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-20T13:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-20T14:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-20T14:10:00.000Z",
+          "v": 95
         }
       ],
       "cellularHistory": []
     },
-    "lastUpdated": "2026-12-20T08:30:14.039Z"
+    "lastUpdated": "2026-12-20T14:30:14.086Z"
   },
   "developments": [
     {
-      "id": "iranstrike-c7f2a1e3",
+      "id": "iranstrike-a7f2c1e9",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-19T14:09:02Z",
+      "date": "2026-12-20T14:28:45Z",
       "title": "IranStrike event",
-      "description": "Iran launches 97+ anti-ship cruise missiles toward Strait of Hormuz; oil tankers struck",
+      "description": "Car bomb kills two Iranian scientists in Tehran province; attacker unidentified",
       "category": "other",
-      "severity": "critical",
+      "severity": "high",
       "attacker": "iran",
       "attacker_label": "Iran",
       "attacker_color": "#16a34a",
-      "attacker_confidence": "high",
+      "attacker_confidence": "medium",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "iran launches 97+ anti-ship cruise missiles toward strait of ho",
+      "attacker_evidence": "car bomb kills two iranian scientists in tehran province;",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "a7f2c1e9",
+        "text": "Car bomb kills two Iranian scientists in Tehran province; attacker unidentified",
+        "textHe": "פצצת רכב הרגה שני מדענים איראנים בחבל טהרן; המתקיף לא זוהה",
+        "severity": "high",
+        "timestamp": "2026-12-20T14:28:45+00:00",
+        "entityIds": [
+          "IRN"
+        ],
+        "eventIds": [
+          "3snczti792q00",
+          "22m9z09nb94w0",
+          "151ced315f5s0",
+          "bfhgk4ddnso0"
+        ],
+        "sourceCount": 3
+      }
+    },
+    {
+      "id": "iranstrike-b4e3d2f6",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-20T10:21:22Z",
+      "title": "IranStrike event",
+      "description": "Iran escalates Strait of Hormuz pressure amid U.S. blockade; oil hits $90/barrel",
+      "category": "other",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
       "location": "Persian Gulf",
       "country": "Persian Gulf",
       "latitude": null,
@@ -2130,41 +2170,39 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "c7f2a1e3",
-        "text": "Iran launches 97+ anti-ship cruise missiles toward Strait of Hormuz; oil tankers struck",
-        "textHe": "איראן שיגרה 97+ טילי שיוט נגד ספינות לכיוון מצר הורמוז; ספינות נפט נפגעו",
-        "severity": "critical",
-        "timestamp": "2026-12-19T14:09:02+00:00",
+        "id": "b4e3d2f6",
+        "text": "Iran escalates Strait of Hormuz pressure amid U.S. blockade; oil hits $90/barrel",
+        "textHe": "איראן מעלה לחץ בתעלת הורמוז בעקבות חסם אמריקני; נפט עלה ל-90 דולר",
+        "severity": "high",
+        "timestamp": "2026-12-20T10:21:22+00:00",
         "entityIds": [
-          "IRN",
-          "USA"
+          "IRN"
         ],
         "eventIds": [
-          "3axa53ycnwy00",
-          "17wgm5etct340"
+          "sp1rs2ujy5s0"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-b4d8e9f1",
+      "id": "iranstrike-c5a1b8d7",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-19T15:46:36Z",
+      "date": "2026-12-20T10:21:11Z",
       "title": "IranStrike event",
-      "description": "IDF strikes eliminate 2 Hezbollah operatives in southern Lebanon; civilians killed in separate drone strike",
+      "description": "Saudi strikes on Yemen kill 80+ in 72 hours; Houthis control 97.9% of Taiz",
       "category": "other",
       "severity": "high",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf strikes eliminate 2 hezbollah operatives in southern leba",
-      "location": "Lebanon",
-      "country": "Lebanon",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2175,31 +2213,31 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "b4d8e9f1",
-        "text": "IDF strikes eliminate 2 Hezbollah operatives in southern Lebanon; civilians killed in separate drone strike",
-        "textHe": "צה\"ל חיסל 2 כוחות חזבאללה בדרום לבנון; אזרחים נהרגו בתקיפת רחפן נפרדת",
+        "id": "c5a1b8d7",
+        "text": "Saudi strikes on Yemen kill 80+ in 72 hours; Houthis control 97.9% of Taiz",
+        "textHe": "תקיפות סעודיות בתימן הרגו 80+ בעד\"י; חותיים שולטים ב-97.9% של תעיז",
         "severity": "high",
-        "timestamp": "2026-12-19T15:46:36+00:00",
+        "timestamp": "2026-12-20T10:21:11+00:00",
         "entityIds": [
-          "ISR",
-          "LBN"
+          "YEM",
+          "SAU"
         ],
         "eventIds": [
-          "lxer0mn40b40",
-          "31c5lkqjqls00"
+          "2euzq8doqvi80",
+          "3dq90htfwhs00"
         ],
         "sourceCount": 2
       }
     },
     {
-      "id": "iranstrike-a2f6b5d9",
+      "id": "iranstrike-d6c2e9a4",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-19T15:46:36Z",
       "title": "IranStrike event",
-      "description": "Houthis control ~98% of Taiz governorate after advances; UNIFIL to withdraw southern Lebanon in 2 weeks",
+      "description": "IDF kills two Hezbollah operatives in southern Lebanon; UNIFIL to withdraw",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2220,24 +2258,290 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a2f6b5d9",
-        "text": "Houthis control ~98% of Taiz governorate after advances; UNIFIL to withdraw southern Lebanon in 2 weeks",
-        "textHe": "חות'ים שולטים ב-~98% של מחוז תעיז לאחר התקדמות; יוניפיל תעזוב דרום לבנון בעוד שבועיים",
+        "id": "d6c2e9a4",
+        "text": "IDF kills two Hezbollah operatives in southern Lebanon; UNIFIL to withdraw",
+        "textHe": "צה\"ל הרג שני איש חזבאללה בדרום לבנון; יוניפיל עוזב תוך שבועיים",
         "severity": "medium",
         "timestamp": "2026-12-19T15:46:36+00:00",
         "entityIds": [
-          "YEM",
+          "ISR",
           "LBN"
         ],
         "eventIds": [
-          "3dq90htfwhs00",
+          "lxer0mn40b40",
           "898qjs0osxc0"
         ],
-        "sourceCount": 2
+        "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-3snczti792q00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88674",
+      "date": "2026-12-20T14:28:45Z",
+      "title": "IranStrike event",
+      "description": "Fars News reports a VBIED (car bomb) assassination in Safadasht village near Tehran killed two people, reportedly a space-program scientist and his driver; Iranian media accounts conflict on the victims, and attribution is unconfirmed",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3snczti792q00",
+        "timestamp": "2026-12-20T14:28:45+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Fars News reports a VBIED (car bomb) assassination in Safadasht village near Tehran killed two people, reportedly a space-program scientist and his driver; Iranian media accounts conflict on the victims, and attribution is unconfirmed",
+        "descriptionHe": "פארס מדווח על ביצוע רצח ממוקד באמצעות מטען רכב בכפר ספדשט ליד טהראן, שני אנשים נהרגו - לפי הדיווח מדען בתוכנית החלל ונהגו; גרסאות התקשורת האיראנית סותרות לגבי זהות הקורבנות, והמעורבות אינה מאושרת",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88674"
+      }
+    },
+    {
+      "id": "iranstrike-22m9z09nb94w0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66854",
+      "date": "2026-12-20T13:44:53Z",
+      "title": "IranStrike event",
+      "description": "Report: individual killed in Tehran identified as a senior executive at a nuclear technology company",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "22m9z09nb94w0",
+        "timestamp": "2026-12-20T13:44:53+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Report: individual killed in Tehran identified as a senior executive at a nuclear technology company",
+        "descriptionHe": "דיווח: המחוסל בטהרן - בכיר בחברה שעוסקת בטכנולוגיית הגרעין",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66854"
+      }
+    },
+    {
+      "id": "iranstrike-151ced315f5s0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135587",
+      "date": "2026-12-20T12:48:43Z",
+      "title": "IranStrike event",
+      "description": "Iranian media report car explosions in Tehran province (Spadasht area) that reportedly killed two Iranian scientists; attacker not identified",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "151ced315f5s0",
+        "timestamp": "2026-12-20T12:48:43+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Iranian media report car explosions in Tehran province (Spadasht area) that reportedly killed two Iranian scientists; attacker not identified",
+        "descriptionHe": "כלי תקשורת איראניים מדווחים על פיצוץ רכבם של שני מדענים איראנים בכפר באזור ספאדשת שבמחוז טהרן, סוכנות מהר מדווחת על הרוגים",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135587"
+      }
+    },
+    {
+      "id": "iranstrike-bfhgk4ddnso0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135585",
+      "date": "2026-12-20T11:27:40Z",
+      "title": "IranStrike event",
+      "description": "Iranian media report explosion of a car carrying two Iranian scientists in a village in the Spadasht area, Tehran province",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "bfhgk4ddnso0",
+        "timestamp": "2026-12-20T11:27:40+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Iranian media report explosion of a car carrying two Iranian scientists in a village in the Spadasht area, Tehran province",
+        "descriptionHe": "כלי תקשורת איראניים מדווחים על פיצוץ מכוניתם של שני מדענים איראנים בכפר באזור ספאדשת שבמחוז טהרן",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135585"
+      }
+    },
+    {
+      "id": "iranstrike-sp1rs2ujy5s0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88669",
+      "date": "2026-12-20T10:21:22Z",
+      "title": "IranStrike event",
+      "description": "Reports Iran escalating strikes on the Strait of Hormuz and openly defying the U.S. blockade; oil back above $90 per barrel",
+      "category": "infrastructure",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "irn reports iran escalating strikes on the strait of hormuz and openly defying the u.",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "sp1rs2ujy5s0",
+        "timestamp": "2026-12-20T10:21:22+00:00",
+        "location": "IRN",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "high",
+        "description": "Reports Iran escalating strikes on the Strait of Hormuz and openly defying the U.S. blockade; oil back above $90 per barrel",
+        "descriptionHe": "דיווחים על הסלמה בתקיפות איראניות במיצר הורמוז והתרסה גלויה נגד המצור האמריקאי; מחיר הנפט חזר מעל 90 דולר לחבית",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88669"
+      }
+    },
+    {
+      "id": "iranstrike-2euzq8doqvi80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88668",
+      "date": "2026-12-20T10:21:11Z",
+      "title": "IranStrike event",
+      "description": "Houthi-controlled SABA reports 80 killed and injured in Saudi airstrikes and missile strikes over 72 hours, including 2 killed at Mokha port in Taiz province",
+      "category": "airstrike",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2euzq8doqvi80",
+        "timestamp": "2026-12-20T10:21:11+00:00",
+        "location": "YEM",
+        "origin": "SAU",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "high",
+        "description": "Houthi-controlled SABA reports 80 killed and injured in Saudi airstrikes and missile strikes over 72 hours, including 2 killed at Mokha port in Taiz province",
+        "descriptionHe": "סוכנות SABA הנשלטת על ידי החות'ים מדווחת על 80 הרוגים ופצועים בתקיפות אוויר וטילים סעודיות במשך 72 שעות, כולל 2 הרוגים בנמל המוכה במחוז תעז",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88668"
+      }
+    },
     {
       "id": "iranstrike-lxer0mn40b40",
       "source": "IranStrike",
@@ -106724,6 +107028,182 @@
     }
   ],
   "map_events": [
+    {
+      "id": "iranstrike-3snczti792q00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88674",
+      "date": "2026-12-20T14:28:45Z",
+      "title": "IranStrike event",
+      "description": "Fars News reports a VBIED (car bomb) assassination in Safadasht village near Tehran killed two people, reportedly a space-program scientist and his driver; Iranian media accounts conflict on the victims, and attribution is unconfirmed",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3snczti792q00",
+        "timestamp": "2026-12-20T14:28:45+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Fars News reports a VBIED (car bomb) assassination in Safadasht village near Tehran killed two people, reportedly a space-program scientist and his driver; Iranian media accounts conflict on the victims, and attribution is unconfirmed",
+        "descriptionHe": "פארס מדווח על ביצוע רצח ממוקד באמצעות מטען רכב בכפר ספדשט ליד טהראן, שני אנשים נהרגו - לפי הדיווח מדען בתוכנית החלל ונהגו; גרסאות התקשורת האיראנית סותרות לגבי זהות הקורבנות, והמעורבות אינה מאושרת",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88674"
+      }
+    },
+    {
+      "id": "iranstrike-22m9z09nb94w0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66854",
+      "date": "2026-12-20T13:44:53Z",
+      "title": "IranStrike event",
+      "description": "Report: individual killed in Tehran identified as a senior executive at a nuclear technology company",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "22m9z09nb94w0",
+        "timestamp": "2026-12-20T13:44:53+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Report: individual killed in Tehran identified as a senior executive at a nuclear technology company",
+        "descriptionHe": "דיווח: המחוסל בטהרן - בכיר בחברה שעוסקת בטכנולוגיית הגרעין",
+        "source": "idkunim_il",
+        "sourceUrl": "https://t.me/idkunim_il/66854"
+      }
+    },
+    {
+      "id": "iranstrike-151ced315f5s0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135587",
+      "date": "2026-12-20T12:48:43Z",
+      "title": "IranStrike event",
+      "description": "Iranian media report car explosions in Tehran province (Spadasht area) that reportedly killed two Iranian scientists; attacker not identified",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "151ced315f5s0",
+        "timestamp": "2026-12-20T12:48:43+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Iranian media report car explosions in Tehran province (Spadasht area) that reportedly killed two Iranian scientists; attacker not identified",
+        "descriptionHe": "כלי תקשורת איראניים מדווחים על פיצוץ רכבם של שני מדענים איראנים בכפר באזור ספאדשת שבמחוז טהרן, סוכנות מהר מדווחת על הרוגים",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135587"
+      }
+    },
+    {
+      "id": "iranstrike-bfhgk4ddnso0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135585",
+      "date": "2026-12-20T11:27:40Z",
+      "title": "IranStrike event",
+      "description": "Iranian media report explosion of a car carrying two Iranian scientists in a village in the Spadasht area, Tehran province",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Tehran",
+      "country": "Iran",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "tehran",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "bfhgk4ddnso0",
+        "timestamp": "2026-12-20T11:27:40+00:00",
+        "location": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Iranian media report explosion of a car carrying two Iranian scientists in a village in the Spadasht area, Tehran province",
+        "descriptionHe": "כלי תקשורת איראניים מדווחים על פיצוץ מכוניתם של שני מדענים איראנים בכפר באזור ספאדשת שבמחוז טהרן",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135585"
+      }
+    },
     {
       "id": "iranstrike-eerola7wy600",
       "source": "IranStrike",
