@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-20 01:00 UTC",
+    "updated": "2026-12-20 08:13 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,30 +8,34 @@
   "summary": {
     "period_start": "2026-12-14",
     "period_end": "2026-12-20",
-    "total_events": 85,
-    "total_risk": 92.05,
-    "normalized_risk_score": 36.8,
+    "total_events": 90,
+    "total_risk": 100.6,
+    "normalized_risk_score": 40.2,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 29,
+    "military": 30,
     "security": 6,
-    "political": 9,
+    "political": 13,
     "other": 41
   },
   "source_counts": {
-    "news": 85,
+    "news": 90,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 26.75
+      "risk": 28.95
     },
     {
       "name": "Iran",
-      "risk": 14.6
+      "risk": 14.3
+    },
+    {
+      "name": "Jordan",
+      "risk": 9.0
     },
     {
       "name": "Yemen",
@@ -40,30 +44,35 @@
     {
       "name": "Saudi Arabia",
       "risk": 7.2
-    },
-    {
-      "name": "Middle East",
-      "risk": 7.05
     }
   ],
   "top_events": [
     {
-      "score": 2.7,
-      "date": "2026-12-19",
+      "score": 3.0,
+      "date": "2026-12-20",
       "category": "military",
       "source_type": "news",
-      "title": "Jordan to execute three men over deadly church attack, state media says - Reuters",
+      "title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
+      "location": "Jordan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-20",
+      "category": "military",
+      "source_type": "news",
+      "title": "Jordan executes three men over deadly church attack - Reuters",
       "location": "Jordan",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-19",
+      "score": 3.0,
+      "date": "2026-12-20",
       "category": "military",
       "source_type": "news",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh"
+      "title": "Jordan executes three men for deadly church attack - Al Jazeera",
+      "location": "Jordan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ"
     },
     {
       "score": 2.7,
@@ -73,6 +82,15 @@
       "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
       "location": "Oman",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-19",
+      "category": "military",
+      "source_type": "news",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh"
     },
     {
       "score": 2.7,
@@ -118,24 +136,6 @@
       "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
       "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-18",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iran investigates shooting that killed four at Friday prayers - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-18",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far - Al Jazeera",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFhBY2lWTGRzTWdhd1doRWhiTExUTHlCUV9ldEhJajA2a2EwTGtsR3UzdmpYUzFQUmhabVdtaWwtclE5Q21wQmc1Q2J3WTJiSmtPRkV0OFMwbEplaE0waWMwYW1xQ29sV0R5T2pvV1RYUUZLdHNvUng0NXN2UUl1MGlnZEkwUFUzcVFDZ0lEVVQwUmZNTjFDbEhIZjN4dmRYNG9icC1zVEt5bTBPazhNR3F4dnE2X1HSAbwBQVVfeXFMUHBoYVRiN0dRMnh5NkUwMlEtakhIbXUzMlI2blpPYjZwZEF3U1JmNnB1SmVETTk5UjdYdExha0xpZDNRV0xTNDI5ZldQZGpWNU12QXoxeEVMeWZTYnN5aWVKNFFneU5WdmxJWUZCUEg4YU96OXN1dnlYcThzTGI0MUkwall3cjVENG5QVW1UMllGX2I1ekdBMEFkRmw0NWluTVZrZ0FYN0FITVY0TXh0RWpEMDJkNmV1dzdOOWs"
     }
   ]
 }
