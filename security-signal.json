@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-20 08:13 UTC",
+    "updated": "2026-12-20 14:37 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,30 +8,34 @@
   "summary": {
     "period_start": "2026-12-14",
     "period_end": "2026-12-20",
-    "total_events": 90,
-    "total_risk": 100.6,
-    "normalized_risk_score": 40.2,
+    "total_events": 91,
+    "total_risk": 103.55,
+    "normalized_risk_score": 41.4,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 30,
-    "security": 6,
-    "political": 13,
-    "other": 41
+    "military": 31,
+    "security": 4,
+    "political": 12,
+    "other": 44
   },
   "source_counts": {
-    "news": 90,
+    "news": 91,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 28.95
+      "risk": 23.65
     },
     {
       "name": "Iran",
-      "risk": 14.3
+      "risk": 16.8
+    },
+    {
+      "name": "Saudi Arabia",
+      "risk": 12.9
     },
     {
       "name": "Jordan",
@@ -39,14 +43,19 @@
     },
     {
       "name": "Yemen",
-      "risk": 7.8
-    },
-    {
-      "name": "Saudi Arabia",
-      "risk": 7.2
+      "risk": 7.85
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-20",
+      "category": "military",
+      "source_type": "news",
+      "title": "Two killed in vehicle explosion near Iran's capital - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF"
+    },
     {
       "score": 3.0,
       "date": "2026-12-20",
@@ -70,27 +79,27 @@
       "date": "2026-12-20",
       "category": "military",
       "source_type": "news",
+      "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-20",
+      "category": "military",
+      "source_type": "news",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-20",
+      "category": "military",
+      "source_type": "news",
       "title": "Jordan executes three men for deadly church attack - Al Jazeera",
       "location": "Jordan",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-19",
-      "category": "military",
-      "source_type": "news",
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
-      "location": "Oman",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-19",
-      "category": "military",
-      "source_type": "news",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh"
     },
     {
       "score": 2.7,
@@ -127,15 +136,6 @@
       "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
       "location": "Middle East",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-18",
-      "category": "military",
-      "source_type": "news",
-      "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0"
     }
   ]
 }
