@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-12-20T23:36:27.784732+00:00
+**Generated:** 2026-12-21T05:44:40.845009+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Jordan (6.7), prev 24h: 0.0, share: 30%.
+Top current hotspot (by risk): Middle East (2.7), prev 24h: 0.0, share: 86%.
 
 ## X POST VERSION
 
