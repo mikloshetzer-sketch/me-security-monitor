@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21 05:44 UTC",
+    "updated": "2026-12-21 15:28 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-15",
     "period_end": "2026-12-21",
-    "total_events": 86,
-    "total_risk": 96.55,
-    "normalized_risk_score": 38.6,
+    "total_events": 91,
+    "total_risk": 109.1,
+    "normalized_risk_score": 43.6,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
     "military": 30,
-    "security": 6,
-    "political": 10,
-    "other": 40
+    "security": 7,
+    "political": 9,
+    "other": 45
   },
   "source_counts": {
-    "news": 86,
+    "news": 91,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Israel",
-      "risk": 13.65
+      "name": "Saudi Arabia",
+      "risk": 13.55
     },
     {
       "name": "Iran",
-      "risk": 12.55
+      "risk": 12.85
     },
     {
-      "name": "Saudi Arabia",
-      "risk": 11.85
+      "name": "Israel",
+      "risk": 12.25
+    },
+    {
+      "name": "Beirut",
+      "risk": 11.95
     },
     {
       "name": "Jordan",
-      "risk": 9.9
-    },
-    {
-      "name": "Yemen",
-      "risk": 9.4
+      "risk": 10.05
     }
   ],
   "top_events": [
@@ -52,9 +52,54 @@
       "date": "2026-12-21",
       "category": "military",
       "source_type": "news",
-      "title": "Oil prices rise on supply worries stoked by Middle East attacks - Reuters",
-      "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13"
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "location": "Beirut",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-21",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGhqTHZucTU5V2RLX0dxSU1IXzdHZWwtVGJsX1ptbDFKMWVrOG1UZXg2b2ZEdUNjQmE5Vk42LTZ3QllHZmQ1dzg4bkUxU3VwSjJUWUZlM0JkaXQ2VFpWeWdNcGwwbm0tRDNOeWRCREtYai1iMDJzenBZaW1aUG52UlZCSzFMZzBUaWQ1bXFXX0JuMXE1Wl93d0UtUnlrWHBuZTVKOVRRR1RkdTBIa2Uxei1TSGdMVTJwUm9WQjV0NkV4cnBDd0JF"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-21",
+      "category": "military",
+      "source_type": "news",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "location": "United Arab Emirates",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-21",
+      "category": "military",
+      "source_type": "news",
+      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-21",
+      "category": "military",
+      "source_type": "news",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions - Al Jazeera",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-21",
+      "category": "military",
+      "source_type": "news",
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c"
     },
     {
       "score": 2.7,
@@ -70,15 +115,6 @@
       "date": "2026-12-20",
       "category": "military",
       "source_type": "news",
-      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-20",
-      "category": "military",
-      "source_type": "news",
       "title": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
       "location": "Yemen",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz"
@@ -88,9 +124,9 @@
       "date": "2026-12-20",
       "category": "military",
       "source_type": "news",
-      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
-      "location": "Beirut",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ"
+      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw"
     },
     {
       "score": 2.7,
@@ -100,42 +136,6 @@
       "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
       "location": "Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-20",
-      "category": "military",
-      "source_type": "news",
-      "title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
-      "location": "Jordan",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-20",
-      "category": "military",
-      "source_type": "news",
-      "title": "Jordan executes three men over deadly church attack - Reuters",
-      "location": "Jordan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-20",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-20",
-      "category": "military",
-      "source_type": "news",
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R"
     }
   ]
 }

@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-12-21T05:44:40.845009+00:00
+**Generated:** 2026-12-21T15:28:24.641953+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Middle East (2.7), prev 24h: 0.0, share: 86%.
+Top current hotspot (by risk): Beirut (4.1), prev 24h: 4.1, share: 20%.
 
 ## X POST VERSION
 
