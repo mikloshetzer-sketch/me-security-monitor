@@ -1,15 +1,15 @@
 # B’Tselem map source discovery
 
-- Generated: `2026-12-14T22:52:52+00:00`
+- Generated: `2026-12-21T13:09:52+00:00`
 - Page: `https://www.btselem.org/map`
 - Final URL: `https://www.btselem.org/map`
 - HTTP status: `200`
 - Content type: `text/html; charset=utf-8`
-- HTML bytes: `62178`
+- HTML bytes: `62539`
 
 ## Technology signals
 
-- **api**: map HTML, https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0, https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo, https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS
+- **api**: map HTML, https://www.btselem.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0, https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo, https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092, https://www.googletagmanager.com/gtag/js?id=G-Y7ZFSTEQGS
 - **arcgis**: https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo
 - **geojson**: https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo
 - **leaflet**: map HTML, https://www.btselem.org/sites/default/files/js/js_IiXKaTQOxNs9mYA-q4fQsrstnaZXp0gtHiup7-P-c3w.js?scope=footer&delta=1&language=en&theme=betselem8&include=eJxtjkEOwjAMBD-U1ld-EzmpGyySOIrdFng9RUCRELed2T1sIFPKVE6gsXMzdeElfFzUpPCd4G2GlSeSma_HpGDTo33C0ciWfcQuy46ww_ABl3BlVB-yxEtYOE_U4Y8bUXW_Ns5dqlGdXBJJmTxWzDfjqPArXDuLiW7cCL5x5Mr2ANHNWzo
