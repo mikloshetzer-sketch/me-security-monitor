@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2026-12-23T11:31:07.970395+00:00
+**Generated:** 2026-12-23T19:01:52.384825+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Iraq (2.4), prev 24h: 4.4, share: 35%.
+Top current hotspot (by risk): Iraq (4.1), prev 24h: 3.8, share: 24%.
 
 ## X POST VERSION
 

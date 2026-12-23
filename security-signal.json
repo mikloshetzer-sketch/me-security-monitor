@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-23 11:31 UTC",
+    "updated": "2026-12-23 19:01 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-17",
     "period_end": "2026-12-23",
-    "total_events": 102,
-    "total_risk": 114.35,
-    "normalized_risk_score": 45.7,
-    "risk_level": "LOW",
+    "total_events": 110,
+    "total_risk": 124.65,
+    "normalized_risk_score": 49.9,
+    "risk_level": "MEDIUM",
     "confidence": "MEDIUM"
   },
   "category_counts": {
     "military": 31,
-    "security": 6,
-    "political": 11,
-    "other": 54
+    "security": 8,
+    "political": 10,
+    "other": 61
   },
   "source_counts": {
-    "news": 102,
+    "news": 110,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Iraq",
-      "risk": 19.25
+      "risk": 24.35
     },
     {
       "name": "Saudi Arabia",
-      "risk": 15.75
+      "risk": 13.55
     },
     {
       "name": "Iran",
-      "risk": 11.9
+      "risk": 12.85
     },
     {
-      "name": "Israel",
-      "risk": 10.3
+      "name": "Gaza Strip",
+      "risk": 12.3
     },
     {
-      "name": "Beirut",
-      "risk": 9.7
+      "name": "Middle East",
+      "risk": 12.0
     }
   ],
   "top_events": [
@@ -55,6 +55,24 @@
       "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
       "location": "Iraq",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-23",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-23",
+      "category": "military",
+      "source_type": "news",
+      "title": "Three oil tankers attacked off Iraq's Basra port - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ"
     },
     {
       "score": 2.7,
@@ -88,6 +106,15 @@
       "date": "2026-12-22",
       "category": "military",
       "source_type": "news",
+      "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices - Reuters",
+      "location": "Middle East",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-22",
+      "category": "military",
+      "source_type": "news",
       "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - Reuters",
       "location": "Sana'a",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt"
@@ -109,33 +136,6 @@
       "title": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports - Reuters",
       "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "location": "Yemen",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "location": "Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine - Al Jazeera",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw"
     }
   ]
 }
