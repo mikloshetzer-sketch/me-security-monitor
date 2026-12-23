@@ -1,68 +1,68 @@
 # Middle East Security Monitor — Weekly Brief
 
-**Period:** 2026-12-10 → 2026-12-16 (last 7 days)
+**Period:** 2026-12-17 → 2026-12-23 (last 7 days)
 
 ## Executive Summary
-During the reporting period (2026-12-10–2026-12-16), the monitor recorded **85 events** across the region and calculated a cumulative **risk index of 99.2** (LOW volatility). Military incidents remained prominent (**25**), while overall activity was concentrated in the top risk locations led by **Israel** and **Yemen**.
+During the reporting period (2026-12-17–2026-12-23), the monitor recorded **102 events** across the region and calculated a cumulative **risk index of 114.3** (LOW volatility). Military incidents remained prominent (**31**), while overall activity was concentrated in the top risk locations led by **Iraq** and **Saudi Arabia**.
 
 ## Key Developments
-- High-weight reporting referenced developments tied to Middle East.
-- High-weight reporting referenced developments tied to Iraq.
 - International reactions were referenced in reporting.
-- High-weight reporting referenced developments tied to Jerusalem.
-- High-weight reporting referenced developments tied to Beirut.
+- High-weight reporting referenced developments tied to Middle East.
+- High-weight reporting referenced developments tied to Israel.
+- High-weight reporting referenced developments tied to Sana'a.
+- High-weight reporting referenced developments tied to Iran.
 
 ## Strategic Assessment
-Risk distribution was **broadly distributed**, with the top two locations accounting for ~**39%** of the window risk. This pattern suggests the weekly security picture was driven by a small number of core theatres, while secondary locations contributed marginally to overall volatility.
+Risk distribution was **broadly distributed**, with the top two locations accounting for ~**31%** of the window risk. This pattern suggests the weekly security picture was driven by a small number of core theatres, while secondary locations contributed marginally to overall volatility.
 
 **Outlook:** Short-term escalation risk remains **LOW** based on this week’s aggregated risk and incident mix. Priority monitoring should focus on the leading hotspots and any indicators of spillover into adjacent theatres.
 **Confidence:** MEDIUM (based on event volume and source mix within this window).
 
 ## Summary stats
-- **Total events:** 85
-- **By category:** military 25, security 5, political 14, other 41
-- **By source:** news 85, ISW 0
+- **Total events:** 102
+- **By category:** military 31, security 6, political 11, other 54
+- **By source:** news 102, ISW 0
 
 ## Risk Index
-- **Total window risk:** **99.2**
+- **Total window risk:** **114.3**
 - **Top locations (risk):**
-  - Israel — 22.2
-  - Yemen — 16.4
-  - Iran — 15.3
-  - Iraq — 8.1
-  - Saudi Arabia — 6.8
+  - Iraq — 19.2
+  - Saudi Arabia — 15.8
+  - Iran — 11.9
+  - Israel — 10.3
+  - Beirut — 9.7
 
 ## Top events (weighted)
-- **3.0** · 2026-12-16 · military · news · Middle East — [Oil prices rise almost 3% on Middle East tanker attacks - Reuters](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V)
-- **3.0** · 2026-12-16 · military · news · Iraq — [Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ)
-- **3.0** · 2026-12-16 · military · news · Yemen — [Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg)
-- **3.0** · 2026-12-16 · military · news · Israel — [Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw)
-- **3.0** · 2026-12-16 · military · news · Yemen — [Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed - Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnQyaEUzRHNyWkU1UXZ6ZVZqUzVOSHIwUWZtbE5iZGotOGh4Vk1XUjFRRVF1MjlpcTFuei1HOE1ZZGN4UHloRzZ0UjNZUUJHZEdnLTFjWFNuVWNTSTQzdWtrbldBcWNnZ3FHSGNpMDBCNjVmbjY0WFgxZ1FoYmlnWVpvTUVDUm1PN3VSSkVTYVFOT25JSGpGRThlVXh6WU96VUVvbXljN2xndEN0UVZxa3drbklzMmlpbzV1UC1GbjZMTDlPa0toTUpB)
-- **3.0** · 2026-12-16 · military · news · Israel — [Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
-- **3.0** · 2026-12-16 · military · news · Jerusalem — [Israel PM condemns 'racist' attacks on Arabs at anti-government protest](https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss)
-- **3.0** · 2026-12-16 · military · news · Beirut — [Clashes erupt in Beirut amid Hezbollah crackdown threat](https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss)
-- **3.0** · 2026-12-16 · military · news · Israel — [Israeli fire hits UN post in Syria, UN sources say two killed - Al Jazeera](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw)
-- **2.7** · 2026-12-15 · military · news · Iraq — [Drone hits tanker near Iraq's Basra oil port, officials say - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5)
+- **3.0** · 2026-12-23 · military · news · Iraq — [Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE)
+- **2.7** · 2026-12-22 · military · news · Middle East — [Oil prices up more than 3% on escalating Middle East attacks - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM)
+- **2.7** · 2026-12-22 · military · news · Middle East — [Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ)
+- **2.7** · 2026-12-22 · military · news · Israel — [Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWVXdHNybWVNejFTeVgyUFp3YVd4bThMV3JTb3B1WlNoOFRLLTZrSXlGdkV4NndrcFFyQWF4OHdoaWM4SGVxUGUySDFDaGd4Mmc2a2RJZmdJLXQxeXJXTFJtVHE5anFFaUxHZTlIdkhJZ3RRaWVhQlVZTVluWEpQdzF4cmRrbGVJTEJlYl9NSEhIZGw5em02dTYzYXFNNWNCM1FYN0RfUlJ2d1NLUzRiY1ZLZ1VpS2Z3MTJzRjVYNFdpQXZjUnRR)
+- **2.7** · 2026-12-22 · military · news · Sana'a — [Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt)
+- **2.7** · 2026-12-22 · military · news · Saudi Arabia — [US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3)
+- **2.7** · 2026-12-22 · military · news · Iran — [Netanyahu move to strike Iran in last days in office failed, Army Radio reports - Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0)
+- **2.7** · 2026-12-22 · military · news · Yemen — [Houthis and Yemen government trade blame after strike kills 17](https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss)
+- **2.7** · 2026-12-22 · military · news · Iraq — [Iran blames US for deadly drone strike in Iraq](https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss)
+- **2.7** · 2026-12-22 · military · news · Saudi Arabia — [Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine - Al Jazeera](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw)
 
 ## X THREAD VERSION (copy/paste)
 
 **Post 1**
 Middle East Security Monitor — Weekly OSINT Brief
-10 Dec–16 Dec 2026
+17 Dec–23 Dec 2026
 
-The monitor recorded 85 events and a cumulative risk index of 99.2 (LOW). Incident mix was dominated by other activity (25 military events).
+The monitor recorded 102 events and a cumulative risk index of 114.3 (LOW). Incident mix was dominated by other activity (31 military events).
 
 **Post 2**
 Geographic risk remained concentrated in the leading hotspots.
 
-Top risk locations: Israel (22.2) and Yemen (16.4). Secondary locations contributed materially less to overall weekly volatility.
+Top risk locations: Iraq (19.2) and Saudi Arabia (15.8). Secondary locations contributed materially less to overall weekly volatility.
 
 **Post 3**
 Key developments reflected sustained escalation dynamics in top-weighted reporting:
 
-• High-weight reporting referenced developments tied to Middle East.
-• High-weight reporting referenced developments tied to Iraq.
 • International reactions were referenced in reporting.
+• High-weight reporting referenced developments tied to Middle East.
+• High-weight reporting referenced developments tied to Israel.
 
 **Post 4**
 Strategic signal:
