@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-24 00:24 UTC",
+    "updated": "2026-12-24 08:54 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,63 @@
   "summary": {
     "period_start": "2026-12-18",
     "period_end": "2026-12-24",
-    "total_events": 109,
-    "total_risk": 113.0,
-    "normalized_risk_score": 45.2,
+    "total_events": 108,
+    "total_risk": 118.45,
+    "normalized_risk_score": 47.4,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 32,
-    "security": 8,
-    "political": 8,
-    "other": 61
+    "military": 33,
+    "security": 9,
+    "political": 9,
+    "other": 57
   },
   "source_counts": {
-    "news": 109,
+    "news": 108,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Iraq",
-      "risk": 22.05
+      "risk": 26.85
     },
     {
       "name": "Iran",
-      "risk": 15.3
+      "risk": 15.9
     },
     {
       "name": "Saudi Arabia",
-      "risk": 11.85
-    },
-    {
-      "name": "Israel",
-      "risk": 10.35
+      "risk": 12.5
     },
     {
       "name": "Gaza Strip",
-      "risk": 10.3
+      "risk": 11.0
+    },
+    {
+      "name": "Beirut",
+      "risk": 9.5
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-24",
+      "category": "military",
+      "source_type": "news",
+      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-23",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE"
+    },
     {
       "score": 2.7,
       "date": "2026-12-23",
@@ -55,6 +73,15 @@
       "title": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
       "location": "Gaza Strip",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-23",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N"
     },
     {
       "score": 2.7,
@@ -79,24 +106,6 @@
       "date": "2026-12-22",
       "category": "military",
       "source_type": "news",
-      "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-      "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
       "title": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests - Reuters",
       "location": "Israel",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWVXdHNybWVNejFTeVgyUFp3YVd4bThMV3JTb3B1WlNoOFRLLTZrSXlGdkV4NndrcFFyQWF4OHdoaWM4SGVxUGUySDFDaGd4Mmc2a2RJZmdJLXQxeXJXTFJtVHE5anFFaUxHZTlIdkhJZ3RRaWVhQlVZTVluWEpQdzF4cmRrbGVJTEJlYl9NSEhIZGw5em02dTYzYXFNNWNCM1FYN0RfUlJ2d1NLUzRiY1ZLZ1VpS2Z3MTJzRjVYNFdpQXZjUnRR"
@@ -115,27 +124,18 @@
       "date": "2026-12-22",
       "category": "military",
       "source_type": "news",
+      "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+      "location": "Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM"
+    },
+    {
+      "score": 2.4,
+      "date": "2026-12-22",
+      "category": "military",
+      "source_type": "news",
       "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
       "location": "Middle East",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - Reuters",
-      "location": "Sana'a",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3"
     }
   ]
 }
