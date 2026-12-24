@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-24 08:54 UTC",
+    "updated": "2026-12-24 17:17 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-18",
     "period_end": "2026-12-24",
-    "total_events": 108,
-    "total_risk": 118.45,
-    "normalized_risk_score": 47.4,
-    "risk_level": "LOW",
+    "total_events": 109,
+    "total_risk": 120.65,
+    "normalized_risk_score": 48.3,
+    "risk_level": "MEDIUM",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 33,
+    "military": 32,
     "security": 9,
-    "political": 9,
-    "other": 57
+    "political": 10,
+    "other": 58
   },
   "source_counts": {
-    "news": 108,
+    "news": 109,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Iraq",
-      "risk": 26.85
+      "risk": 27.35
     },
     {
       "name": "Iran",
-      "risk": 15.9
-    },
-    {
-      "name": "Saudi Arabia",
-      "risk": 12.5
+      "risk": 16.55
     },
     {
       "name": "Gaza Strip",
-      "risk": 11.0
+      "risk": 10.65
     },
     {
-      "name": "Beirut",
-      "risk": 9.5
+      "name": "Saudi Arabia",
+      "risk": 9.6
+    },
+    {
+      "name": "Middle East",
+      "risk": 9.3
     }
   ],
   "top_events": [
@@ -52,9 +52,36 @@
       "date": "2026-12-24",
       "category": "military",
       "source_type": "news",
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-24",
+      "category": "military",
+      "source_type": "news",
       "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
       "location": "Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-24",
+      "category": "military",
+      "source_type": "news",
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus - Al Jazeera",
+      "location": "Damascus",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-23",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N"
     },
     {
       "score": 2.7,
@@ -79,15 +106,6 @@
       "date": "2026-12-23",
       "category": "military",
       "source_type": "news",
-      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-23",
-      "category": "military",
-      "source_type": "news",
       "title": "Three oil tankers attacked off Iraq's Basra port - Reuters",
       "location": "Iraq",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ"
@@ -106,15 +124,6 @@
       "date": "2026-12-22",
       "category": "military",
       "source_type": "news",
-      "title": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWVXdHNybWVNejFTeVgyUFp3YVd4bThMV3JTb3B1WlNoOFRLLTZrSXlGdkV4NndrcFFyQWF4OHdoaWM4SGVxUGUySDFDaGd4Mmc2a2RJZmdJLXQxeXJXTFJtVHE5anFFaUxHZTlIdkhJZ3RRaWVhQlVZTVluWEpQdzF4cmRrbGVJTEJlYl9NSEhIZGw5em02dTYzYXFNNWNCM1FYN0RfUlJ2d1NLUzRiY1ZLZ1VpS2Z3MTJzRjVYNFdpQXZjUnRR"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
       "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices - Reuters",
       "location": "Middle East",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU"
@@ -124,18 +133,9 @@
       "date": "2026-12-22",
       "category": "military",
       "source_type": "news",
-      "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-      "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-22",
-      "category": "military",
-      "source_type": "news",
-      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
-      "location": "Middle East",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ"
+      "title": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWVXdHNybWVNejFTeVgyUFp3YVd4bThMV3JTb3B1WlNoOFRLLTZrSXlGdkV4NndrcFFyQWF4OHdoaWM4SGVxUGUySDFDaGd4Mmc2a2RJZmdJLXQxeXJXTFJtVHE5anFFaUxHZTlIdkhJZ3RRaWVhQlVZTVluWEpQdzF4cmRrbGVJTEJlYl9NSEhIZGw5em02dTYzYXFNNWNCM1FYN0RfUlJ2d1NLUzRiY1ZLZ1VpS2Z3MTJzRjVYNFdpQXZjUnRR"
     }
   ]
 }
