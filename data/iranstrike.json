@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:31:32Z",
+  "generated_at": "2026-12-24T21:35:58Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,19 +52,19 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 95,
-    "feed_event_records": 95,
-    "normalized_events": 2347,
+    "events_endpoint_records": 96,
+    "feed_event_records": 96,
+    "normalized_events": 2348,
     "map_visualizable_events": 325,
-    "non_mappable_events": 2022,
+    "non_mappable_events": 2023,
     "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2347,
+      "total_events": 2348,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-24T13:34:38Z",
+      "latest_event_date": "2026-12-24T19:06:01Z",
       "geocoded_events": 325,
       "geocoded_share": 13.8,
       "top_category": "infrastructure",
@@ -74,16 +74,16 @@
     "comparisons": {
       "latest_7_days": {
         "current": 51,
-        "previous": 41,
-        "delta": 10,
-        "percent_change": 24.4,
+        "previous": 43,
+        "delta": 8,
+        "percent_change": 18.6,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 237,
-        "previous": 281,
-        "delta": -44,
-        "percent_change": -15.7,
+        "current": 234,
+        "previous": 277,
+        "delta": -43,
+        "percent_change": -15.5,
         "direction": "decrease"
       }
     },
@@ -806,7 +806,7 @@
       },
       {
         "date": "2026-12-24",
-        "count": 4
+        "count": 5
       }
     ],
     "category_counts": {
@@ -814,7 +814,7 @@
       "missile": 490,
       "strike": 320,
       "drone": 279,
-      "airstrike": 159,
+      "airstrike": 160,
       "movement": 148,
       "ground": 91,
       "explosion": 86,
@@ -824,13 +824,13 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1240,
+      "medium": 1241,
       "high": 689,
       "low": 404,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1589,
+      "unknown": 1590,
       "iran": 467,
       "israel": 247,
       "usa": 44
@@ -862,7 +862,7 @@
       },
       {
         "name": "Iraq",
-        "count": 60
+        "count": 61
       },
       {
         "name": "Israel",
@@ -920,7 +920,7 @@
       },
       {
         "name": "Iraq",
-        "count": 116
+        "count": 117
       },
       {
         "name": "Syria",
@@ -945,7 +945,7 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11665,
+    "totalCount": 11666,
     "spotlight": {
       "event": {
         "id": "18m3arfmgnc00",
@@ -962,55 +962,75 @@
         "source": "CIG_telegram",
         "sourceUrl": "https://t.me/CIG_telegram/88861"
       },
-      "headline": "Massive fire engulfs Saudi Arabia's Ghawar oil field facility",
-      "headlineHe": "שריפה ענקית בחוות הנפט של סעודיה בגוואר",
-      "summary": "FIRMS satellite imagery confirms the blaze at Shegdum Gas Plant, with Houthi involvement suspected following air raid sirens across Saudi Arabia's Eastern Province.",
-      "summaryHe": "צילום לוויין FIRMS מאשר את השריפה בתחנת הגז של שגדום, כשהחשד מכוונת לשתוף פעולה של חוסיים בעקבות סירנות התקיפה ברחבי המחוז המזרחי של סעודיה.",
-      "pickedAt": "2026-12-24T15:45:25.879Z",
+      "headline": "Satellite detects fire at Shegdum gas plant in eastern Saudi Arabia",
+      "headlineHe": "לא מאושר: לוויין מזהה שריפה במתקן הגז שגדום במזרח ערב הסעודית",
+      "summary": "The fire is at the Shegdum plant in the Ghawar oil field; it may be linked to a Houthi attack after sirens sounded in the Eastern Province, but this is unconfirmed.",
+      "summaryHe": "השריפה במתקן שגדום בשדה הנפט גוואר; היא עשויה להיות קשורה לתקיפת החות'ים לאחר אזעקות במחוז המזרחי, אך הדבר לא אושר.",
+      "pickedAt": "2026-12-24T19:15:27.744Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-24T16:30:18.045Z",
+    "lastUpdated": "2026-12-24T21:30:17.394Z",
     "stale": false,
     "viewerCount": 1,
     "ceasefire": false
   },
   "summary": {
     "data": {
-      "asOf": "2026-04-05T21:00:00Z",
+      "asOf": "2026-12-24T21:00:00Z",
+      "researchedAt": "2026-12-24T16:56:49.859Z",
       "status": "active",
       "operationNames": [
-        "True Promise III",
+        "True Promise 4",
         "Operation Roaring Lion",
-        "Operation Epic Fury"
+        "Operation Epic Fury (concluded May 5)"
       ],
-      "conflictStarted": "2026-02-27T00:00:00Z",
-      "researchedAt": "2026-04-05T11:53:24.685Z",
+      "conflictStarted": "2026-02-28T00:00:00Z",
       "countries": [
         {
           "entityId": "IRN",
           "name": "Iran",
           "role": "target",
           "launched": {
-            "total": 6400,
+            "total": 7650,
             "breakdown": {
-              "ballisticMissiles": 2500,
+              "ballisticMissiles": null,
               "cruiseMissiles": null,
-              "drones": 3900,
+              "drones": null,
               "rockets": null,
               "other": null
             }
           },
-          "targeted": 12300,
-          "intercepted": 0,
-          "hits": 12300,
+          "targeted": 13000,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 1510,
             "civilian": 855
           },
-          "confidence": "medium",
-          "notes": "CENTCOM 12,300 Targets + Houthis Enter War + Heavy Water Reactor Hit. CENTCOM announced 12,300 targets struck (Voice of Emirates/CENTCOM, April 2). Houthis entered the war on March 28 — first Houthi missile fired at Israel, intercepted. IDF struck Iran's heavy water reactor. Trump postponed strikes on Iranian power plants for 5 days amid Oman-mediated negotiations (CNBC/CNN/NPR, March 23). Israel/US launched \"unprecedented\" wide-scale strikes on Tehran on March 23 (Al Jazeera). Iran fired 10 salvos at Israel on March 23 (ToI liveblog). Diego Garcia: Iran fired 2 IRBMs at US-UK base on March 21 — 1 failed, 1 intercepted (CNN/Bloomberg). Iran launched ~6,400 projectiles (~2,500 BMs + ~3,900 drones) but launch rate collapsed 92% from day-1 peak. 85% of air defenses and 70% of missile launchers neutralized. SEAD destroyed the integrated AD network — zero confirmed interceptions of 12,300 incoming strikes.",
-          "notesHe": "פיקוד מרכז 12,300 מטרות + החות׳ים נכנסו למלחמה + כור המים הכבדים הותקף. פיקוד מרכז: 12,300 מטרות הותקפו (Voice of Emirates/CENTCOM, 2 באפריל). החות׳ים נכנסו למלחמה ב-28 במרץ — טיל חות׳י ראשון שוגר לישראל, יורט. צה״ל תקף את כור המים הכבדים של איראן. טראמפ דחה תקיפת תחנות כוח איראניות ב-5 ימים על רקע משא ומתן בתיווך עומאן (CNBC/CNN/NPR, 23 במרץ). ישראל/ארה״ב שיגרו מתקפות ״חסרות תקדים״ רחבות היקף על טהרן ב-23 במרץ (אל-ג׳זירה). איראן שיגרה 10 מטחים לעבר ישראל ב-23 במרץ (ToI). דייגו גרסיה: איראן שיגרה 2 טילים בליסטיים בינוניי-טווח לבסיס ארה״ב-בריטניה ב-21 במרץ — אחד נכשל, אחד יורט (CNN/Bloomberg). איראן שיגרה כ-6,400 טילים וכטב״מים (כ-2,500 בליסטיים + כ-3,900 כטב״מים) אך קצב השיגור קרס ב-92% משיא יום 1. 85% מהגנ״א ו-70% ממשגרי הטילים נוטרלו. פעולות הדחקת הגנ״א השמידו את רשת ההגנה — אפס יירוטים מאושרים — 12,300 תקיפות נכנסו ללא הפרעה.",
+          "confidence": "low",
+          "notes": "The US said it had struck more than 13,000 targets in Iran by the April 8 ceasefire. Later US strikes and all Israeli strikes are not in that total. The ceasefire collapsed in July, and a US naval blockade of Iranian ports has been back in place since July 14. The launch figure is our own minimum: more than 7,000 missiles and drones at Gulf states by mid-November (GCC) plus about 650 ballistic missiles at Israel by April 8.",
+          "notesHe": "לפי ארה״ב, עד הפסקת האש ב-8 באפריל הותקפו יותר מ-13,000 יעדים באיראן. תקיפות אמריקאיות מאוחרות יותר וכל התקיפות הישראליות אינן כלולות במספר. הפסקת האש קרסה ביולי, וב-14 ביולי חזר לתוקף המצור הימי האמריקאי על נמלי איראן, והוא עדיין נמשך. נתון השיגורים הוא חישוב מינימום שלנו: יותר מ-7,000 טילים וכטב״מים לעבר מדינות המפרץ עד אמצע נובמבר (לפי מועצת שיתוף הפעולה של המפרץ), ועוד כ-650 טילים בליסטיים לעבר ישראל עד 8 באפריל.",
           "sources": [
+            {
+              "name": "PBS/AP (13,000 targets)",
+              "url": "https://www.pbs.org/newshour/world/watch-hegseth-says-u-s-military-has-done-its-part-for-now-after-trump-agrees-to-2-week-iran-ceasefire",
+              "date": "2026-04-08"
+            },
+            {
+              "name": "Xinhua (GCC chief at the UN)",
+              "url": "https://english.news.cn/20261115/095026058f9d486f8b856f44a5c7f182/c.html",
+              "date": "2026-11-15"
+            },
+            {
+              "name": "Wikipedia (2026 Iran war)",
+              "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+              "date": "2026-12-23"
+            },
+            {
+              "name": "GlobalSecurity (daily war log)",
+              "url": "https://www.globalsecurity.org/military/ops/iran-war-update.htm",
+              "date": "2026-12-23"
+            },
             {
               "name": "CENTCOM/YWN (10,000+ targets, two-thirds arms mfg destroyed)",
               "url": "https://www.theyeshivaworld.com/news/israel-news/2530076/centcom-u-s-has-struck-10000-iranian-targets-destroyed-two-thirds-of-irans-arms-manufacturing.html",
@@ -1031,6 +1051,15 @@
               "url": "https://www.npr.org/2026/03/28/nx-s1-5764720/iran-war-one-month",
               "date": "2026-03-28"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-08",
+            "2026-11-13"
+          ],
+          "targetedKind": "struck",
+          "atLeast": [
+            "launched",
+            "targeted"
           ]
         },
         {
@@ -1038,26 +1067,36 @@
           "name": "Israel",
           "role": "belligerent",
           "launched": {
-            "total": 12000,
+            "total": 18000,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
               "drones": null,
               "rockets": null,
-              "other": 12000
+              "other": null
             }
           },
-          "targeted": 2900,
-          "intercepted": 2610,
-          "hits": 290,
+          "targeted": 650,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 0,
             "civilian": 12
           },
           "confidence": "medium",
-          "notes": "Beersheba Hit + 1,295 Hezbollah Waves + 393 Iranian Waves. March 29: Beersheba struck — 11 injured; Neot Hovav chemical plant hit. 1,295 Hezbollah attack waves through March 28 (Alma: 1,177 thru Mar 26 + 118 weekend waves). 393 Iranian attack waves cumulative against Israel (Alma, March 29). First Houthi missile fired at Israel on March 28, intercepted. Missile hit Eshtaol near Jerusalem on March 28. 400+ Iranian BMs have targeted Israel since Feb 28 with 92% intercept rate (IDF/JNS). Arrow, David's Sling, and Iron Dome defend against ~2,900 incoming projectiles. Ground ops continue in southern Lebanon — 36th, 91st, 146th Divisions deployed.",
-          "notesHe": "פגיעה בבאר שבע + 1,295 גלי תקיפה של חיזבאללה + 393 גלי תקיפה איראניים. 29 במרץ: באר שבע נפגעה — 11 נפצעו; מפעל כימי בנאות חובב נפגע. 1,295 גלי תקיפה של חיזבאללה עד 28 במרץ (אלמ״א: 1,177 עד 26 במרץ + 118 גלים בסוף השבוע). 393 גלי תקיפה איראניים מצטבר נגד ישראל (אלמ״א, 29 במרץ). טיל חות׳י ראשון שוגר לישראל ב-28 במרץ, יורט. טיל פגע באשתאול ליד ירושלים ב-28 במרץ. 400+ טילים בליסטיים איראניים כוונו לישראל מ-28 בפברואר; 92% יורטו (צה״ל/JNS). מערכות חץ, שרביט קסמים וכיפת ברזל מיירטות כ-2,900 טילים. המבצע הקרקעי נמשך בדרום לבנון — אוגדות 36, 91, 146 פרוסות.",
+          "notes": "Israel said it dropped some 18,000 munitions on Iran before the April 8 ceasefire. Iran fired about 650 ballistic missiles at Israel in that period, and fired again on June 7-8. Drones, and fire from Lebanon and Yemen, are not in the 650. No official total of interceptions and hits was found.",
+          "notesHe": "ישראל מסרה שהטילה כ-18,000 חימושים על איראן עד הפסקת האש ב-8 באפריל. באותה תקופה ירתה איראן כ-650 טילים בליסטיים לעבר ישראל, וב-7–8 ביוני ירתה שוב. כטב״מים וירי מלבנון ומתימן אינם כלולים ב-650. לא נמצא סיכום רשמי של כלל היירוטים והפגיעות.",
           "sources": [
+            {
+              "name": "JNS (IDF Roaring Lion figures)",
+              "url": "https://www.jns.org/news/israel-news/idf-conducted-10-800-strikes-dropped-18-000-munitions-during-roaring-lion",
+              "date": "2026-04-10"
+            },
+            {
+              "name": "Wikipedia (2026 Iran war)",
+              "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+              "date": "2026-12-23"
+            },
             {
               "name": "Alma (393 Iranian attack waves + 1,295 Hezbollah waves cumulative, Mar 29)",
               "url": "https://israel-alma.org/daily-report-the-second-iran-war-march-29-2026-1800/",
@@ -1078,6 +1117,9 @@
               "url": "https://www.washingtonpost.com/business/2026/03/28/iran-us-israel-trump-lebanon-march-28-2026/fadadc42-2a7a-11f1-a0f2-3ba4c9fe08ac_story.html",
               "date": "2026-03-28"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-08"
           ]
         },
         {
@@ -1085,26 +1127,56 @@
           "name": "United States",
           "role": "belligerent",
           "launched": {
-            "total": 5180,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
-              "cruiseMissiles": 5180,
+              "cruiseMissiles": null,
               "drones": null,
               "rockets": null,
               "other": null
             }
           },
-          "targeted": 620,
-          "intercepted": 585,
-          "hits": 35,
+          "targeted": null,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 14,
             "civilian": 0
           },
-          "confidence": "high",
-          "notes": "CENTCOM 10,000+ Targets + Prince Sultan Air Base Hit. 10 US troops wounded at Prince Sultan Air Base on March 27 (SOF News). CENTCOM: 10,000+ targets struck, 850+ TLAMs expended in first month (SOF News, March 28). 15 US service members killed, 313 wounded total (Wikipedia). Iran fired 2 IRBMs at Diego Garcia — 1 failed in flight, 1 intercepted by US forces (CNN, March 21). 2,500 additional Marines + 3 ships headed to region. Trump threatens to \"hit and obliterate\" Iranian power plants over Hormuz closure (CNBC, March 21). Pentagon requesting $200B supplemental war funding (Military Times). THAAD and Patriot maintain 94% intercept rate against 620 projectiles targeting US bases.",
-          "notesHe": "פיקוד מרכז 10,000+ מטרות + פגיעה בבסיס פרינס סולטן. 10 חיילים אמריקאיים נפצעו בבסיס פרינס סולטן ב-27 במרץ (SOF News). פיקוד מרכז: 10,000+ מטרות הותקפו, 850+ טילי שיוט טומהוק שוגרו בחודש הראשון (SOF News, 28 במרץ). 15 חיילים אמריקאיים נהרגו, 313 נפצעו סה״כ (ויקיפדיה). איראן שיגרה 2 טילים בליסטיים בינוניי-טווח לדייגו גרסיה — אחד נכשל בטיסה, אחד יורט על ידי כוחות ארה״ב (CNN, 21 במרץ). 2,500 נחתים נוספים + 3 כלי שיט בדרך לאזור. טראמפ מאיים ״לפגוע ולהשמיד״ תחנות כוח איראניות בשל סגירת הורמוז (CNBC, 21 במרץ). הפנטגון מבקש $200 מיליארד תקציב מלחמה נוסף (Military Times). מערכות THAAD ופטריוט יירטו 94% מ-620 הטילים שכוונו לבסיסי ארה״ב.",
+          "confidence": "low",
+          "notes": "The US declared Operation Epic Fury over on May 5. Limited strikes on Iran continued in late May and June, and large-scale strikes resumed in July after the ceasefire collapsed. The naval blockade was reinstated on July 14. On December 22 Trump said there was \"no immediate plan\" for military action, but that a decision would come if Iran did not \"virtually surrender\". CSIS estimates that more than 1,000 Tomahawks and 1,100 JASSMs were fired.",
+          "notesHe": "ארה״ב הכריזה ב-5 במאי על סיום מבצע ״זעם אפי״. תקיפות מוגבלות באיראן נמשכו בסוף מאי וביוני, וביולי התחדשו תקיפות נרחבות אחרי קריסת הפסקת האש. המצור הימי חזר לתוקף ב-14 ביולי. ב-22 בדצמבר אמר טראמפ ש״אין תוכנית מיידית״ לפעולה צבאית, אך הוסיף שתתקבל החלטה אם איראן לא תיכנע. לפי הערכת CSIS שוגרו יותר מ-1,000 טילי טומהוק ויותר מ-1,100 טילי JASSM.",
           "sources": [
+            {
+              "name": "TWZ (CSIS munitions estimate)",
+              "url": "https://www.twz.com/news-features/severity-of-americas-depleted-advanced-weapons-stockpiles-detailed-in-new-report",
+              "date": null
+            },
+            {
+              "name": "Al Jazeera (Epic Fury concluded)",
+              "url": "https://www.aljazeera.com/news/2026/5/6/operation-epic-fury-has-ended-is-the-iran-war-over",
+              "date": "2026-05-06"
+            },
+            {
+              "name": "Anadolu (850 Tomahawks)",
+              "url": "https://www.aa.com.tr/en/americas/us-has-fired-over-850-tomahawk-missiles-at-iran-raising-stockpile-concerns-report/3882797",
+              "date": "2026-03-28"
+            },
+            {
+              "name": "The National (CSIS Tomahawk count)",
+              "url": "https://www.thenationalnews.com/news/2026/04/07/us-sets-new-record-with-850-tomahawk-cruise-missiles-fired-at-iran",
+              "date": "2026-04-07"
+            },
+            {
+              "name": "ABC News (Trump: no immediate plan)",
+              "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+              "date": "2026-12-23"
+            },
+            {
+              "name": "GlobalSecurity (daily war log)",
+              "url": "https://www.globalsecurity.org/military/ops/iran-war-update.htm",
+              "date": "2026-12-23"
+            },
             {
               "name": "CENTCOM/YWN (10,000+ targets, two-thirds arms mfg)",
               "url": "https://www.theyeshivaworld.com/news/israel-news/2530076/centcom-u-s-has-struck-10000-iranian-targets-destroyed-two-thirds-of-irans-arms-manufacturing.html",
@@ -1132,26 +1204,46 @@
           "name": "Lebanon",
           "role": "belligerent",
           "launched": {
-            "total": 2100,
+            "total": 7000,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
-              "drones": 200,
-              "rockets": 1880,
-              "other": 20
+              "drones": null,
+              "rockets": null,
+              "other": null
             }
           },
-          "targeted": 900,
-          "intercepted": 0,
-          "hits": 900,
+          "targeted": 3500,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 42,
             "civilian": 645
           },
-          "confidence": "medium",
-          "notes": "1,295 Attack Waves Through Mar 28. Hezbollah conducted 1,295 attack waves since March 2 through March 28 (Alma: 1,177 thru Mar 26 + 118 weekend waves Mar 27-28). March 25 was the most intense day (105 waves). Weapon breakdown (March 25): 57% rockets, 30% UAVs, 12% ATGMs. Estimated ~2,100 projectiles launched at Israel. Misgav Am struck March 22 — one civilian killed (ToI). Ground ops continue with 36th, 91st, 146th Divisions in southern Lebanon. Over 400 Hezbollah operatives eliminated total. 1,000+ killed in Israeli strikes on Lebanon, ~1 million displaced (ToI/Alma). IDF destroyed 85-90% of Hezbollah rocket arsenal (JPost). No national air defense — zero interceptions.",
-          "notesHe": "1,295 גלי תקיפה עד 28 במרץ. חיזבאללה ביצע 1,295 גלי תקיפה מ-2 במרץ עד 28 במרץ (אלמ״א: 1,177 עד 26 במרץ + 118 גלים בסוף השבוע 27-28 במרץ). 25 במרץ היה היום הכבד ביותר (105 גלים). פירוט נשק (25 במרץ): 57% רקטות, 30% כטב״מים, 12% נ״ט. הערכה: כ-2,100 טילים שוגרו לישראל. משגב עם נפגעה ב-22 במרץ — אזרח אחד נהרג (ToI). מבצע קרקעי בדרום לבנון — אוגדות 36, 91, 146 פרוסות. למעלה מ-400 פעילי חיזבאללה חוסלו סה״כ. 1,000+ נהרגו בתקיפות ישראליות בלבנון, כמיליון עקורים (ToI/אלמ״א). צה״ל השמיד 85-90% ממאגר הרקטות של חיזבאללה (JPost). ללבנון אין הגנה אווירית לאומית — אפס יירוטים.",
+          "confidence": "low",
+          "notes": "Israel's foreign minister said on June 24 that Hezbollah had launched more than 7,000 rockets, missiles and drones since March. This is an Israeli government claim. A renewed ceasefire was agreed on June 19, but Israeli strikes have continued, including in the Bekaa on December 23. The IDF said on April 3 that it had struck more than 3,500 targets in Lebanon.",
+          "notesHe": "שר החוץ הישראלי אמר ב-24 ביוני שחיזבאללה שיגר יותר מ-7,000 רקטות, טילים וכטב״מים מאז מרץ. זו טענה של ממשלת ישראל. ב-19 ביוני הוסכם על חידוש הפסקת האש, אך התקיפות הישראליות נמשכו, כולל בבקאע ב-23 בדצמבר. צה״ל מסר ב-3 באפריל שתקף יותר מ-3,500 יעדים בלבנון.",
           "sources": [
+            {
+              "name": "JNS (IDF: over 3,500 targets in Lebanon)",
+              "url": "https://www.jns.org/news/israel-news/idf-over-3-500-targets-struck-some-1-000-hezbollah-terrorists-killed-in-lebanon",
+              "date": "2026-04-03"
+            },
+            {
+              "name": "Yeshiva World (Sa'ar: 7,000 launches)",
+              "url": "https://www.theyeshivaworld.com/news/israel-news/2566813/saar-reveals-hezbollah-fired-over-7000-rockets-missiles-and-drones-at-israel-since-march.html",
+              "date": "2026-06-24"
+            },
+            {
+              "name": "Middle East Eye (Bekaa strikes)",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests",
+              "date": "2026-12-23"
+            },
+            {
+              "name": "GlobalSecurity (daily war log)",
+              "url": "https://www.globalsecurity.org/military/ops/iran-war-update.htm",
+              "date": "2026-12-23"
+            },
             {
               "name": "Alma (1,295 waves thru Mar 28: 1,177 thru Mar 26 + 118 weekend)",
               "url": "https://israel-alma.org/daily-report-the-second-iran-war-march-29-2026-1800/",
@@ -1167,6 +1259,15 @@
               "url": "https://www.jpost.com/middle-east/article-890342",
               "date": "2026-03-18"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-03",
+            "2026-06-24"
+          ],
+          "targetedKind": "struck",
+          "atLeast": [
+            "launched",
+            "targeted"
           ]
         },
         {
@@ -1174,7 +1275,7 @@
           "name": "UAE",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1183,17 +1284,27 @@
               "other": null
             }
           },
-          "targeted": 2720,
-          "intercepted": 2662,
-          "hits": 58,
+          "targeted": null,
+          "intercepted": 2843,
+          "hits": null,
           "casualties": {
             "military": 0,
             "civilian": 24
           },
           "confidence": "medium",
-          "notes": "UAE Absorbs Outsized Share — 2,720 Engaged, 2,662 Intercepted. The National (April 4): UAE air defenses intercepted 498 BMs + 23 cruise + 2,141 UAVs = 2,662 total. Gulf News (April 3): 475 BMs + 23 cruise + 2,085 UAVs = 2,583 (corroborating day-prior). Hit rate ~2.1% (58 hits out of 2,720). 13 killed (2 military, 1 contractor, 10 foreign nationals), 217 injured (The National, April 4). US approved $1.22B AMRAAM sale to UAE (Army Recognition). UAE absorbing ~48% of all Iranian projectiles.",
-          "notesHe": "האמירויות סופגות נתח מופרז — 2,720 טופלו, 2,662 יורטו. The National (4 באפריל): הגנ״א האמירויתית יירטה 498 טילים בליסטיים + 23 שיוט + 2,141 כטב״מים = 2,662 סה״כ. Gulf News (3 באפריל): 475 + 23 + 2,085 = 2,583 (מאשש יום קודם). שיעור פגיעה: כ-2.1% (58 פגיעות מתוך 2,720). 13 נהרגו (2 צבאיים, קבלן אחד, 10 אזרחים זרים), 217 נפצעו (The National, 4 באפריל). ארה״ב אישרה מכירת טילי AMRAAM ב-1.22 מיליארד דולר לאמירויות (Army Recognition). האמירויות סופגות כ-48% מכלל הטילים האיראניים.",
+          "notes": "The UAE said it had intercepted 551 ballistic missiles, 29 cruise missiles and 2,263 drones by May 8, or 2,843 in all. No later official total was found. Some got through, but no current count of those was found. Iran attacked again in July.",
+          "notesHe": "איחוד האמירויות מסרה שיירטה עד 8 במאי 551 טילים בליסטיים, 29 טילי שיוט ו-2,263 כטב״מים, 2,843 בסך הכול. לא נמצא סיכום רשמי מאוחר יותר. חלק מהטילים והכטב״מים לא יורטו, אך לא נמצא סיכום עדכני שלהם. איראן תקפה שוב ביולי.",
           "sources": [
+            {
+              "name": "GlobalSecurity (daily war log)",
+              "url": "https://www.globalsecurity.org/military/ops/iran-war-update.htm",
+              "date": "2026-12-23"
+            },
+            {
+              "name": "Gulf News (UAE interception totals)",
+              "url": "https://gulfnews.com/uae/government/uae-intercepts-2-ballistic-missiles-and-3-drones-from-iran-today-1.500533745",
+              "date": "2026-05-08"
+            },
             {
               "name": "Gulf News (Mar 29: 16 BMs + 42 drones; cumulative 414 BMs + 15 cruise + 1,914 UAVs engaged)",
               "url": "https://gulfnews.com/uae/government/uae-air-defences-intercept-16-ballistic-missiles-and-42-drones-from-iran-on-march-29-1.500489908",
@@ -1209,14 +1320,17 @@
               "url": "https://gulfnews.com/uae/government/iran-attacks-in-uae-leave-11-dead-and-169-wounded-so-far-1.500487256",
               "date": "2026-03-29"
             }
+          ],
+          "figuresAsOf": [
+            "2026-05-08"
           ]
         },
         {
-          "entityId": "KWT",
-          "name": "Kuwait",
+          "entityId": "SAU",
+          "name": "Saudi Arabia",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1225,17 +1339,75 @@
               "other": null
             }
           },
-          "targeted": 766,
-          "intercepted": 670,
-          "hits": 96,
+          "targeted": null,
+          "intercepted": 1020,
+          "hits": null,
+          "casualties": {
+            "military": null,
+            "civilian": null
+          },
+          "confidence": "low",
+          "figuresAsOf": [
+            "2026-04-09"
+          ],
+          "notes": "Anadolu counted at least 104 missiles and 916 drones intercepted by April 9, or 1,020 in all. An assessment published by The National counted at least 278 more missiles and drones from Yemen and Iraq between June 27 and November 27: 252 were intercepted and 26 hit. Saudi Arabia joined US strikes on Iraqi militias in late July. Houthi attacks continued in December.",
+          "notesHe": "אנאדולו מנתה לפחות 104 טילים ו-916 כטב״מים שיורטו עד 9 באפריל, 1,020 בסך הכול. הערכה שפורסמה ב-The National מנתה לפחות 278 טילים וכטב״מים נוספים מתימן ומעיראק בין 27 ביוני ל-27 בנובמבר: 252 יורטו ו-26 פגעו. סעודיה הצטרפה לתקיפות אמריקאיות נגד מיליציות בעיראק בסוף יולי. התקיפות החות׳יות נמשכו בדצמבר.",
+          "sources": [
+            {
+              "name": "The National (278 fired at Saudi Arabia, June-Nov)",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/saudi-arabia-shoots-down-90-per-cent-of-houthi-missiles-in-five-month-barrage/",
+              "date": "2026-11-30"
+            },
+            {
+              "name": "Anadolu (Gulf tally to April 9)",
+              "url": "https://www.aa.com.tr/en/middle-east/iran-targeted-7-arab-countries-with-6-413-missiles-drones-over-past-41-days/3900771",
+              "date": "2026-04-10"
+            },
+            {
+              "name": "Wikipedia (2026 Iran war)",
+              "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+              "date": "2026-12-23"
+            }
+          ],
+          "atLeast": [
+            "intercepted"
+          ]
+        },
+        {
+          "entityId": "KWT",
+          "name": "Kuwait",
+          "role": "impacted",
+          "launched": {
+            "total": null,
+            "breakdown": {
+              "ballisticMissiles": null,
+              "cruiseMissiles": null,
+              "drones": null,
+              "rockets": null,
+              "other": null
+            }
+          },
+          "targeted": null,
+          "intercepted": 1287,
+          "hits": null,
           "casualties": {
             "military": 4,
             "civilian": 3
           },
           "confidence": "medium",
-          "notes": "Daily Attacks Continue + Port Hit. March 27: 4 BMs + 3 drones intercepted + 1 cruise missile hit Mubarak Al-Kabeer Port + 4 drones hit ports (QNA). March 24: 17 BMs + 13 drones targeted Kuwait (AA). March 25: 20 BMs + 9 drones; 13 missiles intercepted, 7 fell outside threat zone; 6 drones destroyed, 2 hit Kuwait airport fuel tank (AA). March 18: Kuwait intercepted 4 BMs + destroyed 20 drones in 24h (Arab Times). March 19: Iranian drones struck Mina Al-Ahmadi and Mina Abdullah oil refineries (Turkiye Today/ABC). LWJ cumulative thru March 16: 766 targeted (539 drones + 227 missiles). Intercepted figure of 670 is stale (from March 13) — true intercept count likely much higher given daily interceptions since. Hezbollah cell bust: 16 arrested (14 Kuwaiti, 2 Lebanese). Italian MQ-9 Reaper destroyed at Ali Al Salem.",
-          "notesHe": "מתקפות יומיות נמשכות + פגיעה בנמל. 27 במרץ: 4 טילים בליסטיים + 3 כטב״מים יורטו + טיל שיוט פגע בנמל מובארק אל-כביר + 4 כטב״מים פגעו בנמלים (QNA). 24 במרץ: 17 טילים בליסטיים + 13 כטב״מים כוונו לכווית (AA). 25 במרץ: 20 טילים בליסטיים + 9 כטב״מים; 13 טילים יורטו, 7 נפלו מחוץ לאזור איום; 6 כטב״מים הושמדו, 2 פגעו במיכל דלק בנמל התעופה (AA). 18 במרץ: כווית יירטה 4 טילים בליסטיים + השמידה 20 כטב״מים ב-24 שעות (Arab Times). 19 במרץ: כטב״מים איראניים פגעו בבתי זיקוק מינא אל-אחמדי ומינא עבדאללה (Turkiye Today/ABC). LWJ מצטבר עד 16 במרץ: 766 כוונו (539 כטב״מים + 227 טילים). נתוני יירוט זמינים עד 13 במרץ בלבד — המספר הכולל ככל הנראה גבוה יותר. חשיפת תא חיזבאללה: 16 נעצרו (14 כוויתים, 2 לבנונים). כטב״ם MQ-9 ריפר איטלקי הושמד בבסיס עלי אל-סאלם.",
+          "notes": "Kuwait's military said by June 11 that it had intercepted 379 ballistic missiles, 15 cruise missiles and 893 drones, or 1,287 in all. No hit count was found. On December 22 Iran said it had fired at a US Patriot site at Ali Al Salem air base. Later attacks are not in the total.",
+          "notesHe": "צבא כווית מסר ב-11 ביוני שיירט 379 טילים בליסטיים, 15 טילי שיוט ו-893 כטב״מים מתחילת המלחמה, 1,287 בסך הכול. לא נמצא מספר פגיעות. ב-22 בדצמבר הודיעה איראן שירתה לעבר אתר פטריוט אמריקאי בבסיס עלי א-סאלם. תקיפות מאוחרות יותר אינן כלולות בנתונים.",
           "sources": [
+            {
+              "name": "Gulf News (Kuwait totals to June 11)",
+              "url": "https://gulfnews.com/world/gulf/kuwait/kuwait-air-defences-engage-24-iranian-drones-in-fresh-wave-of-attacks-1.500571064",
+              "date": "2026-06-11"
+            },
+            {
+              "name": "Al Jazeera (IRGC fires at Patriot site in Kuwait)",
+              "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+              "date": "2026-12-22"
+            },
             {
               "name": "QNA (Mar 27: 4 BMs + 3 drones intercepted, cruise missile hit port)",
               "url": "https://qna.org.qa/en/news/news-details?id=kuwaits-defense-ministry-four-missiles-three-drones-intercepted-in-past-24-hours&date=27/03/2026",
@@ -1256,6 +1428,9 @@
               "url": "https://www.longwarjournal.org/archives/2026/03/iranian-drones-and-missiles-hit-regional-oil-fields-airports-military-bases-and-ports-march-13-16-updates.php",
               "date": "2026-03-16"
             }
+          ],
+          "figuresAsOf": [
+            "2026-06-11"
           ]
         },
         {
@@ -1263,7 +1438,7 @@
           "name": "Jordan",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1279,10 +1454,20 @@
             "military": 0,
             "civilian": 7
           },
-          "confidence": "high",
-          "notes": "JAF Official: 281 Targeted, 261 Intercepted, 20 Fallen. Jordanian Armed Forces cumulative through April 2: 281 missiles and drones targeted, 261 intercepted, 20 projectiles fallen inside the Kingdom. Mar 30: 5 missiles + 1 drone intercepted (QNA/Emirates247). Mar 31: 4 missiles intercepted (LWJ). Apr 1: 1 missile + 2 drones intercepted (Jordan Times). Apr 2: 1 missile + 2 drones intercepted. All 16 new projectiles (Mar 30-Apr 2) successfully intercepted. 93% intercept rate overall. 414 debris incidents across the kingdom, 24 people injured — all discharged (JPost). F-16s with AIM-120C AMRAAM continue intercept ops.",
-          "notesHe": "צבא ירדן רשמי: 281 כוונו, 261 יורטו, 20 נפלו. הכוחות המזוינים הירדניים מצטבר עד 2 באפריל: 281 טילים וכטב״מים כוונו, 261 יורטו, 20 טילים נפלו בתוך הממלכה. 30 במרץ: 5 טילים + כטב״ם יורטו (QNA/Emirates247). 31 במרץ: 4 טילים יורטו (LWJ). 1 באפריל: טיל + 2 כטב״מים יורטו (Jordan Times). 2 באפריל: טיל + 2 כטב״מים יורטו. כל 16 הטילים החדשים (30 במרץ — 2 באפריל) יורטו. שיעור יירוט כולל: 93%. 414 אירועי שברים ברחבי הממלכה, 24 נפצעו — כולם שוחררו (JPost). מטוסי F-16 עם טילי AIM-120C AMRAAM ממשיכים בפעולות יירוט.",
+          "confidence": "medium",
+          "notes": "Jordan said on April 4 that it had intercepted 261 of 281 missiles and drones aimed at the kingdom. Iranian attacks resumed in June, continued in July and returned in September, including on Muwaffaq Salti air base, where a July 17 strike killed US service members. Those attacks are not in the total.",
+          "notesHe": "ירדן מסרה ב-4 באפריל שיירטה 261 מתוך 281 טילים וכטב״מים ששוגרו לעברה. התקיפות האיראניות התחדשו ביוני, נמשכו ביולי ושבו בספטמבר, כולל על בסיס מוואפק א-סלטי, שם נהרגו חיילים אמריקאים בתקיפה ב-17 ביולי. תקיפות אלה אינן כלולות בנתונים.",
           "sources": [
+            {
+              "name": "The Peninsula (261 of 281)",
+              "url": "https://thepeninsulaqatar.com/article/04/04/2026/jordan-intercepts-261-iranian-missiles-and-drones",
+              "date": "2026-04-04"
+            },
+            {
+              "name": "GlobalSecurity (daily war log)",
+              "url": "https://www.globalsecurity.org/military/ops/iran-war-update.htm",
+              "date": "2026-12-23"
+            },
             {
               "name": "Jordan Times (Mar 29: 1 missile + 2 drones, all intercepted)",
               "url": "https://jordantimes.com/news/local/army-downed-one-missile-two-drones-launched-from-iran-towards-jordan-jaf",
@@ -1298,6 +1483,9 @@
               "url": "https://www.jpost.com/middle-east/iran-news/article-890781",
               "date": "2026-03-21"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-04"
           ]
         },
         {
@@ -1305,7 +1493,7 @@
           "name": "Bahrain",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1314,17 +1502,32 @@
               "other": null
             }
           },
-          "targeted": 660,
-          "intercepted": 633,
-          "hits": 27,
+          "targeted": null,
+          "intercepted": 709,
+          "hits": null,
           "casualties": {
             "military": 0,
             "civilian": 2
           },
-          "confidence": "high",
-          "notes": "BDF Intercepts at 633. News of Bahrain/Gulf News (April 3): 633 projectiles destroyed (188 missiles + 445 drones), up from 617 (188+429) on April 2. Estimated 660 total targeted (633 intercepted + 27 hits — no new hit reports). Bahrain says Patriot system intercepted drone over homes on March 21 (Al Jazeera). Pentagon ordered departure of hundreds of military dependents (Stars & Stripes, March 16). Bapco refinery force majeure (March 9) still in effect. US Fifth Fleet HQ at Juffair defended by Patriot PAC-3 MSE.",
-          "notesHe": "כוחות הגנת בחריין יירטו 633. News of Bahrain/Gulf News (3 באפריל): 633 טילים הושמדו (188 טילים + 445 כטב״מים), עלייה מ-617 (188+429) ב-2 באפריל. הערכה: 660 סה״כ כוונו (633 יורטו + 27 פגיעות — ללא דיווחי פגיעה חדשים). בחריין: מערכת פטריוט יירטה כטב״ם מעל בתי מגורים ב-21 במרץ (אל-ג׳זירה). הפנטגון הורה על פינוי מאות בני משפחות של חיילים (Stars & Stripes, 16 במרץ). הכרזת ״כוח עליון״ של Bapco (9 במרץ) עדיין בתוקף. מטה הצי החמישי האמריקאי בג׳ופייר מוגן על ידי סוללות פטריוט PAC-3 MSE.",
+          "confidence": "medium",
+          "notes": "Bahrain said it had intercepted 194 missiles and 515 drones by April 9, or 709 in all. No hit count was found. Iranian attacks resumed in June, continued in July and returned in November, when US radar sites were targeted. Those are not in the total.",
+          "notesHe": "בחריין מסרה שיירטה 194 טילים ו-515 כטב״מים עד 9 באפריל, 709 בסך הכול. לא נמצא מספר פגיעות. התקיפות האיראניות התחדשו ביוני, נמשכו ביולי ושבו בנובמבר, אז כוונו לאתרי מכ״ם אמריקאיים. אלה אינן כלולות בנתונים.",
           "sources": [
+            {
+              "name": "Arab Times (Bahrain: 709 intercepted)",
+              "url": "https://www.arabtimesonline.com/news/bahrain-intercepts-515-drones-and-194-missiles-to-date/",
+              "date": "2026-04-09"
+            },
+            {
+              "name": "Anadolu (Gulf tally to April 9)",
+              "url": "https://www.aa.com.tr/en/middle-east/iran-targeted-7-arab-countries-with-6-413-missiles-drones-over-past-41-days/3900771",
+              "date": "2026-04-10"
+            },
+            {
+              "name": "Wikipedia (2026 Iran war)",
+              "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+              "date": "2026-12-23"
+            },
             {
               "name": "MEMO (565 intercepts: 174 missiles + 391 drones since war onset, Mar 29)",
               "url": "https://www.middleeastmonitor.com/20260329-bahrain-intercepts-174-missiles-391-drones-from-iran-since-war-onset/",
@@ -1340,6 +1543,9 @@
               "url": "https://www.stripes.com/theaters/europe/2026-03-16/bahrain-iran-evacuate-kmc-21084586.html",
               "date": "2026-03-16"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-09"
           ]
         },
         {
@@ -1347,7 +1553,7 @@
           "name": "Qatar",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1363,10 +1569,15 @@
             "military": 0,
             "civilian": 0
           },
-          "confidence": "medium",
-          "notes": "Ras Laffan LNG Hit Again + Aqua 1 Tanker Hit. March 18: Qatar targeted by 5 BMs — 4 intercepted, 1 hit Ras Laffan Industrial City causing fire (Iran International/Peninsula). March 19: \"several LNG facilities came under missile attack again\" with \"extensive further damage\" (QatarEnergy). April 1: 3 cruise missiles fired at Qatar — 2 intercepted, 1 hit oil tanker Aqua 1 (ToI/Euronews). Cumulative: 259 targeted, 231 intercepted, 28 hits. Numbers conservative — March 17 and 19 attacks lack specific counts. True totals certainly higher. 11 civilian deaths and 268+ injuries, mostly migrant workers. LNG production halted at Ras Laffan and Mesaieed (~20% of global supply).",
-          "notesHe": "ראס לפאן נפגע שוב + מכלית Aqua 1 נפגעה. 18 במרץ: קטאר הותקפה ב-5 טילים בליסטיים — 4 יורטו, אחד פגע בעיר התעשייה ראס לפאן וגרם לשריפה (Iran International/Peninsula). 19 במרץ: ״מספר מתקני LNG הותקפו שוב״ עם ״נזק נרחב נוסף״ (QatarEnergy). 1 באפריל: 3 טילי שיוט שוגרו לקטאר — 2 יורטו, אחד פגע במכלית Aqua 1 (ToI/Euronews). מצטבר: 259 כוונו, 231 יורטו, 28 פגיעות. הנתונים שמרניים — למתקפות 17 ו-19 במרץ אין נתונים מדויקים. הסה״כ האמיתי ככל הנראה גבוה יותר. 11 הרוגים אזרחיים ו-268+ פצועים, רובם עובדים זרים. ייצור LNG הופסק בראס לפאן ומסעיד (כ-20% מהאספקה העולמית).",
+          "confidence": "low",
+          "notes": "These figures are our own estimate from early April, added up from separate reports: 259 missiles and drones aimed at Qatar, 231 of them intercepted. A later Anadolu tally counted at least 227 missiles and 111 drones by April 9, without saying how many were intercepted.",
+          "notesHe": "הנתונים כאן הם הערכה שלנו מתחילת אפריל, שחוברה מכמה דיווחים נפרדים: 259 טילים וכטב״מים שוגרו לעבר קטאר, ומתוכם יורטו 231. ספירה מאוחרת יותר של אנאדולו מנתה לפחות 227 טילים ו-111 כטב״מים עד 9 באפריל, בלי לציין כמה יורטו.",
           "sources": [
+            {
+              "name": "Anadolu (Gulf tally to April 9)",
+              "url": "https://www.aa.com.tr/en/middle-east/iran-targeted-7-arab-countries-with-6-413-missiles-drones-over-past-41-days/3900771",
+              "date": "2026-04-10"
+            },
             {
               "name": "Iran International (5 BMs at Qatar, 4 intercepted, 1 hit Ras Laffan)",
               "url": "https://www.iranintl.com/en/202603185791",
@@ -1382,6 +1593,9 @@
               "url": "https://www.longwarjournal.org/archives/2026/03/iranian-drones-and-missiles-hit-regional-oil-fields-airports-military-bases-and-ports-march-13-16-updates.php",
               "date": "2026-03-16"
             }
+          ],
+          "figuresAsOf": [
+            "2026-04-05"
           ]
         },
         {
@@ -1389,7 +1603,7 @@
           "name": "Syria",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1398,17 +1612,22 @@
               "other": null
             }
           },
-          "targeted": 250,
-          "intercepted": 0,
-          "hits": 250,
+          "targeted": null,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 18,
             "civilian": 36
           },
-          "confidence": "medium",
-          "notes": "Border Sealed Against Hezbollah. Syria deployed forces along the Lebanon-Syria border and blocked crossings to prevent Hezbollah smuggling weapons (Alma, March 17). Coalition airstrike at al-Qaim (Iraq-Syria border) killed/wounded 20 PMF members of 18th/19th brigades on March 16 (Critical Threats). ~250 strikes hit Syrian territory, degrading the \"Land Bridge\" to Hezbollah. Syria has no national air defense — zero interceptions. Israeli AD over Syrian airspace counts as Israeli ops.",
-          "notesHe": "הגבול נחסם נגד חיזבאללה. סוריה פרסה כוחות לאורך גבול לבנון-סוריה וחסמה מעברי גבול כדי למנוע הברחת נשק לחיזבאללה (אלמ״א, 17 במרץ). תקיפת קואליציה בקאאים (גבול עיראק-סוריה) הרגה/פצעה 20 אנשי PMF מהחטיבות ה-18 וה-19 ב-16 במרץ (Critical Threats). כ-250 תקיפות פגעו בשטח סוריה וערערו את ״גשר היבשתי״ לחיזבאללה. לסוריה אין הגנה אווירית לאומית — אפס יירוטים. תקיפות ישראליות מעל סוריה נכללות בנתוני ישראל.",
+          "confidence": "low",
+          "notes": "No reliable count was found. Missiles and drones crossed Syrian airspace in the spring, and debris fell inside the country. An earlier figure of 250 on this card had no source and was removed.",
+          "notesHe": "לא נמצא מספר מהימן. באביב חצו טילים וכטב״מים את שמי סוריה, ושברים נפלו בשטחה. המספר 250 שהופיע כאן קודם לא נשען על מקור, ולכן הוסר.",
           "sources": [
+            {
+              "name": "Enab Baladi (debris in Syria)",
+              "url": "https://english.enabbaladi.net/archives/2026/03/debris-from-israeli-iranian-escalation-hits-18-locations-in-syria/",
+              "date": null
+            },
             {
               "name": "Alma (Syria blocks border)",
               "url": "https://israel-alma.org/daily-report-second-iran-war-march-17-2026-1600/",
@@ -1426,26 +1645,41 @@
           "name": "Iraq",
           "role": "belligerent",
           "launched": {
-            "total": 1140,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
               "drones": null,
-              "rockets": 1140,
+              "rockets": null,
               "other": null
             }
           },
-          "targeted": 286,
-          "intercepted": 30,
-          "hits": 256,
+          "targeted": null,
+          "intercepted": null,
+          "hits": null,
           "casualties": {
             "military": 34,
             "civilian": 0
           },
-          "confidence": "medium",
-          "notes": "Continued Militia Activity + 400 Rockets at Kurdistan. Senior Kurdish official: 400 rockets and drones fired at Kurdistan Region in the last month (March 27). Airstrike killed 15 PMF fighters in Anbar including provincial commander (The National, March 24). 7 Arash-4 rockets launched from Iraqi Rabi'a toward US base in NE Syria (New Arab/Xinhua, March 24). Kata'ib Hezbollah extended its 5-day suspension of operations targeting the US Embassy (The National, March 23). Coalition struck PMF 6th, 30th, and 31st Brigades in Nineveh and Salahuddin on March 19, killing at least 2 PMF fighters (Al Jazeera/Xinhua). Islamic Resistance in Iraq has claimed 300+ attack operations since Feb 28 (Soufan Center, March 16). March 17: Most intense attack on US Embassy in Baghdad — 5+ drones + rockets at Green Zone; C-RAM intercepted 2, 1 struck inside compound (USNews). ~1,140 individual projectiles launched from Iraqi soil.",
-          "notesHe": "פעילות מיליציות נמשכת + 400 רקטות לכורדיסטן. גורם בכיר כורדי: 400 רקטות וכטב״מים שוגרו לחבל כורדיסטן בחודש האחרון (27 במרץ). תקיפה אווירית הרגה 15 לוחמי PMF באנבאר כולל מפקד מחוזי (The National, 24 במרץ). 7 רקטות ארש-4 שוגרו מרביעה העיראקית לעבר בסיס ארה״ב בצפון-מזרח סוריה (New Arab/Xinhua, 24 במרץ). כתאאיב חיזבאללה האריכה את ההשעיה בת 5 הימים של המבצעים נגד שגרירות ארה״ב (The National, 23 במרץ). הקואליציה תקפה את חטיבות 6, 30 ו-31 של PMF בנינווה ובצלאח א-דין ב-19 במרץ, והרגה לפחות 2 לוחמי PMF (אל-ג׳זירה/Xinhua). ההתנגדות האסלאמית בעיראק טוענת ל-300+ מבצעי תקיפה מ-28 בפברואר (Soufan Center, 16 במרץ). 17 במרץ: המתקפה העזה ביותר על שגרירות ארה״ב בבגדאד — 5+ כטב״מים ורקטות לאזור הירוק; C-RAM יירט 2, אחד פגע בתוך המתחם (USNews). כ-1,140 טילים, רקטות וכטב״מים שוגרו משטח עיראק.",
+          "confidence": "low",
+          "notes": "The US counted more than 600 attacks on its facilities in Iraq from February through April. Rudaw counted 983 drones and missiles aimed at the Kurdistan Region by August 31. The two counts overlap and should not be added. The US and Saudi Arabia struck militia targets in Iraq in late July.",
+          "notesHe": "ארה״ב מסרה שמתקניה בעיראק הותקפו יותר מ-600 פעם מפברואר עד אפריל. רשת רודאו מנתה 983 כטב״מים וטילים לעבר חבל כורדיסטן עד 31 באוגוסט. שתי הספירות חופפות ואין לחבר ביניהן. ארה״ב וסעודיה תקפו יעדי מיליציות בעיראק בסוף יולי.",
           "sources": [
+            {
+              "name": "The National (600 attacks on US facilities in Iraq)",
+              "url": "https://www.thenationalnews.com/news/us/2026/05/06/us-facilities-in-iraq-have-been-hit-more-than-600-times-since-war-with-iran-started/",
+              "date": "2026-05-06"
+            },
+            {
+              "name": "Rudaw via W. van Wilgenburg (983 at Kurdistan)",
+              "url": "https://wladimirvanwilgenburg.substack.com/p/kurdistan-region-targeted-by-983",
+              "date": "2026-09-05"
+            },
+            {
+              "name": "Wikipedia (2026 Iran war)",
+              "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+              "date": "2026-12-23"
+            },
             {
               "name": "The National (400 rockets at Kurdistan, rein in militias, Mar 27)",
               "url": "https://www.thenationalnews.com/news/mena/2026/03/27/iraq-must-reign-in-iran-backed-militias-or-risk-regional-isolation-say-officials/",
@@ -1468,7 +1702,7 @@
           "name": "Cyprus",
           "role": "impacted",
           "launched": {
-            "total": 0,
+            "total": null,
             "breakdown": {
               "ballisticMissiles": null,
               "cruiseMissiles": null,
@@ -1484,9 +1718,9 @@
             "military": 0,
             "civilian": 0
           },
-          "confidence": "high",
-          "notes": "NATO Deterrence Holding. No new attacks since March 4 — 25 days of quiet. March 13 false alarm at Akrotiri (radar misidentified heat signature, lockdown lifted in 15 min). Shahed drone struck RAF Akrotiri hangar on March 1 (first attack on European territory), 4 more drones intercepted (2 British, 2 Greek F-16s). Attribution: Hezbollah blamed by Cypriot/Lebanese officials; UK said \"not launched from Iran.\" Massive multinational buildup: UK F-35Bs + HMS Dragon, Greek frigates + F-16s, French carrier Charles de Gaulle, Italian/Dutch/Spanish naval forces. Cyprus pushing for NATO membership.",
-          "notesHe": "ההרתעה של נאט״ו נשמרת. אין תקיפות חדשות מאז 4 במרץ — 25 ימי שקט. אזעקת שווא ב-13 במרץ באקרוטירי (מכ״ם זיהה בטעות חתימת חום, הכוננות הורדה תוך 15 דקות). כטב״ם שאהד פגע באנגר בסיס אקרוטירי ב-1 במרץ (התקיפה הראשונה על שטח אירופי), 4 כטב״מים נוספים יורטו (2 בריטיים, 2 F-16 יווניים). ייחוס: חיזבאללה הואשמה על ידי גורמי קפריסין/לבנון; בריטניה אמרה ״לא שוגר מאיראן.״ הצטברות כוחות רב-לאומית מסיבית: מטוסי F-35B בריטיים + HMS Dragon, פריגטות יווניות + F-16, נושאת המטוסים הצרפתית שארל דה-גול, כוחות ימיים איטלקיים/הולנדיים/ספרדיים. קפריסין דוחפת לחברות בנאט״ו.",
+          "confidence": "medium",
+          "notes": "A drone hit RAF Akrotiri on March 1, and at least four more were reportedly intercepted by March 4. No confirmed later hit was found.",
+          "notesHe": "כטב״ם פגע בבסיס חיל האוויר הבריטי באקרוטירי ב-1 במרץ, ולפי דיווחים לפחות ארבעה נוספים יורטו עד 4 במרץ. לא נמצאה פגיעה מאושרת מאוחרת יותר.",
           "sources": [
             {
               "name": "LWJ (attribution to Hezbollah)",
@@ -1503,127 +1737,26 @@
               "url": "https://www.defensenews.com/global/europe/2026/03/03/greece-deploys-warships-jets-to-cyprus-after-drone-strikes-on-uk-air-base-akrotiri/",
               "date": "2026-03-03"
             }
+          ],
+          "figuresAsOf": [
+            "2026-03-04"
+          ],
+          "atLeast": [
+            "targeted",
+            "intercepted"
           ]
         }
       ]
     },
-    "lastUpdated": "2026-04-05T11:53:25.615Z",
+    "lastUpdated": "2026-12-24T16:56:50.276Z",
     "stale": true
   },
   "vitals": {
     "vitals": {
       "internet": 95,
-      "cellular": 41,
-      "lastUpdate": "2026-12-24T16:30:14.446Z",
+      "cellular": 34,
+      "lastUpdate": "2026-12-24T21:00:15.784Z",
       "internetHistory": [
-        {
-          "t": "2026-12-23T16:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-23T16:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-23T16:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-23T17:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-23T17:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-23T17:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-23T17:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T17:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T17:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T18:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T18:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T18:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T18:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T18:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T18:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T19:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T19:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T19:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T19:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T19:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T19:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T20:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T20:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-23T20:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T20:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T20:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-23T20:50:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-23T21:00:00.000Z",
           "v": 95
@@ -2087,29 +2220,117 @@
         {
           "t": "2026-12-24T16:10:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-24T16:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T16:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T16:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T16:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T17:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T18:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T18:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T18:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-24T18:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T18:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T18:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-24T19:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T19:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T19:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T19:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T19:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T19:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-24T20:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T20:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T20:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T20:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-24T20:40:00.000Z",
+          "v": 95
         }
       ],
       "cellularHistory": [
-        {
-          "t": "2026-12-23T17:00:00Z",
-          "v": 37
-        },
-        {
-          "t": "2026-12-23T18:00:00Z",
-          "v": 34
-        },
-        {
-          "t": "2026-12-23T19:00:00Z",
-          "v": 32
-        },
-        {
-          "t": "2026-12-23T20:00:00Z",
-          "v": 34
-        },
-        {
-          "t": "2026-12-23T21:00:00Z",
-          "v": 36
-        },
         {
           "t": "2026-12-23T22:00:00Z",
           "v": 39
@@ -2177,68 +2398,41 @@
         {
           "t": "2026-12-24T14:00:00Z",
           "v": 41
+        },
+        {
+          "t": "2026-12-24T15:00:00Z",
+          "v": 40
+        },
+        {
+          "t": "2026-12-24T16:00:00Z",
+          "v": 39
+        },
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "v": 38
+        },
+        {
+          "t": "2026-12-24T18:00:00Z",
+          "v": 35
+        },
+        {
+          "t": "2026-12-24T19:00:00Z",
+          "v": 34
         }
       ]
     },
-    "lastUpdated": "2026-12-24T16:30:14.446Z"
+    "lastUpdated": "2026-12-24T21:00:15.784Z"
   },
   "developments": [
     {
-      "id": "iranstrike-c7a2f1e3",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-23T16:44:09Z",
-      "title": "IranStrike event",
-      "description": "Iran reportedly struck 7+ tankers in Gulf; unconfirmed attacks off Basra, UAE, Oman coasts",
-      "category": "other",
-      "severity": "high",
-      "attacker": "iran",
-      "attacker_label": "Iran",
-      "attacker_color": "#16a34a",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "iran reportedly struck 7+ tankers in gulf;",
-      "location": "Basra",
-      "country": "Iraq",
-      "latitude": 30.5085,
-      "longitude": 47.7804,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "basra",
-      "geocode_confidence": "high",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "c7a2f1e3",
-        "text": "Iran reportedly struck 7+ tankers in Gulf; unconfirmed attacks off Basra, UAE, Oman coasts",
-        "textHe": "איראן תקפה כביכול 7+ טנקרים במפרץ; התקפות לא מאושרות ליד בסרה וחופי איחוד האמירויות וויה",
-        "severity": "high",
-        "timestamp": "2026-12-23T16:44:09+00:00",
-        "entityIds": [
-          "IRN",
-          "IRQ",
-          "ARE",
-          "OMN"
-        ],
-        "eventIds": [
-          "73li1nuluu80",
-          "3q40cysz1ta00"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-d4b8e9c2",
+      "id": "iranstrike-7be41d6a",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-24T09:30:52Z",
       "title": "IranStrike event",
-      "description": "Massive fire at Saudi Ghawar oil facility; possibly linked to Houthi attack",
+      "description": "Satellite detects fire at Shegdum gas plant, Saudi; Houthi link unconfirmed",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2259,9 +2453,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "d4b8e9c2",
-        "text": "Massive fire at Saudi Ghawar oil facility; possibly linked to Houthi attack",
-        "textHe": "שריפה거대ה בביצת גוואר של סעודיה; אולי קשורה להתקפת חוסיים",
+        "id": "7be41d6a",
+        "text": "Satellite detects fire at Shegdum gas plant, Saudi; Houthi link unconfirmed",
+        "textHe": "לוויין מזהה שריפה במתקן הגז שגדום, סעודיה; קשר לחות'ים לא מאומת",
         "severity": "high",
         "timestamp": "2026-12-24T09:30:52+00:00",
         "entityIds": [
@@ -2275,59 +2469,14 @@
       }
     },
     {
-      "id": "iranstrike-a1f6b3d9",
+      "id": "iranstrike-a1f3c902",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-24T08:31:23Z",
+      "date": "2026-12-24T19:06:01Z",
       "title": "IranStrike event",
-      "description": "IDF strikes Hezbollah targets in southern Lebanon; one operative killed near Bekaa",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf strikes hezbollah targets in southern lebanon;",
-      "location": "Lebanon",
-      "country": "Lebanon",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "a1f6b3d9",
-        "text": "IDF strikes Hezbollah targets in southern Lebanon; one operative killed near Bekaa",
-        "textHe": "צה\"ל תקף מטרות חזבאללה בדרום לבנון; מחבל אחד נהרג ליד בקעה",
-        "severity": "medium",
-        "timestamp": "2026-12-24T08:31:23+00:00",
-        "entityIds": [
-          "ISR",
-          "LBN"
-        ],
-        "eventIds": [
-          "83ao0x6u0bc0",
-          "nv5mqjhay5c0"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-e5c2a8f4",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-23T17:38:17Z",
-      "title": "IranStrike event",
-      "description": "Iran threatens Iraqi oil transit; Kata'ib Hezbollah commander killed in prior strike",
+      "description": "Unconfirmed reports: airstrike hits two vehicles in Jurf al-Sakhar, 6 killed",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2336,8 +2485,8 @@
       "attacker_confidence": "none",
       "attacker_method": "none",
       "attacker_evidence": "",
-      "location": "Iran",
-      "country": "Iran",
+      "location": "",
+      "country": "",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2348,31 +2497,116 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "e5c2a8f4",
-        "text": "Iran threatens Iraqi oil transit; Kata'ib Hezbollah commander killed in prior strike",
-        "textHe": "איראן מאיימת על תחזוקת הנפט העיראקי; מפקד קטא'ב חזבאללה נהרג בתקיפה קודמת",
+        "id": "a1f3c902",
+        "text": "Unconfirmed reports: airstrike hits two vehicles in Jurf al-Sakhar, 6 killed",
+        "textHe": "דיווחים לא מאושרים: תקיפה אווירית פגעה בשני כלי רכב בג'רף אל-סח'ר, 6 נהרגו",
         "severity": "medium",
-        "timestamp": "2026-12-23T17:38:17+00:00",
+        "timestamp": "2026-12-24T19:06:01+00:00",
         "entityIds": [
-          "IRN",
           "IRQ"
         ],
         "eventIds": [
-          "y18omreilyo0",
-          "1m250bsihdxc0"
+          "2xb4iq5lgb200"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-b9d1c6e7",
+      "id": "iranstrike-3c9d0e5f",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-24T08:31:23Z",
+      "title": "IranStrike event",
+      "description": "IDF jets strike Nabatieh al-Fawqa and Kfar Tebnit in southern Lebanon",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "idf jets strike nabatieh al-fawqa and kfar tebnit in southern leb",
+      "location": "Nabatieh",
+      "country": "Lebanon",
+      "latitude": 33.3772,
+      "longitude": 35.4838,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "nabatieh",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3c9d0e5f",
+        "text": "IDF jets strike Nabatieh al-Fawqa and Kfar Tebnit in southern Lebanon",
+        "textHe": "מטוסי קרב ישראליים תקפו בנבטיה אל-פוקא ובכפר תבנית שבדרום לבנון",
+        "severity": "medium",
+        "timestamp": "2026-12-24T08:31:23+00:00",
+        "entityIds": [
+          "ISR",
+          "LBN"
+        ],
+        "eventIds": [
+          "83ao0x6u0bc0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-e82b7a14",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-24T02:24:10Z",
+      "title": "IranStrike event",
+      "description": "Houthis claim most high ground on Jabal Sabir in Taiz; PLC forces retreat",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "e82b7a14",
+        "text": "Houthis claim most high ground on Jabal Sabir in Taiz; PLC forces retreat",
+        "textHe": "החות'ים טוענים לשליטה בפסגות ג'בל סבר בתעז; כוחות הממשלה נסוגים",
+        "severity": "medium",
+        "timestamp": "2026-12-24T02:24:10+00:00",
+        "entityIds": [
+          "YEM"
+        ],
+        "eventIds": [
+          "1iuah47zoyf40"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-5f0d6c3b",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-24T13:34:38Z",
       "title": "IranStrike event",
-      "description": "Iran's military reveals mass FPV drone production; equipped to regular units and proxies",
+      "description": "Iran state media claims mass production lines for FPV drones",
       "category": "other",
       "severity": "low",
       "attacker": "unknown",
@@ -2393,9 +2627,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "b9d1c6e7",
-        "text": "Iran's military reveals mass FPV drone production; equipped to regular units and proxies",
-        "textHe": "הצבא האיראני חושף הייצור המסיבי של מזל\"ט FPV; מצויידות יחידות רגילות ופרוקסיות",
+        "id": "5f0d6c3b",
+        "text": "Iran state media claims mass production lines for FPV drones",
+        "textHe": "כלי התקשורת הממלכתי של איראן: קווי ייצור המוני לרחפנים מסוג FPV",
         "severity": "low",
         "timestamp": "2026-12-24T13:34:38+00:00",
         "entityIds": [
@@ -2409,6 +2643,50 @@
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-2xb4iq5lgb200",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135847",
+      "date": "2026-12-24T19:06:01Z",
+      "title": "IranStrike event",
+      "description": "Unofficial reports say an airstrike hit two vehicles in Jurf al-Sakhar, Iraq, killing 6, with the vehicles linked to Kataib Hezbollah Iraq; attacker unconfirmed",
+      "category": "airstrike",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iraq",
+      "country": "Iraq",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2xb4iq5lgb200",
+        "timestamp": "2026-12-24T19:06:01+00:00",
+        "location": "IRQ",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Unofficial reports say an airstrike hit two vehicles in Jurf al-Sakhar, Iraq, killing 6, with the vehicles linked to Kataib Hezbollah Iraq; attacker unconfirmed",
+        "descriptionHe": "דיווחים לא רשמיים על תקיפה מהאוויר בשני כלי רכב בג'רף א-צח'ר שבעיראק, 6 הרוגים, הכלים מקושרים לגדודי חזבאללה עיראק, התוקף לא אושר",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135847"
+      }
+    },
     {
       "id": "iranstrike-zz6wcz5lhj40",
       "source": "IranStrike",
