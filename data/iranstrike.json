@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:02:27Z",
+  "generated_at": "2026-12-25T16:37:01Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,38 +52,38 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 97,
-    "feed_event_records": 97,
-    "normalized_events": 2349,
-    "map_visualizable_events": 325,
-    "non_mappable_events": 2024,
+    "events_endpoint_records": 101,
+    "feed_event_records": 101,
+    "normalized_events": 2353,
+    "map_visualizable_events": 326,
+    "non_mappable_events": 2027,
     "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2349,
+      "total_events": 2353,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-25T04:07:48Z",
-      "geocoded_events": 325,
-      "geocoded_share": 13.8,
+      "latest_event_date": "2026-12-25T16:26:37Z",
+      "geocoded_events": 326,
+      "geocoded_share": 13.9,
       "top_category": "infrastructure",
       "top_location": "Unknown",
       "top_country": "Unknown"
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 52,
-        "previous": 42,
-        "delta": 10,
-        "percent_change": 23.8,
-        "direction": "increase"
+        "current": 50,
+        "previous": 44,
+        "delta": 6,
+        "percent_change": 13.6,
+        "direction": "stable"
       },
       "latest_30_days": {
-        "current": 234,
-        "previous": 278,
-        "delta": -44,
-        "percent_change": -15.8,
+        "current": 230,
+        "previous": 280,
+        "delta": -50,
+        "percent_change": -17.9,
         "direction": "decrease"
       }
     },
@@ -806,31 +806,31 @@
       },
       {
         "date": "2026-12-25",
-        "count": 1
+        "count": 5
       }
     ],
     "category_counts": {
-      "infrastructure": 729,
+      "infrastructure": 730,
       "missile": 490,
       "strike": 320,
-      "drone": 279,
+      "drone": 280,
       "airstrike": 160,
       "movement": 148,
-      "ground": 91,
-      "explosion": 86,
+      "ground": 92,
+      "explosion": 87,
       "alert": 26,
       "defense": 13,
       "political": 6,
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1241,
+      "medium": 1244,
       "high": 689,
-      "low": 405,
+      "low": 406,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1591,
+      "unknown": 1595,
       "iran": 467,
       "israel": 247,
       "usa": 44
@@ -846,7 +846,7 @@
       },
       {
         "name": "Lebanon",
-        "count": 148
+        "count": 150
       },
       {
         "name": "Jordan",
@@ -854,7 +854,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 118
+        "count": 119
       },
       {
         "name": "Syria",
@@ -893,7 +893,7 @@
         "count": 23
       },
       {
-        "name": "Basra",
+        "name": "Beirut",
         "count": 14
       }
     ],
@@ -908,7 +908,7 @@
       },
       {
         "name": "Lebanon",
-        "count": 195
+        "count": 198
       },
       {
         "name": "Jordan",
@@ -916,7 +916,7 @@
       },
       {
         "name": "Persian Gulf",
-        "count": 118
+        "count": 119
       },
       {
         "name": "Iraq",
@@ -945,33 +945,34 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11667,
+    "totalCount": 11671,
     "spotlight": {
       "event": {
-        "id": "18m3arfmgnc00",
-        "timestamp": "2026-12-24T09:30:52+00:00",
-        "location": "SAU",
+        "id": "1lns141fqpa80",
+        "timestamp": "2026-12-25T16:26:37+00:00",
+        "location": "LBN",
+        "origin": "ISR",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "high",
-        "description": "FIRMS satellite detects massive fire at Shegdum Gas Plant in Ghawar oil field, eastern Saudi Arabia (~340MW FRP); possibly linked to Houthi attack after sirens in Eastern Province, unconfirmed",
-        "descriptionHe": "לוויין FIRMS זיהה שריפה עצומה במתקן הגז שגדום בשדה הנפט הגוואר, מזרח ערב הסעודית (כ-340MW FRP); אולי קשורה להתקפה של החות'ים לאחר צפירות במחוז המזרחי, לא מאושר",
-        "source": "CIG_telegram",
-        "sourceUrl": "https://t.me/CIG_telegram/88861"
+        "type": "strike",
+        "severity": "medium",
+        "description": "Footage documents mountainside rupture from two large IDF controlled detonations in Wadi Zabqin, southern Lebanon, the previous night",
+        "descriptionHe": "דרום לבנון: תיעוד השבר בצלע ההר שיצרו שני הפיצוצים היזומים הגדולים של צה\"ל אמש בואדי זבקין",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135884"
       },
-      "headline": "Satellite detects fire at Shegdum gas plant, Saudi Arabia; cause unconfirmed",
-      "headlineHe": "לא מאושר: לוויין מזהה שריפה במתקן הגז שגדום בסעודיה; הסיבה טרם אושרה",
-      "summary": "FIRMS data puts the fire at about 340MW fire radiative power in the Ghawar field, and sirens were reported in Saudi Arabia's Eastern Province, but a possible Houthi link remains unconfirmed.",
-      "summaryHe": "נתוני FIRMS מעריכים את עוצמת השריפה בכ-340 מגה-וואט בשדה הגוואר, ודווח על אזעקות במחוז המזרחי של סעודיה, אך קישור אפשרי לחות'ים טרם אושר.",
-      "pickedAt": "2026-12-25T08:45:26.939Z",
-      "state": "TODAY"
+      "headline": "Footage Shows Mountainside Rupture From IDF Detonations in Southern Lebanon",
+      "headlineHe": "צילומים מתעדים קריעת הר מפיצוצים מבוקרים של צה״ל בדרום לבנון",
+      "summary": "According to the footage, the two large detonations took place the previous night in Wadi Zabqin.",
+      "summaryHe": "לפי הצילומים, שני הפיצוצים הגדולים התרחשו בלילה הקודם בוואדי זבקין.",
+      "pickedAt": "2026-12-25T16:30:26.851Z",
+      "state": "SPOTLIGHT"
     },
-    "lastUpdated": "2026-12-25T09:00:17.706Z",
+    "lastUpdated": "2026-12-25T16:36:17.435Z",
     "stale": false,
-    "viewerCount": 0,
+    "viewerCount": 5,
     "ceasefire": false
   },
   "summary": {
@@ -1753,178 +1754,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 95,
-      "cellular": 41,
-      "lastUpdate": "2026-12-25T09:00:15.776Z",
+      "internet": 96,
+      "cellular": 43,
+      "lastUpdate": "2026-12-25T16:00:14.058Z",
       "internetHistory": [
-        {
-          "t": "2026-12-24T09:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T09:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T09:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T09:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T09:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T09:50:00.000Z",
-          "v": 87
-        },
-        {
-          "t": "2026-12-24T10:00:00.000Z",
-          "v": 91
-        },
-        {
-          "t": "2026-12-24T10:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T10:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T10:30:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T10:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T10:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T11:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T11:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T11:20:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T11:30:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T11:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T11:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T12:00:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T12:10:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T12:20:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T12:30:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T12:40:00.000Z",
-          "v": 92
-        },
-        {
-          "t": "2026-12-24T12:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:00:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:10:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:20:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:30:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:40:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T13:50:00.000Z",
-          "v": 93
-        },
-        {
-          "t": "2026-12-24T14:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-24T14:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-24T14:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-24T14:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-24T14:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T14:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-24T15:50:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-24T16:00:00.000Z",
           "v": 95
@@ -2328,37 +2161,177 @@
         {
           "t": "2026-12-25T08:40:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-25T08:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T09:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T10:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T11:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T12:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T12:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T12:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T12:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T12:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T12:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T13:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T13:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T13:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T13:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T13:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T13:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T14:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T14:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T14:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T14:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-25T14:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T14:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T15:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T15:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T15:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T15:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-25T15:40:00.000Z",
+          "v": 96
         }
       ],
       "cellularHistory": [
-        {
-          "t": "2026-12-24T10:00:00Z",
-          "v": 34
-        },
-        {
-          "t": "2026-12-24T11:00:00Z",
-          "v": 34
-        },
-        {
-          "t": "2026-12-24T12:00:00Z",
-          "v": 35
-        },
-        {
-          "t": "2026-12-24T13:00:00Z",
-          "v": 38
-        },
-        {
-          "t": "2026-12-24T14:00:00Z",
-          "v": 41
-        },
-        {
-          "t": "2026-12-24T15:00:00Z",
-          "v": 40
-        },
-        {
-          "t": "2026-12-24T16:00:00Z",
-          "v": 39
-        },
         {
           "t": "2026-12-24T17:00:00Z",
           "v": 38
@@ -2418,65 +2391,49 @@
         {
           "t": "2026-12-25T07:00:00Z",
           "v": 41
+        },
+        {
+          "t": "2026-12-25T08:00:00Z",
+          "v": 41
+        },
+        {
+          "t": "2026-12-25T09:00:00Z",
+          "v": 40
+        },
+        {
+          "t": "2026-12-25T10:00:00Z",
+          "v": 38
+        },
+        {
+          "t": "2026-12-25T11:00:00Z",
+          "v": 37
+        },
+        {
+          "t": "2026-12-25T12:00:00Z",
+          "v": 39
+        },
+        {
+          "t": "2026-12-25T13:00:00Z",
+          "v": 41
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "v": 43
         }
       ]
     },
-    "lastUpdated": "2026-12-25T09:00:15.776Z"
+    "lastUpdated": "2026-12-25T16:00:14.058Z"
   },
   "developments": [
     {
-      "id": "iranstrike-a3f81c0e",
+      "id": "iranstrike-a3f81c20",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-24T09:30:52Z",
+      "date": "2026-12-25T16:26:37Z",
       "title": "IranStrike event",
-      "description": "FIRMS detects major fire at Shegdum gas plant, Ghawar field; cause unconfirmed",
-      "category": "other",
-      "severity": "high",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "a3f81c0e",
-        "text": "FIRMS detects major fire at Shegdum gas plant, Ghawar field; cause unconfirmed",
-        "textHe": "לא מאושר: לווייני FIRMS זיהו שריפה גדולה במתקן הגז שגדום, שדה גוואר; הסיבה לא אושרה",
-        "severity": "high",
-        "timestamp": "2026-12-24T09:30:52+00:00",
-        "entityIds": [
-          "SAU",
-          "YEM"
-        ],
-        "eventIds": [
-          "18m3arfmgnc00"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-7b2d94e1",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-24T19:06:01Z",
-      "title": "IranStrike event",
-      "description": "Unofficial reports: airstrike on two vehicles in Jurf al-Sakhar kills 6",
+      "description": "IDF demolishes 5 Hezbollah tunnels in Wadi Zabqin, southern Lebanon; footage shows blasts",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2485,8 +2442,8 @@
       "attacker_confidence": "none",
       "attacker_method": "none",
       "attacker_evidence": "",
-      "location": "",
-      "country": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2497,9 +2454,98 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "7b2d94e1",
-        "text": "Unofficial reports: airstrike on two vehicles in Jurf al-Sakhar kills 6",
-        "textHe": "דיווחים לא רשמיים: תקיפה אווירית על שני כלי רכב בג'רף אל-סכר, 6 הרוגים",
+        "id": "a3f81c20",
+        "text": "IDF demolishes 5 Hezbollah tunnels in Wadi Zabqin, southern Lebanon; footage shows blasts",
+        "textHe": "צה\"ל הרס 5 מנהרות של חיזבאללה בוואדי זבקין שבדרום לבנון",
+        "severity": "medium",
+        "timestamp": "2026-12-25T16:26:37+00:00",
+        "entityIds": [
+          "ISR",
+          "LBN"
+        ],
+        "eventIds": [
+          "1lns141fqpa80",
+          "36udxpbixl400"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-7b2e94d1",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-25T15:17:35Z",
+      "title": "IranStrike event",
+      "description": "Lebanese paper reports US warned Aoun it would strike Hezbollah if it seizes West Beirut",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "7b2e94d1",
+        "text": "Lebanese paper reports US warned Aoun it would strike Hezbollah if it seizes West Beirut",
+        "textHe": "ארה\"ב הזהירה את עון: תתקוף את חיזבאללה אם ינסה להשתלט על מערב ביירות",
+        "severity": "medium",
+        "timestamp": "2026-12-25T15:17:35+00:00",
+        "entityIds": [
+          "USA",
+          "LBN"
+        ],
+        "eventIds": [
+          "ppggl6wliy80"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-c59d08fa",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-24T19:06:01Z",
+      "title": "IranStrike event",
+      "description": "Unconfirmed: airstrike hits two vehicles in Jurf al-Sakhar, Iraq; 6 reportedly killed",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iraq",
+      "country": "Iraq",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "c59d08fa",
+        "text": "Unconfirmed: airstrike hits two vehicles in Jurf al-Sakhar, Iraq; 6 reportedly killed",
+        "textHe": "לא מאומת: תקיפה אווירית פגעה בשני רכבים בג'רף אל-סח'ר שבעיראק, 6 נהרגו",
         "severity": "medium",
         "timestamp": "2026-12-24T19:06:01+00:00",
         "entityIds": [
@@ -2512,58 +2558,14 @@
       }
     },
     {
-      "id": "iranstrike-c05e6f3a",
+      "id": "iranstrike-e relation4a1",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-24T08:31:23Z",
+      "date": "2026-12-25T12:31:57Z",
       "title": "IranStrike event",
-      "description": "IDF jets strike Nabatieh al-Fawqa and Kfar Tebnit in southern Lebanon",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf jets strike nabatieh al-fawqa and kfar tebnit in southern leb",
-      "location": "Nabatieh",
-      "country": "Lebanon",
-      "latitude": 33.3772,
-      "longitude": 35.4838,
-      "map_visualizable": true,
-      "geocode_method": "whitelist_text_match",
-      "geocode_match": "nabatieh",
-      "geocode_confidence": "high",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "c05e6f3a",
-        "text": "IDF jets strike Nabatieh al-Fawqa and Kfar Tebnit in southern Lebanon",
-        "textHe": "מטוסי קרב ישראליים תקפו בנבטיה אל-פוקא ובכפר תבנית שבדרום לבנון",
-        "severity": "medium",
-        "timestamp": "2026-12-24T08:31:23+00:00",
-        "entityIds": [
-          "ISR",
-          "LBN"
-        ],
-        "eventIds": [
-          "83ao0x6u0bc0"
-        ],
-        "sourceCount": 1
-      }
-    },
-    {
-      "id": "iranstrike-91d4a8b7",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-24T13:34:38Z",
-      "title": "IranStrike event",
-      "description": "Iranian state media: army unveils FPV drone mass-production lines",
+      "description": "Unconfirmed: Iran reveals IRGC FPV drone production lines, Hormuz shipping threat",
       "category": "other",
       "severity": "low",
       "attacker": "unknown",
@@ -2572,8 +2574,8 @@
       "attacker_confidence": "none",
       "attacker_method": "none",
       "attacker_evidence": "",
-      "location": "Iran",
-      "country": "Iran",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2584,29 +2586,29 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "91d4a8b7",
-        "text": "Iranian state media: army unveils FPV drone mass-production lines",
-        "textHe": "כלי תקשורת ממלכתי באיראן: הצבא חשף קווי ייצור המוני לרחפנים מסוג FPV",
+        "id": "e relation4a1",
+        "text": "Unconfirmed: Iran reveals IRGC FPV drone production lines, Hormuz shipping threat",
+        "textHe": "לא מאומת: איראן חשפה קווי ייצור של רחפני FPV של משמרות המהפכה",
         "severity": "low",
-        "timestamp": "2026-12-24T13:34:38+00:00",
+        "timestamp": "2026-12-25T12:31:57+00:00",
         "entityIds": [
           "IRN"
         ],
         "eventIds": [
-          "zz6wcz5lhj40"
+          "ww0cb9nh3gg0"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-2e6f0c1d",
+      "id": "iranstrike-9d6f35b8",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-25T04:07:48Z",
       "title": "IranStrike event",
-      "description": "Unconfirmed: F-22s scrambled to track high-altitude object over Georgia",
+      "description": "Unconfirmed: F-22s scrambled to track high-speed object moving north over Georgia",
       "category": "other",
       "severity": "low",
       "attacker": "unknown",
@@ -2627,9 +2629,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "2e6f0c1d",
-        "text": "Unconfirmed: F-22s scrambled to track high-altitude object over Georgia",
-        "textHe": "לא מאושר: מטוסי F-22 הונעקו לעקוב אחר עצם במהירות גבוהה מעל ג'ורג'יה",
+        "id": "9d6f35b8",
+        "text": "Unconfirmed: F-22s scrambled to track high-speed object moving north over Georgia",
+        "textHe": "לא מאומת: מטוסי F-22 הוזנקו לעקוב אחר עצם מהיר בגובה רב מעל ג'ורג'יה",
         "severity": "low",
         "timestamp": "2026-12-25T04:07:48+00:00",
         "entityIds": [
@@ -2643,6 +2645,186 @@
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-1lns141fqpa80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135884",
+      "date": "2026-12-25T16:26:37Z",
+      "title": "IranStrike event",
+      "description": "Footage documents mountainside rupture from two large IDF controlled detonations in Wadi Zabqin, southern Lebanon, the previous night",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1lns141fqpa80",
+        "timestamp": "2026-12-25T16:26:37+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Footage documents mountainside rupture from two large IDF controlled detonations in Wadi Zabqin, southern Lebanon, the previous night",
+        "descriptionHe": "דרום לבנון: תיעוד השבר בצלע ההר שיצרו שני הפיצוצים היזומים הגדולים של צה\"ל אמש בואדי זבקין",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135884"
+      }
+    },
+    {
+      "id": "iranstrike-ppggl6wliy80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135883",
+      "date": "2026-12-25T15:17:35Z",
+      "title": "IranStrike event",
+      "description": "Lebanese paper An-Nahar reports US warned Lebanese President Joseph Aoun it would directly intervene and strike Hezbollah if the group attempts a May 7, 2008-style takeover of West Beirut or seizes state institutions",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "ppggl6wliy80",
+        "timestamp": "2026-12-25T15:17:35+00:00",
+        "location": "LBN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Lebanese paper An-Nahar reports US warned Lebanese President Joseph Aoun it would directly intervene and strike Hezbollah if the group attempts a May 7, 2008-style takeover of West Beirut or seizes state institutions",
+        "descriptionHe": "העיתון הלבנוני נדאא אל-וטן מדווח כי וושינגטון מסרה לנשיא לבנון ג'וזף עון כי תתערב ישירות ותתקוף את חזבאללה אם הארגון ינסה להשתלט על מערב ביירות או על מוסדות המדינה",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135883"
+      }
+    },
+    {
+      "id": "iranstrike-ww0cb9nh3gg0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135874",
+      "date": "2026-12-25T12:31:57Z",
+      "title": "IranStrike event",
+      "description": "Unconfirmed report: Iran reveals IRGC FPV attack drone production lines, drones resemble Hezbollah explosive drones, and could threaten shipping in Hormuz",
+      "category": "drone",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "low",
+      "attacker_method": "conflicting_or_weak_signal",
+      "attacker_evidence": "",
+      "location": "Persian Gulf",
+      "country": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "ww0cb9nh3gg0",
+        "timestamp": "2026-12-25T12:31:57+00:00",
+        "location": "IRN",
+        "origin": "IRN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Unconfirmed report: Iran reveals IRGC FPV attack drone production lines, drones resemble Hezbollah explosive drones, and could threaten shipping in Hormuz",
+        "descriptionHe": "חשיפת קווי ייצור של רחפני FPV איראניים המיוחסים למשמרות המהפכה, דומים לרחפני הנפץ של חיזבאללה, ואפשרות לאיום על כלי שיט בהורמוז",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135874"
+      }
+    },
+    {
+      "id": "iranstrike-36udxpbixl400",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135868",
+      "date": "2026-12-25T12:21:20Z",
+      "title": "IranStrike event",
+      "description": "IDF demolishes 5 underground Hezbollah tunnels in Wadi Zabkin, southern Lebanon, hundreds of meters long, including rest rooms, guard posts and ammunition pits",
+      "category": "ground",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Lebanon",
+      "country": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "36udxpbixl400",
+        "timestamp": "2026-12-25T12:21:20+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "IDF demolishes 5 underground Hezbollah tunnels in Wadi Zabkin, southern Lebanon, hundreds of meters long, including rest rooms, guard posts and ammunition pits",
+        "descriptionHe": "צה\"ל פוצץ 5 תוואים תת-קרקעיים של חיזבאללה בוואדי זבקין, דרום לבנון, באורך מאות מטרים, בהם חדרי שהייה, עמדות שמירה ובורות אמל\"ח",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135868"
+      }
+    },
     {
       "id": "iranstrike-1d4skf0qx2sg0",
       "source": "IranStrike",
@@ -109180,6 +109362,51 @@
     }
   ],
   "map_events": [
+    {
+      "id": "iranstrike-ppggl6wliy80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135883",
+      "date": "2026-12-25T15:17:35Z",
+      "title": "IranStrike event",
+      "description": "Lebanese paper An-Nahar reports US warned Lebanese President Joseph Aoun it would directly intervene and strike Hezbollah if the group attempts a May 7, 2008-style takeover of West Beirut or seizes state institutions",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "ppggl6wliy80",
+        "timestamp": "2026-12-25T15:17:35+00:00",
+        "location": "LBN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Lebanese paper An-Nahar reports US warned Lebanese President Joseph Aoun it would directly intervene and strike Hezbollah if the group attempts a May 7, 2008-style takeover of West Beirut or seizes state institutions",
+        "descriptionHe": "העיתון הלבנוני נדאא אל-וטן מדווח כי וושינגטון מסרה לנשיא לבנון ג'וזף עון כי תתערב ישירות ותתקוף את חזבאללה אם הארגון ינסה להשתלט על מערב ביירות או על מוסדות המדינה",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/135883"
+      }
+    },
     {
       "id": "iranstrike-83ao0x6u0bc0",
       "source": "IranStrike",
