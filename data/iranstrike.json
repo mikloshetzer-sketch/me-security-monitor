@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:48:18Z",
+  "generated_at": "2026-12-26T08:40:49Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,19 +52,19 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 106,
-    "feed_event_records": 106,
-    "normalized_events": 2358,
+    "events_endpoint_records": 112,
+    "feed_event_records": 112,
+    "normalized_events": 2364,
     "map_visualizable_events": 326,
-    "non_mappable_events": 2032,
+    "non_mappable_events": 2038,
     "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2358,
+      "total_events": 2364,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-26T00:44:02Z",
+      "latest_event_date": "2026-12-26T05:14:20Z",
       "geocoded_events": 326,
       "geocoded_share": 13.8,
       "top_category": "infrastructure",
@@ -73,18 +73,18 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 55,
+        "current": 61,
         "previous": 44,
-        "delta": 11,
-        "percent_change": 25.0,
+        "delta": 17,
+        "percent_change": 38.6,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 230,
-        "previous": 274,
-        "delta": -44,
-        "percent_change": -16.1,
-        "direction": "decrease"
+        "current": 236,
+        "previous": 273,
+        "delta": -37,
+        "percent_change": -13.6,
+        "direction": "stable"
       }
     },
     "daily_trend": [
@@ -806,16 +806,16 @@
       },
       {
         "date": "2026-12-26",
-        "count": 2
+        "count": 8
       }
     ],
     "category_counts": {
-      "infrastructure": 731,
-      "missile": 490,
+      "infrastructure": 733,
+      "missile": 491,
       "strike": 320,
       "drone": 280,
       "airstrike": 160,
-      "movement": 151,
+      "movement": 154,
       "ground": 93,
       "explosion": 87,
       "alert": 26,
@@ -824,13 +824,13 @@
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1246,
+      "medium": 1249,
       "high": 690,
-      "low": 408,
+      "low": 411,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1600,
+      "unknown": 1606,
       "iran": 467,
       "israel": 247,
       "usa": 44
@@ -838,7 +838,7 @@
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 882
+        "count": 888
       },
       {
         "name": "Iran",
@@ -900,7 +900,7 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 882
+        "count": 888
       },
       {
         "name": "Iran",
@@ -945,32 +945,38 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11676,
+    "totalCount": 11682,
     "spotlight": {
       "event": {
-        "id": "1sckzs7vmwao0",
-        "timestamp": "2026-12-25T20:17:33+00:00",
-        "location": "KWT",
-        "origin": "IRQ",
+        "id": "ve6fukixxk00",
+        "timestamp": "2026-12-26T02:34:48+00:00",
+        "location": "YEM",
+        "origin": "YEM",
         "coordinates": [
           0,
           0
         ],
-        "type": "report",
-        "severity": "high",
-        "description": "Kata'ib Hezbollah announces it is targeting a U.S. base in Kuwait in retaliation for recent U.S. strikes on the group; likely Ali Al-Salem Air Base, unconfirmed",
-        "descriptionHe": "קטאיב חיזבאללה מודיע על כוונה לתקוף בסיס אמריקאי בכווית בתגובה לתקיפות אמריקאיות אחרונות נגד הארגון; ככל הנראה מדובר בבסיס עלי אל-סאלם, לא מאומת",
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthi forces fire at least 2 short-range ballistic missiles at Saudi-backed forces' positions in Taiz",
+        "descriptionHe": "כוחות החות'ים שיגרו לפחות שני טילים בליסטיים קצרי טווח לעבר עמדות הכוחות הנתמכים בסעודיה בעיר תעז",
         "source": "CIG_telegram",
-        "sourceUrl": "https://t.me/CIG_telegram/88912"
+        "weapons": [
+          {
+            "type": "ballistic_missile",
+            "count": 2
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/88932"
       },
-      "headline": "Kata'ib Hezbollah announces it is targeting a U.S. base in Kuwait",
-      "headlineHe": "כתאיב חזבאללה מודיע כי הוא מכוון לבסיס אמריקאי בכווית",
-      "summary": "The group says the targeting is retaliation for recent U.S. strikes on it; the base is likely Ali Al-Salem Air Base, but this is unconfirmed.",
-      "summaryHe": "הארגון אומר שהמטרה היא תגמול על תקיפות אחרונות של ארצות הברית נגדו; הבסיס המותקף כנראה הוא בסיס אל-סאלם האווירי, אך הדבר לא אומת.",
-      "pickedAt": "2026-12-26T01:00:26.526Z",
+      "headline": "Houthi forces fire two short-range ballistic missiles at Saudi-backed positions in Taiz",
+      "headlineHe": "כוחות החות'ים ירו שני טילים בליסטיים קצרי טווח לעבר עמדות הכוחות הנתמכים בידי סעודיה בתעיז",
+      "summary": "The attack comes as Houthi forces push into Taiz, where reports say they have seized Jabal Sabr overlooking the city of about 1.5 million.",
+      "summaryHe": "התקיפה מגיעה בזמן שכוחות החות'ים מתקדמים בתעיז, שם לפי הדיווחים השתלטו על ג'בל סבר המשקיף על העיר שמונה כ-1.5 מיליון תושבים.",
+      "pickedAt": "2026-12-26T05:15:26.848Z",
       "state": "TODAY"
     },
-    "lastUpdated": "2026-12-26T01:48:17.377Z",
+    "lastUpdated": "2026-12-26T08:33:17.563Z",
     "stale": false,
     "viewerCount": 1,
     "ceasefire": false
@@ -1754,178 +1760,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 95,
-      "cellular": 39,
-      "lastUpdate": "2026-12-26T01:30:14.513Z",
+      "internet": 93,
+      "cellular": 46,
+      "lastUpdate": "2026-12-26T08:30:19.351Z",
       "internetHistory": [
-        {
-          "t": "2026-12-25T01:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T01:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T01:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T02:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T02:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T02:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T02:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T02:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T02:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T03:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T03:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T03:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T03:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T03:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T03:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T04:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T05:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:20:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T06:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T07:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T07:10:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-25T07:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T07:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T07:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T07:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T08:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T08:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-25T08:20:00.000Z",
-          "v": 95
-        },
         {
           "t": "2026-12-25T08:30:00.000Z",
           "v": 95
@@ -2329,37 +2167,177 @@
         {
           "t": "2026-12-26T01:10:00.000Z",
           "v": 95
+        },
+        {
+          "t": "2026-12-26T01:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T01:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T01:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T01:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T02:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T02:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T02:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T02:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T02:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T02:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T03:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T03:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T03:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T03:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T03:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T03:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T04:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T04:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T04:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T04:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T04:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T04:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T05:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T06:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T06:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T06:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-26T06:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T06:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T06:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:10:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:20:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:30:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:40:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T07:50:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T08:00:00.000Z",
+          "v": 94
+        },
+        {
+          "t": "2026-12-26T08:10:00.000Z",
+          "v": 93
         }
       ],
       "cellularHistory": [
-        {
-          "t": "2026-12-25T02:00:00Z",
-          "v": 39
-        },
-        {
-          "t": "2026-12-25T03:00:00Z",
-          "v": 36
-        },
-        {
-          "t": "2026-12-25T04:00:00Z",
-          "v": 33
-        },
-        {
-          "t": "2026-12-25T05:00:00Z",
-          "v": 35
-        },
-        {
-          "t": "2026-12-25T06:00:00Z",
-          "v": 39
-        },
-        {
-          "t": "2026-12-25T07:00:00Z",
-          "v": 41
-        },
-        {
-          "t": "2026-12-25T08:00:00Z",
-          "v": 41
-        },
         {
           "t": "2026-12-25T09:00:00Z",
           "v": 40
@@ -2419,21 +2397,49 @@
         {
           "t": "2026-12-25T23:00:00Z",
           "v": 39
+        },
+        {
+          "t": "2026-12-26T00:00:00Z",
+          "v": 41
+        },
+        {
+          "t": "2026-12-26T01:00:00Z",
+          "v": 38
+        },
+        {
+          "t": "2026-12-26T02:00:00Z",
+          "v": 43
+        },
+        {
+          "t": "2026-12-26T03:00:00Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "v": 47
+        },
+        {
+          "t": "2026-12-26T05:00:00Z",
+          "v": 47
+        },
+        {
+          "t": "2026-12-26T06:00:00Z",
+          "v": 46
         }
       ]
     },
-    "lastUpdated": "2026-12-26T01:30:14.513Z"
+    "lastUpdated": "2026-12-26T08:30:19.351Z"
   },
   "developments": [
     {
-      "id": "iranstrike-a1f3c9e7",
+      "id": "iranstrike-a7f3c912",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-25T20:17:33Z",
+      "date": "2026-12-26T02:34:48Z",
       "title": "IranStrike event",
-      "description": "Unconfirmed: Kata'ib Hezbollah claims it targeted a US base in Kuwait",
+      "description": "Houthis seize Jabal Sabr, push into Taiz; 2 ballistic missiles fired at govt forces",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2454,11 +2460,59 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a1f3c9e7",
-        "text": "Unconfirmed: Kata'ib Hezbollah claims it targeted a US base in Kuwait",
-        "textHe": "לא מאומת: כתאאב חזבאללה טוענת כי תקפה בסיס אמריקאי בכווית",
+        "id": "a7f3c912",
+        "text": "Houthis seize Jabal Sabr, push into Taiz; 2 ballistic missiles fired at govt forces",
+        "textHe": "החותים השתלטו על ג'בל סבר ונכנסים לתעיז; נורו 2 טילים בליסטיים לעבר כוחות הממשלה",
         "severity": "high",
-        "timestamp": "2026-12-25T20:17:33+00:00",
+        "timestamp": "2026-12-26T02:34:48+00:00",
+        "entityIds": [
+          "YEM"
+        ],
+        "eventIds": [
+          "ve6fukixxk00",
+          "2fh9h5zqqfy80",
+          "sa71m19rd680",
+          "1p76i5uu1ygw0",
+          "3k2dx1m1cv400",
+          "2vfbgofj6c800"
+        ],
+        "sourceCount": 2
+      }
+    },
+    {
+      "id": "iranstrike-b82e4d05",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2025-12-25T20:17:33Z",
+      "title": "IranStrike event",
+      "description": "Kata'ib Hezbollah claims targeting of US base in Kuwait; unconfirmed",
+      "category": "other",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "b82e4d05",
+        "text": "Kata'ib Hezbollah claims targeting of US base in Kuwait; unconfirmed",
+        "textHe": "כתאיב חיזבאללה טוענת לכוונה לתקוף בסיס אמריקני בכווית; הטענה לא אומתה",
+        "severity": "high",
+        "timestamp": "2025-12-25T20:17:33+00:00",
         "entityIds": [
           "IRQ",
           "KWT",
@@ -2471,14 +2525,14 @@
       }
     },
     {
-      "id": "iranstrike-5b2d8e04",
+      "id": "iranstrike-c19a6f72",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-25T20:22:07Z",
+      "date": "2026-12-26T04:10:33Z",
       "title": "IranStrike event",
-      "description": "Reports: Houthis seize Jabal Sabr heights overlooking Taiz city",
+      "description": "19 US tankers bound for Florida; Miami arrivals rerouted citing special ops",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2499,23 +2553,24 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "5b2d8e04",
-        "text": "Reports: Houthis seize Jabal Sabr heights overlooking Taiz city",
-        "textHe": "דיווחים: החות'ים השתלטו על רכס ג'בל סבר המשקיף על העיר תעיז",
+        "id": "c19a6f72",
+        "text": "19 US tankers bound for Florida; Miami arrivals rerouted citing special ops",
+        "textHe": "19 מטוסי תדלוק אמריקניים בדרך לפלורידה; נתיבי הנחיתה במיאמי שונו",
         "severity": "medium",
-        "timestamp": "2026-12-25T20:22:07+00:00",
+        "timestamp": "2026-12-26T04:10:33+00:00",
         "entityIds": [
-          "YEM"
+          "USA"
         ],
         "eventIds": [
-          "3k2dx1m1cv400",
-          "2vfbgofj6c800"
+          "3n2pxl8pali00",
+          "23th28c0fikg0",
+          "qzbzhvv1q1c0"
         ],
-        "sourceCount": 2
+        "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-c7e1a953",
+      "id": "iranstrike-d4e05b38",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
@@ -2543,9 +2598,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "c7e1a953",
+        "id": "d4e05b38",
         "text": "IDF demolishes 5 Hezbollah tunnels in Wadi Zabqin, southern Lebanon",
-        "textHe": "צה\"ל הרס 5 מנהרות של חיזבאללה בוואדי זבקין שבדרום לבנון",
+        "textHe": "צה\"ל הרס 5 מנהרות של חיזבאללה בוואדי זבקין, בדרום לבנון",
         "severity": "medium",
         "timestamp": "2026-12-25T16:26:37+00:00",
         "entityIds": [
@@ -2560,14 +2615,14 @@
       }
     },
     {
-      "id": "iranstrike-9d4f06b2",
+      "id": "iranstrike-e5f16c4a",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-25T15:17:35Z",
       "title": "IranStrike event",
-      "description": "Report: US warned Aoun it would strike Hezbollah if it seizes West Beirut",
+      "description": "Report: US warned Lebanese President Aoun it would strike Hezbollah over Beirut takeover",
       "category": "other",
       "severity": "medium",
       "attacker": "unknown",
@@ -2588,31 +2643,33 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "9d4f06b2",
-        "text": "Report: US warned Aoun it would strike Hezbollah if it seizes West Beirut",
-        "textHe": "דיווח: ארה\"ב הזהירה את עון מפני תקיפת חיזבאללה בהשתלטות על ביירות המערבית",
+        "id": "e5f16c4a",
+        "text": "Report: US warned Lebanese President Aoun it would strike Hezbollah over Beirut takeover",
+        "textHe": "לפי דיווח, ארה\"ב הזהירה את הנשיא ג'וזף עאון כי תתקוף את חיזבאללה אם ייטול את ביירות",
         "severity": "medium",
         "timestamp": "2026-12-25T15:17:35+00:00",
         "entityIds": [
-          "USA",
-          "LBN"
+          "LBN",
+          "USA"
         ],
         "eventIds": [
           "ppggl6wliy80"
         ],
         "sourceCount": 1
       }
-    },
+    }
+  ],
+  "events": [
     {
-      "id": "iranstrike-e83a1c5f",
+      "id": "iranstrike-3gviovk0se400",
       "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-26T00:44:02Z",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88939",
+      "date": "2026-12-26T05:14:20Z",
       "title": "IranStrike event",
-      "description": "Unconfirmed: 19+ US tankers bound for Florida; USNS Comfort leaves Miami",
-      "category": "other",
+      "description": "Iraqi government reportedly arrests several Kata'ib Hezbollah leaders and soldiers, per Sabereen News",
+      "category": "infrastructure",
       "severity": "low",
       "attacker": "unknown",
       "attacker_label": "Unknown actor",
@@ -2632,23 +2689,251 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "e83a1c5f",
-        "text": "Unconfirmed: 19+ US tankers bound for Florida; USNS Comfort leaves Miami",
-        "textHe": "לא מאומת: 19 מטוסי תדלוק אמריקאיים לפלורידה; USNS קומפורט יצאה ממיאמי",
+        "id": "3gviovk0se400",
+        "timestamp": "2026-12-26T05:14:20+00:00",
+        "location": "IRQ",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
         "severity": "low",
-        "timestamp": "2026-12-26T00:44:02+00:00",
-        "entityIds": [
-          "USA"
-        ],
-        "eventIds": [
-          "23th28c0fikg0",
-          "qzbzhvv1q1c0"
-        ],
-        "sourceCount": 1
+        "description": "Iraqi government reportedly arrests several Kata'ib Hezbollah leaders and soldiers, per Sabereen News",
+        "descriptionHe": "לפי סבירין ניוז, הממשלה העיראקית עצרה כמה מנהיגים וחיילים של כתאיב חיזבאללה",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88939"
       }
-    }
-  ],
-  "events": [
+    },
+    {
+      "id": "iranstrike-3n2pxl8pali00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88937",
+      "date": "2026-12-26T04:10:33Z",
+      "title": "IranStrike event",
+      "description": "Flight-tracking time-lapse shows U.S. Air Force aerial refueling aircraft moving toward Florida over several hours",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "3n2pxl8pali00",
+        "timestamp": "2026-12-26T04:10:33+00:00",
+        "location": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Flight-tracking time-lapse shows U.S. Air Force aerial refueling aircraft moving toward Florida over several hours",
+        "descriptionHe": "סרטון מעקב טיסות מראה תנועה של מטוסי תדלוק אוויריים של חיל האוויר האמריקאי לעבר פלורידה במשך מספר שעות",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88937"
+      }
+    },
+    {
+      "id": "iranstrike-ve6fukixxk00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88932",
+      "date": "2026-12-26T02:34:48Z",
+      "title": "IranStrike event",
+      "description": "Houthi forces fire at least 2 short-range ballistic missiles at Saudi-backed forces' positions in Taiz",
+      "category": "missile",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "ve6fukixxk00",
+        "timestamp": "2026-12-26T02:34:48+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "medium",
+        "description": "Houthi forces fire at least 2 short-range ballistic missiles at Saudi-backed forces' positions in Taiz",
+        "descriptionHe": "כוחות החות'ים שיגרו לפחות שני טילים בליסטיים קצרי טווח לעבר עמדות הכוחות הנתמכים בסעודיה בעיר תעז",
+        "source": "CIG_telegram",
+        "weapons": [
+          {
+            "type": "ballistic_missile",
+            "count": 2
+          }
+        ],
+        "sourceUrl": "https://t.me/CIG_telegram/88932"
+      }
+    },
+    {
+      "id": "iranstrike-sa71m19rd680",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88931",
+      "date": "2026-12-26T02:32:40Z",
+      "title": "IranStrike event",
+      "description": "Houthi forces take Hadda, Al-Tulqa and Barakat al-Umba south of Taiz, reach outskirts of Cairo Citadel and seize positions in Damgha, Thaabat and Hasanat neighborhoods; most of the Citadel reportedly under Houthi control",
+      "category": "infrastructure",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "sa71m19rd680",
+        "timestamp": "2026-12-26T02:32:40+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "medium",
+        "description": "Houthi forces take Hadda, Al-Tulqa and Barakat al-Umba south of Taiz, reach outskirts of Cairo Citadel and seize positions in Damgha, Thaabat and Hasanat neighborhoods; most of the Citadel reportedly under Houthi control",
+        "descriptionHe": "כוחות החות'ים השתלטו על חדדה, אל-תולקה וברכאת אל-עומבה דרום תעז, הגיעו לפרברי מצודת קהירה והשתלטו על עמדות בשכונות דמגה, ת'אבת וחסנאת; לפי הדיווח רוב מצודת קהירה נמצא בשליטת החות'ים",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88931"
+      }
+    },
+    {
+      "id": "iranstrike-2fh9h5zqqfy80",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88931",
+      "date": "2026-12-26T02:32:40Z",
+      "title": "IranStrike event",
+      "description": "Houthi (Ansarallah) forces take Jazeeb Hattab and Tabih and advance into Mashra'a Wa Hadnan district from the east, shifting fighting to Sarada, al-Masharib, Al-Sanahif and Mihal Mashra'a",
+      "category": "movement",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2fh9h5zqqfy80",
+        "timestamp": "2026-12-26T02:32:40+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "medium",
+        "description": "Houthi (Ansarallah) forces take Jazeeb Hattab and Tabih and advance into Mashra'a Wa Hadnan district from the east, shifting fighting to Sarada, al-Masharib, Al-Sanahif and Mihal Mashra'a",
+        "descriptionHe": "כוחות אנצאללה (החות'ים) השתלטו על ג'זיב חטאב ותביה ומתקדמים למחוז משרעה וחדנאן ממזרח, והלחימה עברה לסרדה, אל-משאריב ואל-סנאהיף, עם התקדמות משמעותית למיהל משרעה",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88931"
+      }
+    },
+    {
+      "id": "iranstrike-1p76i5uu1ygw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88930",
+      "date": "2026-12-26T02:23:03Z",
+      "title": "IranStrike event",
+      "description": "Houthi (Ansarallah) forces entering besieged Taizz simultaneously from the south and southeast",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1p76i5uu1ygw0",
+        "timestamp": "2026-12-26T02:23:03+00:00",
+        "location": "YEM",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "Houthi (Ansarallah) forces entering besieged Taizz simultaneously from the south and southeast",
+        "descriptionHe": "כוחות החות'ים (אנצאר אללה) נכנסים לתעיז המצורה בו-זמנית מהדרום ומדרום-מזרח",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/88930"
+      }
+    },
     {
       "id": "iranstrike-23th28c0fikg0",
       "source": "IranStrike",
