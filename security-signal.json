@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-26 13:08 UTC",
+    "updated": "2026-12-26 18:53 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,42 +8,42 @@
   "summary": {
     "period_start": "2026-12-20",
     "period_end": "2026-12-26",
-    "total_events": 101,
-    "total_risk": 90.65,
-    "normalized_risk_score": 36.3,
+    "total_events": 95,
+    "total_risk": 103.6,
+    "normalized_risk_score": 41.4,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 25,
-    "security": 7,
-    "political": 12,
-    "other": 57
+    "military": 28,
+    "security": 9,
+    "political": 11,
+    "other": 47
   },
   "source_counts": {
-    "news": 101,
+    "news": 95,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Iraq",
-      "risk": 18.65
+      "risk": 20.55
+    },
+    {
+      "name": "Gaza Strip",
+      "risk": 14.75
     },
     {
       "name": "Iran",
-      "risk": 12.35
+      "risk": 10.2
     },
     {
       "name": "Israel",
-      "risk": 7.6
-    },
-    {
-      "name": "Middle East",
-      "risk": 7.4
+      "risk": 9.45
     },
     {
       "name": "Yemen",
-      "risk": 7.35
+      "risk": 8.8
     }
   ],
   "top_events": [
@@ -61,9 +61,45 @@
       "date": "2026-12-26",
       "category": "military",
       "source_type": "news",
+      "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say - Reuters",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-26",
+      "category": "military",
+      "source_type": "news",
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-26",
+      "category": "military",
+      "source_type": "news",
+      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+      "location": "Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-26",
+      "category": "military",
+      "source_type": "news",
       "title": "Hezbollah supporters clash with security forces in Beirut after Christmas - Al Jazeera",
       "location": "Beirut",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjRWSWhNNGZOOE9LOHd2NDZEVkpkX0xfeGVNQTVwaVlvWlpGSHdNMFh3STdfU2NQaVNCd1FiTTFaOUJ0ZWp3bHljQjRuLUNzY2NEOFJzNUhHUG42S1JTM2pZa1kzdjg3WEZ1dnp6Z1lNS1dIQzRBU1QwUFdIM2hTTzkzZXdiaG5JU3ZTQWFwVWNIMlI0V2trclprSldvd0hNZTJMYV9qdGFXNW42SnRWbXYzUlNqMU5qbC1RYWxoOFRuS0HSAcgBQVVfeXFMTUtRWWVHREh1WmdmU0pidTNXSUoybTQ2THRXOWQ2MnlXRjU3WFdEMnJ3WVRreF9Gcm9uS1k5MDZZN1F1MEpsWnJyWnZ6bUVfT3pRYXNIa0RNMk1DVGwyc0E0R1pEVHhITFVuUVdTajZBRXNsWHJ4bVh5SVRSbzRkOUxYeGxnR0kwMTZJaWVhUUtJd2I5eG9RYXRUajRMb1JydVc1ZjZDZDFkSUt1R1ZwRlczcHFYQnZuV1dwRGVNZnZrdVlLSjd6QWY"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-26",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE"
     },
     {
       "score": 2.7,
@@ -73,6 +109,15 @@
       "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz - Al Jazeera",
       "location": "Yemen",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-25",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli strikes leave widespread destruction across Gaza - Al Jazeera",
+      "location": "Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFdZRC11RmpOVUY1NU56eEtmUExQZkxRd2tpclVaOWhtcFdSY0ozeVZLUTFhWVphR1A3ZDBLWGlQb0V4T1o3ekNhMzFhR2poT2UzME5KOWNWZU0xN3pqRkZEV2xOeVEyb244dVZDQTRjTDBLVGExQzhWTGxVaVg4bUY0S0VLSUFtMVhfMmx5Um5YN1pfdmFiY0Z3NjJqN2JUNjNvSU9jOVZweklf0gGyAUFVX3lxTE1ZVjh3SFdvWjU4ZWVUY3J2Mzc0cVdNZFVRNFNUdDdydHp3aDc5YWtlM1JURjZCcEtDbFRERkN4cGp1R1k3X0hoaEpUXzhVMWZ5VVM4NXNjYkdTMkoyY1JyUlRIT3dDU0FWZVJYSlhOemEyUVVkTzQzQk5mSXJiQkExRWhES0lvaGN3M3hCc1NoakM5NFAyNGFRVnlSMjIzYWhIRE91Q1VQY2swTVR4UHlnTUE"
     },
     {
       "score": 2.7,
@@ -91,51 +136,6 @@
       "title": "In call with Macron, Iranian president rejects cyberattack accusations - Al Jazeera",
       "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnlycUFxWXd4cE0zczFkOHJSclBQNU5lSDdlSE1DWnhUTjlGTG9NU1RfSVFTdG1ManZBQW0yQ1pvZ3VpVEFGX2VKeHF0aV9yM2l2UEc5VmYtRHktOXpVcUhpbEwxSFlnS01WRi1xeUsxQ3hDYW5aWjlWellmbFNXaHFXYklVdlY5UG43TU81LUxTVi1KbWNUWFJkTlFPa2kzRXo3cVliekRnVFNST1E5dtIBtgFBVV95cUxPd3N6RXY4QXgzbGZYUzJhakFQRWxWY0Yxamp2dlNqd1ExWU9WemtZZ0tMRXFRdExkX2pyLTBXSEZNUVdLUjR4cEdHMXJtS21oVnVhS0pzQnBJV2lzTENBdkR2WmR3UEZISGFyM2xudWRzT0N1MXhLSy0xOFc0YnE4MHF0RzY0UEUtNFhFM19pOGVhWWtvZXJ6WVJwY09ZenN2cDlQdUJEcHdVVV8tZEU2WmpaQUJFUQ"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-24",
-      "category": "military",
-      "source_type": "news",
-      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-24",
-      "category": "military",
-      "source_type": "news",
-      "title": "Five killed in Iraq militia incident, cause disputed - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-24",
-      "category": "military",
-      "source_type": "news",
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus - Al Jazeera",
-      "location": "Damascus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-23",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-23",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N"
     }
   ]
 }
