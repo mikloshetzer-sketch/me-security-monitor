@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27 13:22 UTC",
+    "updated": "2026-12-27 18:54 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -9,15 +9,15 @@
     "period_start": "2026-12-21",
     "period_end": "2026-12-27",
     "total_events": 95,
-    "total_risk": 106.8,
-    "normalized_risk_score": 42.7,
+    "total_risk": 112.35,
+    "normalized_risk_score": 44.9,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 32,
-    "security": 7,
-    "political": 12,
+    "military": 34,
+    "security": 6,
+    "political": 11,
     "other": 44
   },
   "source_counts": {
@@ -27,23 +27,23 @@
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 24.7
+      "risk": 27.65
     },
     {
       "name": "Iraq",
-      "risk": 18.95
+      "risk": 18.45
     },
     {
       "name": "Yemen",
-      "risk": 13.45
+      "risk": 16.45
+    },
+    {
+      "name": "Iran",
+      "risk": 11.6
     },
     {
       "name": "Gaza Strip",
-      "risk": 12.8
-    },
-    {
-      "name": "Beirut",
-      "risk": 6.3
+      "risk": 9.2
     }
   ],
   "top_events": [
@@ -55,6 +55,15 @@
       "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
       "location": "Israel",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY"
     },
     {
       "score": 3.0,
@@ -79,18 +88,36 @@
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY"
+      "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB"
     },
     {
       "score": 3.0,
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "location": "Israel",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "score": 3.0,
@@ -109,33 +136,6 @@
       "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera",
       "location": "Israel",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg"
-    },
-    {
-      "score": 3.0,
-      "date": "2026-12-27",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child - Al Jazeera",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-      "location": "Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA"
     }
   ]
 }
