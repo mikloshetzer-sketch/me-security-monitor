@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27 05:49 UTC",
+    "updated": "2026-12-27 13:22 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,72 @@
   "summary": {
     "period_start": "2026-12-21",
     "period_end": "2026-12-27",
-    "total_events": 94,
-    "total_risk": 96.55,
-    "normalized_risk_score": 38.6,
+    "total_events": 95,
+    "total_risk": 106.8,
+    "normalized_risk_score": 42.7,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 29,
+    "military": 32,
     "security": 7,
     "political": 12,
-    "other": 46
+    "other": 44
   },
   "source_counts": {
-    "news": 94,
+    "news": 95,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Iraq",
-      "risk": 18.5
-    },
-    {
       "name": "Israel",
-      "risk": 15.05
+      "risk": 24.7
     },
     {
-      "name": "Gaza Strip",
-      "risk": 13.1
+      "name": "Iraq",
+      "risk": 18.95
     },
     {
       "name": "Yemen",
-      "risk": 10.45
+      "risk": 13.45
     },
     {
-      "name": "Iran",
-      "risk": 7.9
+      "name": "Gaza Strip",
+      "risk": 12.8
+    },
+    {
+      "name": "Beirut",
+      "risk": 6.3
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw"
+    },
     {
       "score": 3.0,
       "date": "2026-12-27",
@@ -61,7 +88,7 @@
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
       "location": "Israel",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
@@ -70,7 +97,16 @@
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut - Al Jazeera",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2thSkZYSzFfS1FEUXBOeFpldFVEZldyOE5OVDNncURVYnlNMEZOOWlLNklfWmZhcnQ5Tl9GRm5qRFMtRDd0ZjJ6M3JJSUFOUVdJWlQ3ZzRXLWwyTVdIdHZaTG55dUczRkFpN1FvU3hSQzhteVJqNmFvUE83dkhFOFZvc3BHQUR3bllzUmJfMUxLbkpqbmZaUERwTUU4UHlJVTliclJucnNZZ0VxdER5aXZrRUtMZ9IBuwFBVV95cUxOWmowYUtHVG5zbVhvWkJEWXBaTk5BS1hsN1dxYnFTaVQtMUVuVjRobWloVkZpcFZrYWluR3c2YngxTm11dUdUVlNFNXhFN3lQNkhRUndNUENDQnF3a1hCUzRNa2JnaWlNZlpXUVNsMXhfS2MyeENGSl92ZUdlMW1pRnhRQXg2cDRIYzhjNzJXMWkxSmRldDMybHJwTEtBSmUtTExHbFFjdE5ZMG1wU1JKR0lXUWFJX3JxeUdv"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera",
       "location": "Israel",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg"
     },
@@ -97,45 +133,9 @@
       "date": "2026-12-26",
       "category": "military",
       "source_type": "news",
-      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
       "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
       "location": "Riyadh",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas - Al Jazeera",
-      "location": "Beirut",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjRWSWhNNGZOOE9LOHd2NDZEVkpkX0xfeGVNQTVwaVlvWlpGSHdNMFh3STdfU2NQaVNCd1FiTTFaOUJ0ZWp3bHljQjRuLUNzY2NEOFJzNUhHUG42S1JTM2pZa1kzdjg3WEZ1dnp6Z1lNS1dIQzRBU1QwUFdIM2hTTzkzZXdiaG5JU3ZTQWFwVWNIMlI0V2trclprSldvd0hNZTJMYV9qdGFXNW42SnRWbXYzUlNqMU5qbC1RYWxoOFRuS0HSAcgBQVVfeXFMTUtRWWVHREh1WmdmU0pidTNXSUoybTQ2THRXOWQ2MnlXRjU3WFdEMnJ3WVRreF9Gcm9uS1k5MDZZN1F1MEpsWnJyWnZ6bUVfT3pRYXNIa0RNMk1DVGwyc0E0R1pEVHhITFVuUVdTajZBRXNsWHJ4bVh5SVRSbzRkOUxYeGxnR0kwMTZJaWVhUUtJd2I5eG9RYXRUajRMb1JydVc1ZjZDZDFkSUt1R1ZwRlczcHFYQnZuV1dwRGVNZnZrdVlLSjd6QWY"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-25",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ"
     }
   ]
 }
