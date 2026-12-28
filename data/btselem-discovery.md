@@ -1,6 +1,6 @@
 # B’Tselem map source discovery
 
-- Generated: `2026-12-21T13:09:52+00:00`
+- Generated: `2026-12-28T14:30:10+00:00`
 - Page: `https://www.btselem.org/map`
 - Final URL: `https://www.btselem.org/map`
 - HTTP status: `200`
