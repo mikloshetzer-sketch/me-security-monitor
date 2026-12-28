@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:08:13Z",
+  "generated_at": "2026-12-28T08:09:27Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,20 +52,20 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 176,
-    "feed_event_records": 176,
-    "normalized_events": 2428,
-    "map_visualizable_events": 344,
-    "non_mappable_events": 2084,
+    "events_endpoint_records": 180,
+    "feed_event_records": 180,
+    "normalized_events": 2432,
+    "map_visualizable_events": 346,
+    "non_mappable_events": 2086,
     "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2428,
+      "total_events": 2432,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-28T00:37:28Z",
-      "geocoded_events": 344,
+      "latest_event_date": "2026-12-28T06:38:55Z",
+      "geocoded_events": 346,
       "geocoded_share": 14.2,
       "top_category": "infrastructure",
       "top_location": "Unknown",
@@ -80,10 +80,10 @@
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 270,
+        "current": 273,
         "previous": 274,
-        "delta": -4,
-        "percent_change": -1.5,
+        "delta": -1,
+        "percent_change": -0.4,
         "direction": "stable"
       }
     },
@@ -802,43 +802,43 @@
       },
       {
         "date": "2026-12-27",
-        "count": 28
+        "count": 29
       },
       {
         "date": "2026-12-28",
-        "count": 1
+        "count": 4
       }
     ],
     "category_counts": {
-      "infrastructure": 759,
+      "infrastructure": 760,
       "missile": 494,
       "strike": 335,
       "drone": 283,
       "airstrike": 165,
-      "movement": 160,
+      "movement": 161,
       "ground": 96,
-      "explosion": 88,
+      "explosion": 90,
       "alert": 28,
       "defense": 13,
       "political": 6,
       "intercept": 1
     },
     "severity_counts": {
-      "medium": 1290,
-      "high": 702,
-      "low": 422,
+      "medium": 1291,
+      "high": 703,
+      "low": 424,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1659,
+      "unknown": 1662,
       "iran": 468,
-      "israel": 257,
+      "israel": 258,
       "usa": 44
     },
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 913
+        "count": 914
       },
       {
         "name": "Iran",
@@ -861,12 +861,12 @@
         "count": 66
       },
       {
-        "name": "Iraq",
+        "name": "Israel",
         "count": 64
       },
       {
-        "name": "Israel",
-        "count": 63
+        "name": "Iraq",
+        "count": 64
       },
       {
         "name": "Red Sea",
@@ -890,7 +890,7 @@
       },
       {
         "name": "Beirut",
-        "count": 24
+        "count": 26
       },
       {
         "name": "Aqaba",
@@ -900,7 +900,7 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 913
+        "count": 914
       },
       {
         "name": "Iran",
@@ -908,7 +908,7 @@
       },
       {
         "name": "Lebanon",
-        "count": 219
+        "count": 221
       },
       {
         "name": "Jordan",
@@ -928,7 +928,7 @@
       },
       {
         "name": "Israel",
-        "count": 80
+        "count": 81
       },
       {
         "name": "Red Sea",
@@ -945,40 +945,34 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11746,
+    "totalCount": 11750,
     "spotlight": {
       "event": {
-        "id": "13xrpi9qixsw0",
-        "timestamp": "2026-12-27T23:39:29+00:00",
+        "id": "2gn3kkgkr8ro0",
+        "timestamp": "2026-12-28T06:38:55+00:00",
         "location": "LBN",
         "origin": "ISR",
         "coordinates": [
           0,
           0
         ],
-        "type": "strike",
-        "severity": "medium",
-        "description": "At least three airstrikes target Dahiyeh in southern Beirut, targeted building reported",
-        "descriptionHe": "לפחות שלוש תקיפות אוויריות מכוונות לדאחייה שבדרום ביירות, דווח על בניין שהיה ליעד התקיפה",
-        "source": "CIG_telegram",
-        "weapons": [
-          {
-            "type": "other",
-            "count": 3
-          }
-        ],
-        "sourceUrl": "https://t.me/CIG_telegram/89057"
+        "type": "report",
+        "severity": "high",
+        "description": "Al-Akhbar reports Hezbollah chief of staff Mohammad Sraf (Haj Abu Issa) was killed by Israel on Saturday; the article's main subject is a judicial summons plan, and the killing is mentioned only in passing and is unconfirmed here",
+        "descriptionHe": "עיתון אל-אח'באר מדווח כי ראש המטה של חיזבאללה מוחמד שרף (חאג' אבו עיסא) חוסל על ידי ישראל במוצאי שבת; הדיווח אינו מאושר בהודעה זו",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/136013"
       },
-      "headline": "At least three airstrikes target Dahiyeh in southern Beirut, reports say",
-      "headlineHe": "לפחות שלוש תקיפות אוויר מכוונות לדאחיה בדרום ביירות, על פי דיווחים",
-      "summary": "The reports follow Hezbollah's confirmation that its chief of staff was killed in an Israeli strike in Dahiyeh the previous night.",
-      "summaryHe": "הדיווחים מגיעים לאחר שחיזבאללה אישר כי ראש המטה שלו נהרג בתקיפה ישראלית בדאחיה בלילה הקודם.",
-      "pickedAt": "2026-12-28T01:00:27.421Z",
+      "headline": "Report: Hezbollah chief of staff Mohammad Sraf killed by Israel, unconfirmed",
+      "headlineHe": "דיווח: ראש המטה של חיזבאללה מוחמד סראף נהרג בידי ישראל, טרם אומת",
+      "summary": "Al-Akhbar mentions the killing only in passing within an article on a judicial summons plan; other reports name the chief of staff as Haj Abu Issa, and Trump has said Israel struck him.",
+      "summaryHe": "אל-אח'באר מזכיר את ההריגה רק בדרך אגב בכתבה על תוכנית זימון משפטי; דיווחים אחרים מזהים את ראש המטה כחאג' אבו עיסא, וטראמפ אמר כי ישראל תקפה אותו.",
+      "pickedAt": "2026-12-28T07:00:27.576Z",
       "state": "SPOTLIGHT"
     },
-    "lastUpdated": "2026-12-28T01:06:17.436Z",
+    "lastUpdated": "2026-12-28T08:09:17.402Z",
     "stale": false,
-    "viewerCount": 2,
+    "viewerCount": 1,
     "ceasefire": false
   },
   "summary": {
@@ -1760,166 +1754,10 @@
   },
   "vitals": {
     "vitals": {
-      "internet": 96,
-      "cellular": 39,
-      "lastUpdate": "2026-12-28T01:00:22.285Z",
+      "internet": 95,
+      "cellular": 51,
+      "lastUpdate": "2026-12-28T07:30:14.006Z",
       "internetHistory": [
-        {
-          "t": "2026-12-27T01:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T01:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T01:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T01:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T01:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T01:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T02:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T03:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T03:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T03:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T03:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T03:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T03:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T04:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T04:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T04:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T04:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T04:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T04:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T05:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T05:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T05:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-27T05:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T05:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T05:50:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T06:00:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T06:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T06:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T06:30:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-27T06:40:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-27T06:50:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-27T07:00:00.000Z",
-          "v": 94
-        },
-        {
-          "t": "2026-12-27T07:10:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-27T07:20:00.000Z",
-          "v": 94
-        },
         {
           "t": "2026-12-27T07:30:00.000Z",
           "v": 94
@@ -2335,33 +2173,165 @@
         {
           "t": "2026-12-28T00:40:00.000Z",
           "v": 96
+        },
+        {
+          "t": "2026-12-28T00:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T01:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T02:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T02:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T02:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T02:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T02:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T02:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T03:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T03:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T03:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T03:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T03:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T03:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T04:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T04:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T04:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T04:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T04:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T04:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T05:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T05:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T05:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T05:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T05:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T05:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T06:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T06:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T06:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-28T06:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T06:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T06:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T07:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-28T07:10:00.000Z",
+          "v": 95
         }
       ],
       "cellularHistory": [
-        {
-          "t": "2026-12-27T02:00:00Z",
-          "v": 42
-        },
-        {
-          "t": "2026-12-27T03:00:00Z",
-          "v": 48
-        },
-        {
-          "t": "2026-12-27T04:00:00Z",
-          "v": 49
-        },
-        {
-          "t": "2026-12-27T05:00:00Z",
-          "v": 48
-        },
-        {
-          "t": "2026-12-27T06:00:00Z",
-          "v": 46
-        },
-        {
-          "t": "2026-12-27T07:00:00Z",
-          "v": 43
-        },
         {
           "t": "2026-12-27T08:00:00Z",
           "v": 41
@@ -2425,21 +2395,45 @@
         {
           "t": "2026-12-27T23:00:00Z",
           "v": 39
+        },
+        {
+          "t": "2026-12-28T00:00:00Z",
+          "v": 43
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "v": 39
+        },
+        {
+          "t": "2026-12-28T02:00:00Z",
+          "v": 43
+        },
+        {
+          "t": "2026-12-28T03:00:00Z",
+          "v": 50
+        },
+        {
+          "t": "2026-12-28T04:00:00Z",
+          "v": 51
+        },
+        {
+          "t": "2026-12-28T05:00:00Z",
+          "v": 51
         }
       ]
     },
-    "lastUpdated": "2026-12-28T01:00:22.285Z"
+    "lastUpdated": "2026-12-28T07:30:14.006Z"
   },
   "developments": [
     {
-      "id": "iranstrike-7b2d4e6f",
+      "id": "iranstrike-7c4e91a2",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-27T21:57:02Z",
+      "date": "2026-12-28T06:38:55Z",
       "title": "IranStrike event",
-      "description": "NYT/RAND: USAF-Kuwaiti friendly fire reportedly cost three F-15E Strike Eagles",
+      "description": "Reported killing of Hezbollah chief of staff Haj Abu Issa remains unconfirmed",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2460,79 +2454,80 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "7b2d4e6f",
-        "text": "NYT/RAND: USAF-Kuwaiti friendly fire reportedly cost three F-15E Strike Eagles",
-        "textHe": "לפי NYT ו-RAND: אש ידידותית בין ה-USAF לכווייתים גרמה לאובדן שלוש F-15E",
+        "id": "7c4e91a2",
+        "text": "Reported killing of Hezbollah chief of staff Haj Abu Issa remains unconfirmed",
+        "textHe": "דיווחים לא מאומתים על הריגת ראש המטה של חיזבאללה, חאג' אבו עיסא",
+        "severity": "high",
+        "timestamp": "2026-12-28T06:38:55+00:00",
+        "entityIds": [
+          "LBN",
+          "ISR"
+        ],
+        "eventIds": [
+          "2gn3kkgkr8ro0",
+          "11sy6daptvwg0",
+          "o96c59sen280",
+          "2kocesv4lfm00",
+          "jaje59fm4m00"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-b83f0d5e",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-27T21:57:02Z",
+      "title": "IranStrike event",
+      "description": "NYT: Iran disrupted US comms early in war; 3 F-15Es lost in friendly fire",
+      "category": "other",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "b83f0d5e",
+        "text": "NYT: Iran disrupted US comms early in war; 3 F-15Es lost in friendly fire",
+        "textHe": "הניו יורק טיימס: איראן שיבשה תקשורת של ארצות הברית; שלושה F-15E אבדו באש ידידותית",
         "severity": "high",
         "timestamp": "2026-12-27T21:57:02+00:00",
         "entityIds": [
           "USA",
+          "IRN",
           "KWT"
         ],
         "eventIds": [
+          "1aipzxuy4pgg0",
           "31muk3u4aa000"
         ],
         "sourceCount": 1
       }
     },
     {
-      "id": "iranstrike-a3f9c1e2",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-27T20:50:25Z",
-      "title": "IranStrike event",
-      "description": "Hezbollah confirms chief of staff Abu Issa killed in Israeli strike in Dahiyeh",
-      "category": "other",
-      "severity": "high",
-      "attacker": "israel",
-      "attacker_label": "Israel",
-      "attacker_color": "#dc2626",
-      "attacker_confidence": "high",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "f of staff abu issa killed in israeli strike in dahiyeh חיזבאללה מאשר: ראש המטה אבו עיסא נהרג",
-      "location": "",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "a3f9c1e2",
-        "text": "Hezbollah confirms chief of staff Abu Issa killed in Israeli strike in Dahiyeh",
-        "textHe": "חיזבאללה מאשר: ראש המטה אבו עיסא נהרג בתקיפה ישראלית בדאחייה",
-        "severity": "high",
-        "timestamp": "2026-12-27T20:50:25+00:00",
-        "entityIds": [
-          "LBN",
-          "ISR"
-        ],
-        "eventIds": [
-          "wc6se8cpqu80",
-          "anl8hyvovos0",
-          "11sy6daptvwg0",
-          "o96c59sen280",
-          "2kocesv4lfm00",
-          "jaje59fm4m00"
-        ],
-        "sourceCount": 2
-      }
-    },
-    {
-      "id": "iranstrike-9c1a5d3b",
+      "id": "iranstrike-5a19c7f3",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-27T16:53:29Z",
       "title": "IranStrike event",
-      "description": "22 Israeli airstrikes reported in Bekaa; Lebanese army says civilian homes hit",
+      "description": "22 Israeli airstrikes reported on Bekaa Valley villages of Shaara and Nabi Sheet",
       "category": "other",
       "severity": "high",
       "attacker": "israel",
@@ -2540,7 +2535,7 @@
       "attacker_color": "#dc2626",
       "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "22 israeli airstrikes reported in bekaa;",
+      "attacker_evidence": "22 israeli airstrikes reported on bekaa valley villages of shaara and n",
       "location": "",
       "country": "",
       "latitude": null,
@@ -2553,9 +2548,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "9c1a5d3b",
-        "text": "22 Israeli airstrikes reported in Bekaa; Lebanese army says civilian homes hit",
-        "textHe": "דווח על 22 תקיפות אוויריות ישראליות בבקעה; צבא לבנון: בתים אזרחיים נפגעו",
+        "id": "5a19c7f3",
+        "text": "22 Israeli airstrikes reported on Bekaa Valley villages of Shaara and Nabi Sheet",
+        "textHe": "דווח על 22 תקיפות אוויר ישראליות בבקעת הבקאע, בכפרים שעארה ונבי שית",
         "severity": "high",
         "timestamp": "2026-12-27T16:53:29+00:00",
         "entityIds": [
@@ -2563,25 +2558,208 @@
           "ISR"
         ],
         "eventIds": [
-          "2pegw2cx2y600",
           "sm82ejn1p5c0",
+          "2pegw2cx2y600",
           "2cdqth1l430g0",
-          "2l34v1ilmd400",
-          "a1ssrkfwgew0"
+          "2l34v1ilmd400"
         ],
         "sourceCount": 2
       }
     },
     {
-      "id": "iranstrike-e4f08a2c",
+      "id": "iranstrike-e62d8a94",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
-      "date": "2026-12-28T00:37:28Z",
+      "date": "2026-12-28T01:25:07Z",
       "title": "IranStrike event",
-      "description": "Three airstrikes target Dahiyeh, Beirut; Lebanese source rules out assassination",
+      "description": "Dahiyeh blasts disputed: reported strikes; Hezbollah says shoe factory fire",
       "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "e62d8a94",
+        "text": "Dahiyeh blasts disputed: reported strikes; Hezbollah says shoe factory fire",
+        "textHe": "פיצוצים בדאחייה שנויים במחלוקת: דווח על תקיפות; חיזבאללה טוען לשריפת מפעל נעליים",
+        "severity": "medium",
+        "timestamp": "2026-12-28T01:25:07+00:00",
+        "entityIds": [
+          "LBN",
+          "ISR"
+        ],
+        "eventIds": [
+          "1xeu99b0j1nk0",
+          "d11ip36nhrk0",
+          "3i873vwfb8y00",
+          "13xrpi9qixsw0",
+          "nr907cxbdo00"
+        ],
+        "sourceCount": 2
+      }
+    },
+    {
+      "id": "iranstrike-9f2b6c10",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-27T22:29:37Z",
+      "title": "IranStrike event",
+      "description": "Houthi strike reportedly killed PLC Brig. Gen. Hamdi Shukri near Taiz",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "9f2b6c10",
+        "text": "Houthi strike reportedly killed PLC Brig. Gen. Hamdi Shukri near Taiz",
+        "textHe": "דווח: תקיפת החות'ים הרגה את תת-האלוף חמדי שוכרי בחזית תעז",
+        "severity": "medium",
+        "timestamp": "2026-12-27T22:29:37+00:00",
+        "entityIds": [
+          "YEM"
+        ],
+        "eventIds": [
+          "3qibybqepnm00",
+          "2oihne23a1200"
+        ],
+        "sourceCount": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "iranstrike-2gn3kkgkr8ro0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/136013",
+      "date": "2026-12-28T06:38:55Z",
+      "title": "IranStrike event",
+      "description": "Al-Akhbar reports Hezbollah chief of staff Mohammad Sraf (Haj Abu Issa) was killed by Israel on Saturday; the article's main subject is a judicial summons plan, and the killing is mentioned only in passing and is unconfirmed here",
+      "category": "infrastructure",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Israel",
+      "country": "Israel",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2gn3kkgkr8ro0",
+        "timestamp": "2026-12-28T06:38:55+00:00",
+        "location": "LBN",
+        "origin": "ISR",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "high",
+        "description": "Al-Akhbar reports Hezbollah chief of staff Mohammad Sraf (Haj Abu Issa) was killed by Israel on Saturday; the article's main subject is a judicial summons plan, and the killing is mentioned only in passing and is unconfirmed here",
+        "descriptionHe": "עיתון אל-אח'באר מדווח כי ראש המטה של חיזבאללה מוחמד שרף (חאג' אבו עיסא) חוסל על ידי ישראל במוצאי שבת; הדיווח אינו מאושר בהודעה זו",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/136013"
+      }
+    },
+    {
+      "id": "iranstrike-28op6udw4ww00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89080",
+      "date": "2026-12-28T05:14:43Z",
+      "title": "IranStrike event",
+      "description": "US Air Force aircraft airborne from Key West NAS: 1 KC-135T and 4 KC-46A tankers plus an HC-130J Combat King",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "28op6udw4ww00",
+        "timestamp": "2026-12-28T05:14:43+00:00",
+        "location": "USA",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "US Air Force aircraft airborne from Key West NAS: 1 KC-135T and 4 KC-46A tankers plus an HC-130J Combat King",
+        "descriptionHe": "מטוסי אוויר-אוויר של חיל האוויר האמריקאי המריאו מבסיס קי ווסט הימית: מטוס תדלוק KC-135T אחד ו-4 מטוסי תדלוק KC-46A, יחד עם מטוס HC-130J Combat King",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89080"
+      }
+    },
+    {
+      "id": "iranstrike-1xeu99b0j1nk0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89068",
+      "date": "2026-12-28T01:25:07Z",
+      "title": "IranStrike event",
+      "description": "Explosion and fire in Madi neighborhood, southern Beirut suburbs, inside a shoe factory's laboratory with flammable materials; cause unknown per al-Manar",
+      "category": "explosion",
       "severity": "medium",
       "attacker": "unknown",
       "attacker_label": "Unknown actor",
@@ -2601,69 +2779,21 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "e4f08a2c",
-        "text": "Three airstrikes target Dahiyeh, Beirut; Lebanese source rules out assassination",
-        "textHe": "שלוש תקיפות אוויריות כוונו לדאחייה בביירות; מקור לבנוני: לא הייתה ניסיון חיסול",
+        "id": "1xeu99b0j1nk0",
+        "timestamp": "2026-12-28T01:25:07+00:00",
+        "location": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
         "severity": "medium",
-        "timestamp": "2026-12-28T00:37:28+00:00",
-        "entityIds": [
-          "LBN",
-          "ISR"
-        ],
-        "eventIds": [
-          "13xrpi9qixsw0",
-          "3i873vwfb8y00",
-          "d11ip36nhrk0"
-        ],
-        "sourceCount": 1
+        "description": "Explosion and fire in Madi neighborhood, southern Beirut suburbs, inside a shoe factory's laboratory with flammable materials; cause unknown per al-Manar",
+        "descriptionHe": "פיצוץ ושריפה בשכונת מאדי בפרברי דרום ביירות, במעבדה בתוך מפעל נעליים עם חומרים דליקים; הסיבה אינה ידועה לפי אל-מנאר",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89068"
       }
     },
-    {
-      "id": "iranstrike-5d7b9e1a",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-27T22:29:37Z",
-      "title": "IranStrike event",
-      "description": "PLC sources confirm Brig. Gen. Hamdi Shukri killed in Houthi strike near Taiz",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "5d7b9e1a",
-        "text": "PLC sources confirm Brig. Gen. Hamdi Shukri killed in Houthi strike near Taiz",
-        "textHe": "מקורות בממשלה תומכת: תת-אלוף חמדי שוכרי נהרג בתקיפת החות'ים ליד תעז",
-        "severity": "medium",
-        "timestamp": "2026-12-27T22:29:37+00:00",
-        "entityIds": [
-          "YEM"
-        ],
-        "eventIds": [
-          "3qibybqepnm00",
-          "2oihne23a1200"
-        ],
-        "sourceCount": 1
-      }
-    }
-  ],
-  "events": [
     {
       "id": "iranstrike-d11ip36nhrk0",
       "source": "IranStrike",
@@ -2802,6 +2932,50 @@
           }
         ],
         "sourceUrl": "https://t.me/CIG_telegram/89057"
+      }
+    },
+    {
+      "id": "iranstrike-nr907cxbdo00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/136009",
+      "date": "2026-12-27T23:20:00Z",
+      "title": "IranStrike event",
+      "description": "Three loud explosions heard in Dahiyeh, Beirut, initially reported as a suspected Israeli strike; Hezbollah MP later attributed it to a basement shoe factory fire with no casualties and denied any Israeli attack",
+      "category": "explosion",
+      "severity": "low",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "ially reported as a suspected israeli strike;",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "nr907cxbdo00",
+        "timestamp": "2026-12-27T23:20:00+00:00",
+        "location": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Three loud explosions heard in Dahiyeh, Beirut, initially reported as a suspected Israeli strike; Hezbollah MP later attributed it to a basement shoe factory fire with no casualties and denied any Israeli attack",
+        "descriptionHe": "דיווחים על שלושה פיצוצים חזקים בדאחיה שבביירות, שנחשדו בתחילה כתקיפה ישראלית; חבר הפרלמנט הלבנוני מטעם חזבאללה הסביר מאוחר יותר כי מדובר בשריפה במפעל נעליים במרתף, ללא נפגעים, ושלל כל תקיפה ישראלית",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/136009"
       }
     },
     {
@@ -112757,6 +112931,50 @@
   ],
   "map_events": [
     {
+      "id": "iranstrike-1xeu99b0j1nk0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89068",
+      "date": "2026-12-28T01:25:07Z",
+      "title": "IranStrike event",
+      "description": "Explosion and fire in Madi neighborhood, southern Beirut suburbs, inside a shoe factory's laboratory with flammable materials; cause unknown per al-Manar",
+      "category": "explosion",
+      "severity": "medium",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "1xeu99b0j1nk0",
+        "timestamp": "2026-12-28T01:25:07+00:00",
+        "location": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "medium",
+        "description": "Explosion and fire in Madi neighborhood, southern Beirut suburbs, inside a shoe factory's laboratory with flammable materials; cause unknown per al-Manar",
+        "descriptionHe": "פיצוץ ושריפה בשכונת מאדי בפרברי דרום ביירות, במעבדה בתוך מפעל נעליים עם חומרים דליקים; הסיבה אינה ידועה לפי אל-מנאר",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89068"
+      }
+    },
+    {
       "id": "iranstrike-3i873vwfb8y00",
       "source": "IranStrike",
       "source_collection": "events",
@@ -112850,6 +113068,50 @@
           }
         ],
         "sourceUrl": "https://t.me/CIG_telegram/89057"
+      }
+    },
+    {
+      "id": "iranstrike-nr907cxbdo00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/136009",
+      "date": "2026-12-27T23:20:00Z",
+      "title": "IranStrike event",
+      "description": "Three loud explosions heard in Dahiyeh, Beirut, initially reported as a suspected Israeli strike; Hezbollah MP later attributed it to a basement shoe factory fire with no casualties and denied any Israeli attack",
+      "category": "explosion",
+      "severity": "low",
+      "attacker": "israel",
+      "attacker_label": "Israel",
+      "attacker_color": "#dc2626",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "ially reported as a suspected israeli strike;",
+      "location": "Beirut",
+      "country": "Lebanon",
+      "latitude": 33.8938,
+      "longitude": 35.5018,
+      "map_visualizable": true,
+      "geocode_method": "whitelist_text_match",
+      "geocode_match": "beirut",
+      "geocode_confidence": "high",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "nr907cxbdo00",
+        "timestamp": "2026-12-27T23:20:00+00:00",
+        "location": "LBN",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "low",
+        "description": "Three loud explosions heard in Dahiyeh, Beirut, initially reported as a suspected Israeli strike; Hezbollah MP later attributed it to a basement shoe factory fire with no casualties and denied any Israeli attack",
+        "descriptionHe": "דיווחים על שלושה פיצוצים חזקים בדאחיה שבביירות, שנחשדו בתחילה כתקיפה ישראלית; חבר הפרלמנט הלבנוני מטעם חזבאללה הסביר מאוחר יותר כי מדובר בשריפה במפעל נעליים במרתף, ללא נפגעים, ושלל כל תקיפה ישראלית",
+        "source": "abualiexpress",
+        "sourceUrl": "https://t.me/abualiexpress/136009"
       }
     },
     {
