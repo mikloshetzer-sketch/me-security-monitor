@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-29 12:36 UTC",
+    "updated": "2026-12-29 21:14 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,81 @@
   "summary": {
     "period_start": "2026-12-23",
     "period_end": "2026-12-29",
-    "total_events": 38,
-    "total_risk": 40.35,
-    "normalized_risk_score": 16.1,
+    "total_events": 66,
+    "total_risk": 77.75,
+    "normalized_risk_score": 31.1,
     "risk_level": "LOW",
-    "confidence": "LOW"
+    "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 12,
-    "security": 2,
-    "political": 7,
-    "other": 17
+    "military": 22,
+    "security": 4,
+    "political": 9,
+    "other": 31
   },
   "source_counts": {
-    "news": 38,
+    "news": 66,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Yemen",
-      "risk": 12.75
-    },
-    {
       "name": "Israel",
-      "risk": 11.9
+      "risk": 25.15
     },
     {
-      "name": "Beirut",
-      "risk": 3.65
+      "name": "Yemen",
+      "risk": 19.05
     },
     {
       "name": "Iran",
-      "risk": 2.6
+      "risk": 9.4
     },
     {
-      "name": "Egypt",
-      "risk": 2.4
+      "name": "Iraq",
+      "risk": 8.6
+    },
+    {
+      "name": "Gaza Strip",
+      "risk": 3.1
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-29",
+      "category": "military",
+      "source_type": "news",
+      "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
+      "location": "Iraq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-29",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-29",
+      "category": "military",
+      "source_type": "news",
+      "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT01qeG9iNlFyc3ItRlUxYnltVzU5OWExekNjS2Y1aEhQaTBVTE5pVk5rQ04wa0R2Q3NPVm8tMnhqTWp0aVprWE5EZnpUVWNJeHdubTRfTFI5NnZuZlBhMXVmekRQbWhxNWFzZzNicHB1MGxmb2VENll0M3BFQzhzUldrQ3JicGtwcEhoa1VrQ0h2UFhTVkE3Q2VaM3ZROFczcTZwSw"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-28",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+      "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc"
+    },
     {
       "score": 2.7,
       "date": "2026-12-28",
@@ -54,88 +90,52 @@
       "source_type": "news",
       "title": "Yemeni army commander leading troops against Houthis killed in Taiz - Al Jazeera",
       "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGk2UmdqTHBqazRWNVA1Nzg5MzZhYmMtQ0tlZ2h2LTFmLUZaakk1N09TV3hsYkVpUjFNVGJBa1laVHMxeWpEWXFaRFViWDRSdjdXOGVRamxCVWczVUpmQ01rclhqMzVsVU1NSUhwUmlNbjJKWmloRy1URktoXzVYdHVLTmQ5ZVRuNjliODlvVGtsVFNBZHpVTUR1bk91RmpJUkNRdTU2SHJPRW1FYVHSAbMBQVVfeXFMUGJteWRlaHAyaGM5WHhtWDZMMFAxdU9aeWV2Sl9kYVBKYVVuQTY4bUkwak1rYTM0ckctNl9leG80UGtyWEtYaFhvV3ZSUVhFQmxQTVFxaHBsZVZZd3A4Y3FZREhqNXRad3M5cGMxckxSd0djSHVuQzBGTDNnWkprY29HWWw4Y3VDTUhrbnZtUlNUZHVLdDBUdGpjMW45Z0Y1N2xpbTR4cXEtNTFKRFdSRzZEdHM?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGk2UmdqTHBqazRWNVA1Nzg5MzZhYmMtQ0tlZ2h2LTFmLUZaakk1N09TV3hsYkVpUjFNVGJBa1laVHMxeWpEWXFaRFViWDRSdjdXOGVRamxCVWczVUpmQ01rclhqMzVsVU1NSUhwUmlNbjJKWmloRy1URktoXzVYdHVLTmQ5ZVRuNjliODlvVGtsVFNBZHpVTUR1bk91RmpJUkNRdTU2SHJPRW1FYVHSAbMBQVVfeXFMUGJteWRlaHAyaGM5WHhtWDZMMFAxdU9aeWV2Sl9kYVBKYVVuQTY4bUkwak1rYTM0ckctNl9leG80UGtyWEtYaFhvV3ZSUVhFQmxQTVFxaHBsZVZZd3A4Y3FZREhqNXRad3M5cGMxckxSd0djSHVuQzBGTDNnWkprY29HWWw4Y3VDTUhrbnZtUlNUZHVLdDBUdGpjMW45Z0Y1N2xpbTR4cXEtNTFKRFdSRzZEdHM"
     },
     {
       "score": 2.4,
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
       "location": "Israel",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg"
     },
     {
       "score": 2.4,
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "title": "Houthis claim responsibility for attack on Saudi power station - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE"
+    },
+    {
+      "score": 2.4,
+      "date": "2026-12-27",
+      "category": "military",
+      "source_type": "news",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
       "location": "Israel",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c"
     },
     {
       "score": 2.4,
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2thSkZYSzFfS1FEUXBOeFpldFVEZldyOE5OVDNncURVYnlNMEZOOWlLNklfWmZhcnQ5Tl9GRm5qRFMtRDd0ZjJ6M3JJSUFOUVdJWlQ3ZzRXLWwyTVdIdHZaTG55dUczRkFpN1FvU3hSQzhteVJqNmFvUE83dkhFOFZvc3BHQUR3bllzUmJfMUxLbkpqbmZaUERwTUU4UHlJVTliclJucnNZZ0VxdER5aXZrRUtMZ9IBuwFBVV95cUxOWmowYUtHVG5zbVhvWkJEWXBaTk5BS1hsN1dxYnFTaVQtMUVuVjRobWloVkZpcFZrYWluR3c2YngxTm11dUdUVlNFNXhFN3lQNkhRUndNUENDQnF3a1hCUzRNa2JnaWlNZlpXUVNsMXhfS2MyeENGSl92ZUdlMW1pRnhRQXg2cDRIYzhjNzJXMWkxSmRldDMybHJwTEtBSmUtTExHbFFjdE5ZMG1wU1JKR0lXUWFJX3JxeUdv"
+      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw"
     },
     {
       "score": 2.4,
       "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnlpSUZVWExCVUwxdGhqLXdYc0tDNHBEV0ZDeWRqOVNWMU1qMnhuYWZoZEpFR19wYkJyRWxiTXYtSDRyR2NPNjV1NkJaSkVpb2d0OVZSTlZhMVlxX01EcmdfaDhETzA4S0s3cXAzOThna2VpcUt0eHVzVDFpMll5dEpiQ3BZS1BuXzRWWjhHWDdzRmZUYmpQS0lZeDBmWWZFa2NlYzZUNU44dXh1RGfSAbMBQVVfeXFMTS04UE94dVJHVXdIWnhOOVFqSXptTEo5V3YyY013c2F1TDlJNWVfRmtjNUwwTHM1WTBHYjJJVmhLeHVRQTZTOFloWHhldXp0Vm5sbHFtYzJZbk5OM3M5OEJYU0V5eV9oMXg2MlZFZTVYSVNaZEVTV09xeUtwZVFQWGluT25RcTh1QzR2ZTYzRXEwLVN1cXgzVHBvVTFxT1Q3eXcxbkpSXzktOXIxX0N0Y1VvMUk"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-27",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera",
+      "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
       "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-27",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli forces bombard several areas of southern Syria - Al Jazeera",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSko4MkJZcElMaHJaTHM4eVBKdjFUQmQyMDBuc1ZydG1TTTN0RWIwS19yT3p1cXV2OGVJdnh3ZVl1OGZ5WnhvZUJVUFFnVnlZalI3bVhYRWhDc21GUV9wWTFkMU42MnBUTzlhMEFDbENtcndCaXU4cjBxTjRPYWZTNy1jNEl4ekx5Q3RqZktOdF9VUW11VlIyVUxkWm_SAaIBQVVfeXFMTjNVSFdWZkVFUWhvZGhZWnZPR3BOTmRBc01wQWZaLXFHZzAzZ1hwM1BDaVQ4eXVubGZMM1FvZ05yRGQ1bEJiOVR5NTFNMWNUQ2E2Rjk2dlpJZUNMRUlLY0JyYXA4SjF1U2Q0Z0p1S3VMZDNBLVZtemlvNmxnQWZ6c1VpN3Z4aVhRWG42cW00aVJWZ3N3dkhLMEppazZFT0lVcE5R"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-27",
-      "category": "military",
-      "source_type": "news",
-      "title": "One killed as two trains collide in northern Egypt - Al Jazeera",
-      "location": "Egypt",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPazRnMlVoYkp3aXR5WXc3UGRtSzBjY2pzZHhob0ZlSGZKck9uZVZpbkVIRGxnTUMwQmgtYUNzYXBvcHpkZ1ZfNy1xZ3VxakZUeFNuWmM2Mlh6OTNfYWI1UDBOQUhOc0hDREI0aW82b2kycW5WaXc1OEhjcFd4WTd2ZXc4b2FXQkdfT3pZYnVlamhLQ3dfZFVnaDFLank0eklxZi16Z9IBqgFBVV95cUxNekJrTWNjRE5tNmQ4a3RxWVR3bmJURmhSek53bnhUaGVhU3ZJaUNycENwWE1VVVlxMHN2M01mb2l4ZmZYYkt4ZS1mYnNNRUEzck42MGFOZURxeHVhMDBnWU1qMnNaTlEyRTh3QmxpWDFLY0h2ZkxmY01xbnJreGxYYWdWc05qSHR5UXU4U2lkR0ljWExiX3JJei1PaXRXbGhjR3N5NzNRZDJJdw"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-26",
-      "category": "military",
-      "source_type": "news",
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas - Al Jazeera",
-      "location": "Beirut",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjRWSWhNNGZOOE9LOHd2NDZEVkpkX0xfeGVNQTVwaVlvWlpGSHdNMFh3STdfU2NQaVNCd1FiTTFaOUJ0ZWp3bHljQjRuLUNzY2NEOFJzNUhHUG42S1JTM2pZa1kzdjg3WEZ1dnp6Z1lNS1dIQzRBU1QwUFdIM2hTTzkzZXdiaG5JU3ZTQWFwVWNIMlI0V2trclprSldvd0hNZTJMYV9qdGFXNW42SnRWbXYzUlNqMU5qbC1RYWxoOFRuS0HSAcgBQVVfeXFMTUtRWWVHREh1WmdmU0pidTNXSUoybTQ2THRXOWQ2MnlXRjU3WFdEMnJ3WVRreF9Gcm9uS1k5MDZZN1F1MEpsWnJyWnZ6bUVfT3pRYXNIa0RNMk1DVGwyc0E0R1pEVHhITFVuUVdTajZBRXNsWHJ4bVh5SVRSbzRkOUxYeGxnR0kwMTZJaWVhUUtJd2I5eG9RYXRUajRMb1JydVc1ZjZDZDFkSUt1R1ZwRlczcHFYQnZuV1dwRGVNZnZrdVlLSjd6QWY"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw"
     }
   ]
 }
