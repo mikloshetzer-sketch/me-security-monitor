@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-30 02:43 UTC",
+    "updated": "2026-12-30 11:55 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,45 +8,54 @@
   "summary": {
     "period_start": "2026-12-24",
     "period_end": "2026-12-30",
-    "total_events": 65,
-    "total_risk": 76.15,
-    "normalized_risk_score": 30.5,
+    "total_events": 73,
+    "total_risk": 81.15,
+    "normalized_risk_score": 32.5,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 26,
-    "security": 2,
-    "political": 7,
-    "other": 30
+    "military": 25,
+    "security": 3,
+    "political": 8,
+    "other": 37
   },
   "source_counts": {
-    "news": 65,
+    "news": 73,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 24.35
+      "risk": 26.8
     },
     {
       "name": "Yemen",
-      "risk": 19.4
+      "risk": 20.3
     },
     {
       "name": "Iran",
-      "risk": 9.05
+      "risk": 11.5
     },
     {
       "name": "Iraq",
-      "risk": 5.7
+      "risk": 6.7
     },
     {
       "name": "Gaza Strip",
-      "risk": 5.4
+      "risk": 4.05
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-30",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw"
+    },
     {
       "score": 2.7,
       "date": "2026-12-29",
@@ -55,15 +64,6 @@
       "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
       "location": "Iraq",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-29",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg"
     },
     {
       "score": 2.7,
@@ -88,18 +88,18 @@
       "date": "2026-12-29",
       "category": "military",
       "source_type": "news",
-      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ"
-    },
-    {
-      "score": 2.7,
-      "date": "2026-12-29",
-      "category": "military",
-      "source_type": "news",
       "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza - Al Jazeera",
       "location": "Gaza Strip",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2FPVDdJakc2OWY2cEFOMm1OdDJ0OS1Vdmh1ZUpXZUtWa1RpeVZMckY0bk9EY0dubnA1X2p2ZkNrTEhwcWFJejBrdGR0R2c2Vm1tbmsyVWFtbVo1dWljV0JRVzVrNUR2dW5UVlM5OHpYd1NmUTdxeUtXNDNkcEYzWU44ZzBsTUxMY1Bma2p4NXJ1cC1UTGFDb2t3UHJndm9YVFRRTlJQZkpDTmJoTzdDdnRjMmLSAboBQVVfeXFMTlU2T2RZUGZaRUxjcTB4aDk0TEM4TVlZOUJQVlVOcG1LVG56M1dXeEsweC1LNExJbGE0cGVnMTlPT3pDNWVCcm1UZXBuUmFVbmNtVDRvTE42VVBLTkxsb1plSVdFOGJadE9ualU5NFd3UW45X0gzLW15QmZabHVfRjZlRDBWNXFxLV9KT2VjaU4xOWRaSklaTjg5cXJiSVI1WlAzQW9qVkxYM2s1VlBVLWRZU1B2NUN2bjlB"
+    },
+    {
+      "score": 2.4,
+      "date": "2026-12-28",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg"
     },
     {
       "score": 2.4,
@@ -135,7 +135,7 @@
       "source_type": "news",
       "title": "Houthis claim responsibility for attack on Saudi power station - Reuters",
       "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
     }
   ]
 }
