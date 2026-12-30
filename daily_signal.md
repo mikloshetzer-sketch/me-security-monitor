@@ -1,19 +1,19 @@
 # Daily OSINT Signal
 
-**Generated:** 2026-12-29T21:14:51.269186+00:00
+**Generated:** 2026-12-30T02:43:31.822278+00:00
 
 ## Summary (last 24h)
-- Events recorded: **10**
+- Events recorded: **1**
 - Dominant category: **other**
-- Highest activity location: **Iraq**
+- Highest activity location: **Yemen**
 
 ## X POST VERSION
 
 Middle East Security Monitor – Daily Signal
 
-Events (last 24h): 10
+Events (last 24h): 1
 Dominant category: other
-Highest activity location: Iraq
+Highest activity location: Yemen
 
 Trend: monitoring continues across the region.
 
