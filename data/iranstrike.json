@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:07:07Z",
+  "generated_at": "2026-12-31T06:26:18Z",
   "status": "ok",
   "source": {
     "name": "IranStrike",
@@ -52,19 +52,19 @@
     }
   },
   "statistics": {
-    "events_endpoint_records": 214,
-    "feed_event_records": 214,
-    "normalized_events": 2466,
+    "events_endpoint_records": 217,
+    "feed_event_records": 217,
+    "normalized_events": 2469,
     "map_visualizable_events": 352,
-    "non_mappable_events": 2114,
+    "non_mappable_events": 2117,
     "developments": 5
   },
   "analytics": {
     "status": "ok",
     "overview": {
-      "total_events": 2466,
+      "total_events": 2469,
       "earliest_event_date": "2023-07-01T21:52:39Z",
-      "latest_event_date": "2026-12-30T23:09:02Z",
+      "latest_event_date": "2026-12-31T03:56:29Z",
       "geocoded_events": 352,
       "geocoded_share": 14.3,
       "top_category": "infrastructure",
@@ -73,25 +73,21 @@
     },
     "comparisons": {
       "latest_7_days": {
-        "current": 110,
-        "previous": 51,
-        "delta": 59,
-        "percent_change": 115.7,
+        "current": 113,
+        "previous": 50,
+        "delta": 63,
+        "percent_change": 126.0,
         "direction": "increase"
       },
       "latest_30_days": {
-        "current": 294,
-        "previous": 283,
-        "delta": 11,
-        "percent_change": 3.9,
+        "current": 297,
+        "previous": 282,
+        "delta": 15,
+        "percent_change": 5.3,
         "direction": "stable"
       }
     },
     "daily_trend": [
-      {
-        "date": "2026-07-04",
-        "count": 0
-      },
       {
         "date": "2026-07-05",
         "count": 0
@@ -807,15 +803,19 @@
       {
         "date": "2026-12-30",
         "count": 17
+      },
+      {
+        "date": "2026-12-31",
+        "count": 3
       }
     ],
     "category_counts": {
-      "infrastructure": 774,
+      "infrastructure": 775,
       "missile": 495,
       "strike": 339,
       "drone": 290,
       "airstrike": 167,
-      "movement": 163,
+      "movement": 165,
       "ground": 97,
       "explosion": 93,
       "alert": 28,
@@ -825,12 +825,12 @@
     },
     "severity_counts": {
       "medium": 1313,
-      "high": 708,
-      "low": 431,
+      "high": 709,
+      "low": 433,
       "critical": 14
     },
     "attacker_counts": {
-      "unknown": 1679,
+      "unknown": 1682,
       "iran": 471,
       "israel": 272,
       "usa": 44
@@ -838,7 +838,7 @@
     "top_locations": [
       {
         "name": "Unknown",
-        "count": 926
+        "count": 928
       },
       {
         "name": "Iran",
@@ -862,7 +862,7 @@
       },
       {
         "name": "Israel",
-        "count": 67
+        "count": 68
       },
       {
         "name": "Iraq",
@@ -900,7 +900,7 @@
     "top_countries": [
       {
         "name": "Unknown",
-        "count": 926
+        "count": 928
       },
       {
         "name": "Iran",
@@ -928,7 +928,7 @@
       },
       {
         "name": "Israel",
-        "count": 84
+        "count": 85
       },
       {
         "name": "Red Sea",
@@ -945,19 +945,34 @@
     ]
   },
   "feed_state": {
-    "totalCount": 11784,
+    "totalCount": 11787,
     "spotlight": {
-      "event": null,
-      "headline": null,
-      "headlineHe": null,
-      "summary": null,
-      "summaryHe": null,
-      "state": "CALM",
-      "pickedAt": "2026-12-31T00:03:17.438Z"
+      "event": {
+        "id": "t305y86gozk0",
+        "timestamp": "2026-12-30T23:09:02+00:00",
+        "location": "SAU",
+        "origin": "YEM",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "strike",
+        "severity": "high",
+        "description": "Official Saudi Civil Defense alert and explosions reported in Riyadh, capital of Saudi Arabia, with Yemen flagged as the source",
+        "descriptionHe": "התרעה רשמית של הגנה אזרחית סעודית ופיצוצים מדווחים בריאד, בירת סעודיה, עם סימון תימן כמקור",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89268"
+      },
+      "headline": "Saudi Civil Defense issues alert as explosions reported in Riyadh",
+      "headlineHe": "ההגנה האזרחית בסעודיה הוציאה התרעה; דווח על פיצוצים בריאד",
+      "summary": "An official alert was issued and explosions were reported in Riyadh, with Yemen flagged as the source; the listed reports include no damage or casualty details.",
+      "summaryHe": "הוצאה התרעה רשמית ודווח על פיצוצים בריאד, כאשר תימן צוינה כמקור; הדיווחים שנמסרו אינם כוללים פרטים על נזק או נפגעים.",
+      "pickedAt": "2026-12-31T04:30:26.882Z",
+      "state": "TODAY"
     },
-    "lastUpdated": "2026-12-31T00:03:17.427Z",
+    "lastUpdated": "2026-12-31T06:24:17.328Z",
     "stale": false,
-    "viewerCount": 2,
+    "viewerCount": 1,
     "ceasefire": false
   },
   "summary": {
@@ -1740,153 +1755,9 @@
   "vitals": {
     "vitals": {
       "internet": 96,
-      "cellular": 34,
-      "lastUpdate": "2026-12-30T23:30:16.378Z",
+      "cellular": 38,
+      "lastUpdate": "2026-12-31T05:30:16.371Z",
       "internetHistory": [
-        {
-          "t": "2026-12-29T23:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-29T23:40:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-29T23:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T00:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T00:10:00.000Z",
-          "v": 97
-        },
-        {
-          "t": "2026-12-30T00:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T00:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T00:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T00:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T01:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T02:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T02:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T02:20:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-30T02:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T02:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T02:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T03:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T03:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T03:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T03:30:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-30T03:40:00.000Z",
-          "v": 95
-        },
-        {
-          "t": "2026-12-30T03:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:20:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:30:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:40:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T04:50:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T05:00:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T05:10:00.000Z",
-          "v": 96
-        },
-        {
-          "t": "2026-12-30T05:20:00.000Z",
-          "v": 96
-        },
         {
           "t": "2026-12-30T05:30:00.000Z",
           "v": 96
@@ -2314,33 +2185,153 @@
         {
           "t": "2026-12-30T23:10:00.000Z",
           "v": 96
+        },
+        {
+          "t": "2026-12-30T23:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-30T23:30:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-30T23:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-30T23:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T00:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T00:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T00:20:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T00:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T00:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T00:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T01:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T01:10:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T01:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T01:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T01:40:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T01:50:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T02:00:00.000Z",
+          "v": 96
+        },
+        {
+          "t": "2026-12-31T02:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T02:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T02:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T02:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T02:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T03:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:10:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:20:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:30:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:40:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T04:50:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T05:00:00.000Z",
+          "v": 95
+        },
+        {
+          "t": "2026-12-31T05:10:00.000Z",
+          "v": 96
         }
       ],
       "cellularHistory": [
-        {
-          "t": "2026-12-30T00:00:00Z",
-          "v": 42
-        },
-        {
-          "t": "2026-12-30T01:00:00Z",
-          "v": 38
-        },
-        {
-          "t": "2026-12-30T02:00:00Z",
-          "v": 41
-        },
-        {
-          "t": "2026-12-30T03:00:00Z",
-          "v": 48
-        },
-        {
-          "t": "2026-12-30T04:00:00Z",
-          "v": 49
-        },
-        {
-          "t": "2026-12-30T05:00:00Z",
-          "v": 48
-        },
         {
           "t": "2026-12-30T06:00:00Z",
           "v": 45
@@ -2404,21 +2395,92 @@
         {
           "t": "2026-12-30T21:00:00Z",
           "v": 34
+        },
+        {
+          "t": "2026-12-30T22:00:00Z",
+          "v": 36
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "v": 40
+        },
+        {
+          "t": "2026-12-31T00:00:00Z",
+          "v": 41
+        },
+        {
+          "t": "2026-12-31T01:00:00Z",
+          "v": 36
+        },
+        {
+          "t": "2026-12-31T02:00:00Z",
+          "v": 36
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "v": 38
         }
       ]
     },
-    "lastUpdated": "2026-12-30T23:30:16.378Z"
+    "lastUpdated": "2026-12-31T05:30:16.371Z"
   },
   "developments": [
     {
-      "id": "iranstrike-5e1a7c20",
+      "id": "iranstrike-a1f3c9e2",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-31T02:02:41Z",
+      "title": "IranStrike event",
+      "description": "US reportedly weighing new strikes on Iran; Israel on heightened alert",
+      "category": "other",
+      "severity": "high",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "medium",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "us reportedly weighing new strikes on iran;",
+      "location": "Israel",
+      "country": "Israel",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "a1f3c9e2",
+        "text": "US reportedly weighing new strikes on Iran; Israel on heightened alert",
+        "textHe": "דיווחים: ארצות הברית שוקלת תקיפות חדשות באיראן; ישראל בכוננות מוגברת",
+        "severity": "high",
+        "timestamp": "2026-12-31T02:02:41+00:00",
+        "entityIds": [
+          "IRN",
+          "ISR",
+          "USA"
+        ],
+        "eventIds": [
+          "245n8hl70x7k0",
+          "23u1hg1sso740",
+          "3tihsyzho4e00"
+        ],
+        "sourceCount": 3
+      }
+    },
+    {
+      "id": "iranstrike-7b2d4e8a",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-30T23:09:02Z",
       "title": "IranStrike event",
-      "description": "Saudi civil defense alert and explosions reported in Riyadh; Yemen named as source",
+      "description": "Explosions and Civil Defense alert in Riyadh; Yemen flagged as source",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2439,9 +2501,9 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "5e1a7c20",
-        "text": "Saudi civil defense alert and explosions reported in Riyadh; Yemen named as source",
-        "textHe": "התרעת הגנה אזרחית בסעודיה ופיצוצים בריאד; המקור המצוין: תימן",
+        "id": "7b2d4e8a",
+        "text": "Explosions and Civil Defense alert in Riyadh; Yemen flagged as source",
+        "textHe": "אזעקת הגנה אזרחית ופיצוצים בריאד; תימן מסומנת כמקור",
         "severity": "high",
         "timestamp": "2026-12-30T23:09:02+00:00",
         "entityIds": [
@@ -2455,60 +2517,14 @@
       }
     },
     {
-      "id": "iranstrike-9d42b8f3",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-30T22:10:13Z",
-      "title": "IranStrike event",
-      "description": "Reports: US weighing new strike wave on Iran within days; Israel on alert",
-      "category": "other",
-      "severity": "high",
-      "attacker": "iran",
-      "attacker_label": "Iran",
-      "attacker_color": "#16a34a",
-      "attacker_confidence": "medium",
-      "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "reports: us weighing new strike wave on iran within days;",
-      "location": "Israel",
-      "country": "Israel",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "9d42b8f3",
-        "text": "Reports: US weighing new strike wave on Iran within days; Israel on alert",
-        "textHe": "דיווחים: ארה\"ב שוקלת גל תקיפות חדש באיראן בתוך ימים; ישראל בכוננות",
-        "severity": "high",
-        "timestamp": "2026-12-30T22:10:13+00:00",
-        "entityIds": [
-          "USA",
-          "IRN",
-          "ISR"
-        ],
-        "eventIds": [
-          "23u1hg1sso740",
-          "3tihsyzho4e00"
-        ],
-        "sourceCount": 2
-      }
-    },
-    {
-      "id": "iranstrike-1c6e0a95",
+      "id": "iranstrike-3c9e1f6b",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-30T07:45:15Z",
       "title": "IranStrike event",
-      "description": "Reuters: Israel warned US of Iranian drones sent to Cuba; link to US strike unconfirmed",
+      "description": "Unverified report: Iran sent drones to Cuba; possible US strike on drone site",
       "category": "other",
       "severity": "high",
       "attacker": "unknown",
@@ -2517,8 +2533,8 @@
       "attacker_confidence": "none",
       "attacker_method": "none",
       "attacker_evidence": "",
-      "location": "Israel",
-      "country": "Israel",
+      "location": "Iran",
+      "country": "Iran",
       "latitude": null,
       "longitude": null,
       "map_visualizable": false,
@@ -2529,15 +2545,14 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "1c6e0a95",
-        "text": "Reuters: Israel warned US of Iranian drones sent to Cuba; link to US strike unconfirmed",
-        "textHe": "לא מאושר: רויטרס: ישראל הזהירה את ארה\"ב ממזל\"טים איראניים שנשלחו לקובה; הקשר לתקיפה אמריקאית לא אושר",
+        "id": "3c9e1f6b",
+        "text": "Unverified report: Iran sent drones to Cuba; possible US strike on drone site",
+        "textHe": "דיווח לא מאומת: איראן שלחה רחפנים לקובה; ייתכן שארצות הברית תקפה מתקן",
         "severity": "high",
         "timestamp": "2026-12-30T07:45:15+00:00",
         "entityIds": [
-          "USA",
           "IRN",
-          "ISR"
+          "USA"
         ],
         "eventIds": [
           "3gpiztzpjic00"
@@ -2546,59 +2561,14 @@
       }
     },
     {
-      "id": "iranstrike-4f8b3d27",
-      "source": "IranStrike",
-      "source_collection": "developments",
-      "source_name": "IranStrike",
-      "source_url": "",
-      "date": "2026-12-30T19:47:16Z",
-      "title": "IranStrike event",
-      "description": "IDF troops in S. Syria fired on, no casualties; unverified local wounded report",
-      "category": "other",
-      "severity": "medium",
-      "attacker": "unknown",
-      "attacker_label": "Unknown actor",
-      "attacker_color": "#64748b",
-      "attacker_confidence": "none",
-      "attacker_method": "none",
-      "attacker_evidence": "",
-      "location": "Syria",
-      "country": "Syria",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "geocode_method": "none",
-      "geocode_match": "",
-      "geocode_confidence": "none",
-      "verified": "",
-      "confidence": "",
-      "status": "",
-      "raw_source": {
-        "id": "4f8b3d27",
-        "text": "IDF troops in S. Syria fired on, no casualties; unverified local wounded report",
-        "textHe": "כוחות צה\"ל בדרום סוריה נורו לעברם, ללא נפגעים; דיווח לא מאומת על פצוע",
-        "severity": "medium",
-        "timestamp": "2026-12-30T19:47:16+00:00",
-        "entityIds": [
-          "ISR",
-          "SYR"
-        ],
-        "eventIds": [
-          "c4si88qb0e00",
-          "32lmgmcuegq00"
-        ],
-        "sourceCount": 2
-      }
-    },
-    {
-      "id": "iranstrike-a7d20e6c",
+      "id": "iranstrike-5d8a2c4f",
       "source": "IranStrike",
       "source_collection": "developments",
       "source_name": "IranStrike",
       "source_url": "",
       "date": "2026-12-30T19:14:01Z",
       "title": "IranStrike event",
-      "description": "IDF says it hit Hezbollah-bound arms in Tripoli bus; Lebanon finds no weapons",
+      "description": "IDF claims strike on Hezbollah arms in Tripoli bus; Lebanon finds no weapons",
       "category": "other",
       "severity": "medium",
       "attacker": "israel",
@@ -2606,7 +2576,7 @@
       "attacker_color": "#dc2626",
       "attacker_confidence": "high",
       "attacker_method": "actor_action_proximity",
-      "attacker_evidence": "idf says it hit hezbollah-bound arms in tripoli bus;",
+      "attacker_evidence": "idf claims strike on hezbollah arms in tripoli bus;",
       "location": "Lebanon",
       "country": "Lebanon",
       "latitude": null,
@@ -2619,27 +2589,206 @@
       "confidence": "",
       "status": "",
       "raw_source": {
-        "id": "a7d20e6c",
-        "text": "IDF says it hit Hezbollah-bound arms in Tripoli bus; Lebanon finds no weapons",
-        "textHe": "צה\"ל: תקף משלוח נשק לחיזבאללה באוטובוס בטריפולי; הצבא הלבנוני: לא נמצא נשק",
+        "id": "5d8a2c4f",
+        "text": "IDF claims strike on Hezbollah arms in Tripoli bus; Lebanon finds no weapons",
+        "textHe": "צה\"ל טוען לתקיפה בנשק לחיזבאללה באוטובוס בטריפולי; הצבא הלבנוני: לא נמצא נשק",
         "severity": "medium",
         "timestamp": "2026-12-30T19:14:01+00:00",
         "entityIds": [
-          "ISR",
-          "LBN"
+          "LBN",
+          "ISR"
         ],
         "eventIds": [
-          "2b7a3a0zbrwg0",
-          "18uhxifynfvk0",
-          "1vv3021ex70g0",
           "1ji8oro1khs00",
-          "3j171a8h6bq00"
+          "3j171a8h6bq00",
+          "2b7a3a0zbrwg0",
+          "1vv3021ex70g0",
+          "18uhxifynfvk0"
+        ],
+        "sourceCount": 1
+      }
+    },
+    {
+      "id": "iranstrike-e4b7a1d9",
+      "source": "IranStrike",
+      "source_collection": "developments",
+      "source_name": "IranStrike",
+      "source_url": "",
+      "date": "2026-12-30T19:00:59Z",
+      "title": "IranStrike event",
+      "description": "Footage shows damage after IRGC Navy UAV strike on carrier YT VICTORY, Fujairah",
+      "category": "other",
+      "severity": "medium",
+      "attacker": "iran",
+      "attacker_label": "Iran",
+      "attacker_color": "#16a34a",
+      "attacker_confidence": "high",
+      "attacker_method": "actor_action_proximity",
+      "attacker_evidence": "footage shows damage after irgc navy uav strike on carrier yt victory, fujairah צילומים: נזק לאחר",
+      "location": "Iran",
+      "country": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "e4b7a1d9",
+        "text": "Footage shows damage after IRGC Navy UAV strike on carrier YT VICTORY, Fujairah",
+        "textHe": "צילומים: נזק לאחר תקיפת רחפן של משמרות המהפכה במוביל YT VICTORY בפוג'יירה",
+        "severity": "medium",
+        "timestamp": "2026-12-30T19:00:59+00:00",
+        "entityIds": [
+          "ARE",
+          "IRN"
+        ],
+        "eventIds": [
+          "3hnr68gn6gc00"
         ],
         "sourceCount": 1
       }
     }
   ],
   "events": [
+    {
+      "id": "iranstrike-19kx0u3v79k00",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89282",
+      "date": "2026-12-31T03:56:29Z",
+      "title": "IranStrike event",
+      "description": "At least 10 USAF aircraft deployed in the Caribbean: seven tankers (five KC-153R, two KC-46A; three around Florida, four around Cuba), two tactical airlifters (one C-130J, one HC-130J), and one P-8 maritime patrol aircraft",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "19kx0u3v79k00",
+        "timestamp": "2026-12-31T03:56:29+00:00",
+        "location": "USA",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "At least 10 USAF aircraft deployed in the Caribbean: seven tankers (five KC-153R, two KC-46A; three around Florida, four around Cuba), two tactical airlifters (one C-130J, one HC-130J), and one P-8 maritime patrol aircraft",
+        "descriptionHe": "לפחות 10 מטוסי חיל האוויר האמריקאי נפרסו בקריביים: שבעה מטוסי תדלוק (חמישה KC-153R, שניים KC-46A; שלושה סביב פלורידה, ארבעה סביב קובה), שני מטוסי הובלה טקטיים (C-130J ו-HC-130J) ומטוס סיור ימי אחד מסוג P-8",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89282"
+      }
+    },
+    {
+      "id": "iranstrike-2dhqlki3k9zw0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89281",
+      "date": "2026-12-31T03:46:01Z",
+      "title": "IranStrike event",
+      "description": "A second HC-130J Combat King II aircraft takes off from Naval Air Station Key West",
+      "category": "movement",
+      "severity": "low",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "2dhqlki3k9zw0",
+        "timestamp": "2026-12-31T03:46:01+00:00",
+        "location": "USA",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "movement",
+        "severity": "low",
+        "description": "A second HC-130J Combat King II aircraft takes off from Naval Air Station Key West",
+        "descriptionHe": "מטוס HC-130J Combat King II שני המריא מבסיס חיל הים Naval Air Station Key West",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89281"
+      }
+    },
+    {
+      "id": "iranstrike-245n8hl70x7k0",
+      "source": "IranStrike",
+      "source_collection": "events",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/89273",
+      "date": "2026-12-31T02:02:41Z",
+      "title": "IranStrike event",
+      "description": "NYT sources: Trump administration officials met at Mar-a-Lago and with Israeli officials on options; Israel received indications the U.S. could launch a major attack",
+      "category": "infrastructure",
+      "severity": "high",
+      "attacker": "unknown",
+      "attacker_label": "Unknown actor",
+      "attacker_color": "#64748b",
+      "attacker_confidence": "none",
+      "attacker_method": "none",
+      "attacker_evidence": "",
+      "location": "Israel",
+      "country": "Israel",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "geocode_method": "none",
+      "geocode_match": "",
+      "geocode_confidence": "none",
+      "verified": "",
+      "confidence": "",
+      "status": "",
+      "raw_source": {
+        "id": "245n8hl70x7k0",
+        "timestamp": "2026-12-31T02:02:41+00:00",
+        "location": "IRN",
+        "origin": "USA",
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "report",
+        "severity": "high",
+        "description": "NYT sources: Trump administration officials met at Mar-a-Lago and with Israeli officials on options; Israel received indications the U.S. could launch a major attack",
+        "descriptionHe": "לפי מקורות ב-NYT: בכירי ממשל טראמפ נפגשו במאר-א-לגו ועם בכירים ישראלים לדון באפשרויות; ישראל קיבלה עדכונים לפיהם ארה\"ב עשויה לשגר התקפה גדולה",
+        "source": "CIG_telegram",
+        "sourceUrl": "https://t.me/CIG_telegram/89273"
+      }
+    },
     {
       "id": "iranstrike-t305y86gozk0",
       "source": "IranStrike",
