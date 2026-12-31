@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-31 17:56 UTC",
+    "updated": "2026-12-31 23:38 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,72 +8,37 @@
   "summary": {
     "period_start": "2026-12-25",
     "period_end": "2026-12-31",
-    "total_events": 74,
-    "total_risk": 78.65,
-    "normalized_risk_score": 31.5,
+    "total_events": 10,
+    "total_risk": 14.4,
+    "normalized_risk_score": 5.8,
     "risk_level": "LOW",
-    "confidence": "MEDIUM"
+    "confidence": "LOW"
   },
   "category_counts": {
-    "military": 22,
-    "security": 3,
-    "political": 8,
-    "other": 41
+    "military": 5,
+    "security": 2,
+    "political": 1,
+    "other": 2
   },
   "source_counts": {
-    "news": 74,
+    "news": 10,
     "isw": 0
   },
   "top_locations": [
     {
-      "name": "Yemen",
-      "risk": 22.3
+      "name": "Israel",
+      "risk": 8.65
     },
     {
       "name": "Iran",
-      "risk": 20.85
+      "risk": 5.15
     },
     {
-      "name": "Israel",
-      "risk": 16.75
-    },
-    {
-      "name": "Iraq",
-      "risk": 5.35
-    },
-    {
-      "name": "Gaza Strip",
-      "risk": 3.6
+      "name": "Beirut",
+      "risk": 0.6
     }
   ],
   "top_events": [
-    {
-      "score": 3.0,
-      "date": "2026-12-31",
-      "category": "military",
-      "source_type": "news",
-      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4"
-    },
-    {
-      "score": 3.0,
-      "date": "2026-12-31",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE"
-    },
-    {
-      "score": 3.0,
-      "date": "2026-12-31",
-      "category": "military",
-      "source_type": "news",
-      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ"
-    },
     {
       "score": 3.0,
       "date": "2026-12-31",
@@ -84,58 +49,85 @@
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 3.0,
-      "date": "2026-12-31",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1zZzFWR1VpbXNwS0M5T0kzQ2phaUpfWnpYZWRUQ2x2bVc5M2h5RHJzY0NSU0JCcG5oS3prWFBOaTRGaGtGcE9MSllvTVNKQlRQZjR6dTZiN2VLRnE3Z3ZrNFhRNWI3cFQ0UHVjdHIxQlJIMEhTR0JQeWYzYVpBczNFT2p0eWZwMnlSRjBuRjVCTmU2RFlhZ1pjeEVleGpMMUJLbncxY3dMcDlwT0haatIBtgFBVV95cUxOWVozRjNyUDFZTW8wd3QtQXJWX2sycVFfejFHSDJNcGw5a1pFTWdlTm9vZENzOEhWWnlBNHBibmpGVDl5STloT2F1d3NwbmhGbldoaFpTQ1Y2b2lRUTMwZ2tjQUR1OUM1NDlKcTEzbVRMM1lmNWxXRjZfX0ItZ3FMdVhnYmVhbGhERFNrTzB2dWtfckV3alFwOEU0UnFqSVY4a0ZCTTFTSXhzLW0xZGhsNVA1Y2FSQQ"
-    },
-    {
-      "score": 2.7,
+      "score": 1.8,
       "date": "2026-12-30",
-      "category": "military",
+      "category": "security",
       "source_type": "news",
-      "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw"
+      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-30",
+      "score": 1.8,
+      "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln"
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 2.7,
-      "date": "2026-12-30",
+      "score": 1.8,
+      "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "location": "Iran",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 2.4,
-      "date": "2026-12-29",
+      "score": 1.8,
+      "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ"
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "score": 2.4,
-      "date": "2026-12-29",
+      "score": 1.8,
+      "date": "2026-12-27",
       "category": "military",
       "source_type": "news",
-      "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
-      "location": "Iraq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ"
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 1.2,
+      "date": "2026-12-27",
+      "category": "security",
+      "source_type": "news",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 0.6,
+      "date": "2026-12-27",
+      "category": "political",
+      "source_type": "news",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "location": "Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 0.35,
+      "date": "2026-12-28",
+      "category": "other",
+      "source_type": "news",
+      "title": "Britons detained in Iran sign joint letter by Europeans appealing for help",
+      "location": "Iran",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 0.25,
+      "date": "2026-12-26",
+      "category": "other",
+      "source_type": "news",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "location": "Israel",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
