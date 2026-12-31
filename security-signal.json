@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-31 09:29 UTC",
+    "updated": "2026-12-31 17:56 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,38 +8,38 @@
   "summary": {
     "period_start": "2026-12-25",
     "period_end": "2026-12-31",
-    "total_events": 71,
-    "total_risk": 69.75,
-    "normalized_risk_score": 27.9,
+    "total_events": 74,
+    "total_risk": 78.65,
+    "normalized_risk_score": 31.5,
     "risk_level": "LOW",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 20,
-    "security": 4,
-    "political": 7,
-    "other": 40
+    "military": 22,
+    "security": 3,
+    "political": 8,
+    "other": 41
   },
   "source_counts": {
-    "news": 71,
+    "news": 74,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Yemen",
-      "risk": 20.3
-    },
-    {
-      "name": "Israel",
-      "risk": 18.8
+      "risk": 22.3
     },
     {
       "name": "Iran",
-      "risk": 10.75
+      "risk": 20.85
+    },
+    {
+      "name": "Israel",
+      "risk": 16.75
     },
     {
       "name": "Iraq",
-      "risk": 6.35
+      "risk": 5.35
     },
     {
       "name": "Gaza Strip",
@@ -47,6 +47,15 @@
     }
   ],
   "top_events": [
+    {
+      "score": 3.0,
+      "date": "2026-12-31",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4"
+    },
     {
       "score": 3.0,
       "date": "2026-12-31",
@@ -61,9 +70,27 @@
       "date": "2026-12-31",
       "category": "military",
       "source_type": "news",
-      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-      "location": "Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln"
+      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-31",
+      "category": "military",
+      "source_type": "news",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "location": "Iran",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "score": 3.0,
+      "date": "2026-12-31",
+      "category": "military",
+      "source_type": "news",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz - Al Jazeera",
+      "location": "Yemen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1zZzFWR1VpbXNwS0M5T0kzQ2phaUpfWnpYZWRUQ2x2bVc5M2h5RHJzY0NSU0JCcG5oS3prWFBOaTRGaGtGcE9MSllvTVNKQlRQZjR6dTZiN2VLRnE3Z3ZrNFhRNWI3cFQ0UHVjdHIxQlJIMEhTR0JQeWYzYVpBczNFT2p0eWZwMnlSRjBuRjVCTmU2RFlhZ1pjeEVleGpMMUJLbncxY3dMcDlwT0haatIBtgFBVV95cUxOWVozRjNyUDFZTW8wd3QtQXJWX2sycVFfejFHSDJNcGw5a1pFTWdlTm9vZENzOEhWWnlBNHBibmpGVDl5STloT2F1d3NwbmhGbldoaFpTQ1Y2b2lRUTMwZ2tjQUR1OUM1NDlKcTEzbVRMM1lmNWxXRjZfX0ItZ3FMdVhnYmVhbGhERFNrTzB2dWtfckV3alFwOEU0UnFqSVY4a0ZCTTFTSXhzLW0xZGhsNVA1Y2FSQQ"
     },
     {
       "score": 2.7,
@@ -73,6 +100,15 @@
       "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says - Reuters",
       "location": "Yemen",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw"
+    },
+    {
+      "score": 2.7,
+      "date": "2026-12-30",
+      "category": "military",
+      "source_type": "news",
+      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln"
     },
     {
       "score": 2.7,
@@ -100,42 +136,6 @@
       "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
       "location": "Iraq",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-29",
-      "category": "military",
-      "source_type": "news",
-      "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
-      "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT01qeG9iNlFyc3ItRlUxYnltVzU5OWExekNjS2Y1aEhQaTBVTE5pVk5rQ04wa0R2Q3NPVm8tMnhqTWp0aVprWE5EZnpUVWNJeHdubTRfTFI5NnZuZlBhMXVmekRQbWhxNWFzZzNicHB1MGxmb2VENll0M3BFQzhzUldrQ3JicGtwcEhoa1VrQ0h2UFhTVkE3Q2VaM3ZROFczcTZwSw"
-    },
-    {
-      "score": 2.4,
-      "date": "2026-12-29",
-      "category": "military",
-      "source_type": "news",
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza - Al Jazeera",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2FPVDdJakc2OWY2cEFOMm1OdDJ0OS1Vdmh1ZUpXZUtWa1RpeVZMckY0bk9EY0dubnA1X2p2ZkNrTEhwcWFJejBrdGR0R2c2Vm1tbmsyVWFtbVo1dWljV0JRVzVrNUR2dW5UVlM5OHpYd1NmUTdxeUtXNDNkcEYzWU44ZzBsTUxMY1Bma2p4NXJ1cC1UTGFDb2t3UHJndm9YVFRRTlJQZkpDTmJoTzdDdnRjMmLSAboBQVVfeXFMTlU2T2RZUGZaRUxjcTB4aDk0TEM4TVlZOUJQVlVOcG1LVG56M1dXeEsweC1LNExJbGE0cGVnMTlPT3pDNWVCcm1UZXBuUmFVbmNtVDRvTE42VVBLTkxsb1plSVdFOGJadE9ualU5NFd3UW45X0gzLW15QmZabHVfRjZlRDBWNXFxLV9KT2VjaU4xOWRaSklaTjg5cXJiSVI1WlAzQW9qVkxYM2s1VlBVLWRZU1B2NUN2bjlB"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-28",
-      "category": "military",
-      "source_type": "news",
-      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
-      "location": "Yemen",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg"
-    },
-    {
-      "score": 2.1,
-      "date": "2026-12-28",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg"
     }
   ]
 }
