@@ -1,9 +1,9 @@
 # Daily OSINT Signal
 
-**Generated:** 2027-01-01T06:58:21.788749+00:00
+**Generated:** 2027-01-01T16:43:51.376205+00:00
 
 ## Summary (last 24h)
-- Events recorded: **1**
+- Events recorded: **6**
 - Dominant category: **military**
 - Highest activity location: **Tehran**
 
@@ -11,7 +11,7 @@
 
 Middle East Security Monitor – Daily Signal
 
-Events (last 24h): 1
+Events (last 24h): 6
 Dominant category: military
 Highest activity location: Tehran
 
