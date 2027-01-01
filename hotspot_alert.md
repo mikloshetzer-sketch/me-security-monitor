@@ -1,10 +1,10 @@
 # Hotspot Alert
 
-**Generated:** 2027-01-01T16:43:51.445125+00:00
+**Generated:** 2027-01-01T23:41:11.438622+00:00
 
 No hotspot alert: no location met the spike thresholds in the last 24 hours.
 
-Top current hotspot (by risk): Tehran (4.3), prev 24h: 0.0, share: 41%.
+Top current hotspot (by risk): Tehran (3.6), prev 24h: 0.0, share: 20%.
 
 ## X POST VERSION
 
