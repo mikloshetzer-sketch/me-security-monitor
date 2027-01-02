@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-02 06:22 UTC",
+    "updated": "2027-01-02 15:22 UTC",
     "window_days": 7,
     "method": "events-based osint signal v1",
     "source_file": "events.json"
@@ -8,30 +8,30 @@
   "summary": {
     "period_start": "2026-12-27",
     "period_end": "2027-01-02",
-    "total_events": 84,
-    "total_risk": 105.85,
-    "normalized_risk_score": 42.3,
-    "risk_level": "LOW",
+    "total_events": 110,
+    "total_risk": 182.4,
+    "normalized_risk_score": 73.0,
+    "risk_level": "MEDIUM",
     "confidence": "MEDIUM"
   },
   "category_counts": {
-    "military": 35,
-    "security": 4,
-    "political": 6,
-    "other": 39
+    "military": 57,
+    "security": 7,
+    "political": 8,
+    "other": 38
   },
   "source_counts": {
-    "news": 84,
+    "news": 110,
     "isw": 0
   },
   "top_locations": [
     {
       "name": "Israel",
-      "risk": 36.65
+      "risk": 65.25
     },
     {
       "name": "Iran",
-      "risk": 16.05
+      "risk": 53.45
     },
     {
       "name": "Yemen",
@@ -39,11 +39,11 @@
     },
     {
       "name": "Iraq",
-      "risk": 9.45
+      "risk": 12.2
     },
     {
       "name": "Gaza Strip",
-      "risk": 8.1
+      "risk": 9.9
     }
   ],
   "top_events": [
@@ -52,18 +52,36 @@
       "date": "2027-01-02",
       "category": "military",
       "source_type": "news",
-      "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond - Reuters",
+      "title": "Air France halts Middle East flights following new Iran strikes - Reuters",
       "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v"
     },
     {
       "score": 3.0,
       "date": "2027-01-02",
       "category": "military",
       "source_type": "news",
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "title": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
       "location": "Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ"
+    },
+    {
+      "score": 3.0,
+      "date": "2027-01-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "location": "Iran",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE"
+    },
+    {
+      "score": 3.0,
+      "date": "2027-01-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv"
     },
     {
       "score": 3.0,
@@ -79,9 +97,18 @@
       "date": "2027-01-02",
       "category": "military",
       "source_type": "news",
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "title": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
       "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB"
+    },
+    {
+      "score": 3.0,
+      "date": "2027-01-02",
+      "category": "military",
+      "source_type": "news",
+      "title": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE"
     },
     {
       "score": 3.0,
@@ -97,45 +124,18 @@
       "date": "2027-01-02",
       "category": "military",
       "source_type": "news",
-      "title": "Iran fires missiles after new joint US-Israeli attack - Al Jazeera",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c"
+      "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+      "location": "Iran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04"
     },
     {
       "score": 3.0,
       "date": "2027-01-02",
       "category": "military",
       "source_type": "news",
-      "title": "US and Israel attack Iran again: What we know so far - Al Jazeera",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s"
-    },
-    {
-      "score": 2.7,
-      "date": "2027-01-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
-      "location": "Israel",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc"
-    },
-    {
-      "score": 2.7,
-      "date": "2027-01-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+      "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
       "location": "Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E"
-    },
-    {
-      "score": 2.7,
-      "date": "2027-01-01",
-      "category": "military",
-      "source_type": "news",
-      "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
-      "location": "Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c"
     }
   ]
 }
